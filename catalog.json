@@ -1,0 +1,4630 @@
+{
+ "schema": 1,
+ "version": "2026-12-28.4",
+ "programs": [
+  {
+   "id": "aeroplan",
+   "name": "Air Canada Aeroplan",
+   "defaultCentsPerPoint": 1
+  },
+  {
+   "id": "allegiant",
+   "name": "Allegiant Allways",
+   "defaultCentsPerPoint": 1
+  },
+  {
+   "id": "aadvantage",
+   "name": "American AAdvantage",
+   "defaultCentsPerPoint": 1
+  },
+  {
+   "id": "amex-mr",
+   "name": "Amex Membership Rewards",
+   "defaultCentsPerPoint": 1
+  },
+  {
+   "id": "atmos",
+   "name": "Atmos Rewards (Alaska)",
+   "defaultCentsPerPoint": 1
+  },
+  {
+   "id": "avios",
+   "name": "Avios",
+   "defaultCentsPerPoint": 1
+  },
+  {
+   "id": "becu",
+   "name": "BECU Rewards",
+   "defaultCentsPerPoint": 1
+  },
+  {
+   "id": "bilt",
+   "name": "Bilt Points",
+   "defaultCentsPerPoint": 1
+  },
+  {
+   "id": "capital-one-miles",
+   "name": "Capital One miles",
+   "defaultCentsPerPoint": 1
+  },
+  {
+   "id": "chase-ur",
+   "name": "Chase Ultimate Rewards",
+   "defaultCentsPerPoint": 1
+  },
+  {
+   "id": "choice-privileges",
+   "name": "Choice Privileges",
+   "defaultCentsPerPoint": 0.6
+  },
+  {
+   "id": "citi-typ",
+   "name": "Citi ThankYou",
+   "defaultCentsPerPoint": 1
+  },
+  {
+   "id": "delta",
+   "name": "Delta SkyMiles",
+   "defaultCentsPerPoint": 1
+  },
+  {
+   "id": "flying-blue",
+   "name": "Flying Blue",
+   "defaultCentsPerPoint": 1
+  },
+  {
+   "id": "hilton",
+   "name": "Hilton Honors",
+   "defaultCentsPerPoint": 0.5
+  },
+  {
+   "id": "ihg",
+   "name": "IHG One Rewards",
+   "defaultCentsPerPoint": 0.5
+  },
+  {
+   "id": "jetblue",
+   "name": "JetBlue TrueBlue",
+   "defaultCentsPerPoint": 1
+  },
+  {
+   "id": "mt",
+   "name": "M&T Rewards",
+   "defaultCentsPerPoint": 1
+  },
+  {
+   "id": "marriott",
+   "name": "Marriott Bonvoy",
+   "defaultCentsPerPoint": 0.7
+  },
+  {
+   "id": "navy-federal",
+   "name": "Navy Federal Rewards",
+   "defaultCentsPerPoint": 1
+  },
+  {
+   "id": "norwegian",
+   "name": "Norwegian WorldPoints",
+   "defaultCentsPerPoint": 1
+  },
+  {
+   "id": "penfed",
+   "name": "PenFed Rewards",
+   "defaultCentsPerPoint": 1
+  },
+  {
+   "id": "royal-one",
+   "name": "Royal ONE",
+   "defaultCentsPerPoint": 1
+  },
+  {
+   "id": "southwest",
+   "name": "Southwest Rapid Rewards",
+   "defaultCentsPerPoint": 1
+  },
+  {
+   "id": "td-miles",
+   "name": "TD miles",
+   "defaultCentsPerPoint": 1
+  },
+  {
+   "id": "truist",
+   "name": "Truist rewards",
+   "defaultCentsPerPoint": 1
+  },
+  {
+   "id": "us-bank-points",
+   "name": "U.S. Bank points",
+   "defaultCentsPerPoint": 1
+  },
+  {
+   "id": "usaa",
+   "name": "USAA Rewards",
+   "defaultCentsPerPoint": 1
+  },
+  {
+   "id": "united",
+   "name": "United MileagePlus",
+   "defaultCentsPerPoint": 1
+  },
+  {
+   "id": "wells-fargo-rewards",
+   "name": "Wells Fargo Rewards",
+   "defaultCentsPerPoint": 1
+  },
+  {
+   "id": "hyatt",
+   "name": "World of Hyatt",
+   "defaultCentsPerPoint": 1
+  },
+  {
+   "id": "wyndham",
+   "name": "Wyndham Rewards",
+   "defaultCentsPerPoint": 0.7
+  }
+ ],
+ "merchants": [
+  {
+   "id": "ace-hardware",
+   "name": "Ace Hardware",
+   "category": "homeImprovement",
+   "aliases": [
+    "Ace Hardware"
+   ]
+  },
+  {
+   "id": "aer-lingus",
+   "name": "Aer Lingus",
+   "category": "airline"
+  },
+  {
+   "id": "air-canada",
+   "name": "Air Canada",
+   "category": "airline"
+  },
+  {
+   "id": "air-france-klm",
+   "name": "Air France or KLM",
+   "category": "airline"
+  },
+  {
+   "id": "alaska-airlines",
+   "name": "Alaska Airlines",
+   "category": "airline"
+  },
+  {
+   "id": "allegiant",
+   "name": "Allegiant Air",
+   "category": "airline"
+  },
+  {
+   "id": "amazon",
+   "name": "Amazon",
+   "category": "onlineRetail"
+  },
+  {
+   "id": "american-airlines",
+   "name": "American Airlines",
+   "category": "airline"
+  },
+  {
+   "id": "apple",
+   "name": "Apple Store",
+   "category": "other",
+   "exactNameOnly": true,
+   "aliases": [
+    "Apple"
+   ]
+  },
+  {
+   "id": "att",
+   "name": "AT&T",
+   "category": "other"
+  },
+  {
+   "id": "bass-pro",
+   "name": "Bass Pro Shops",
+   "category": "other"
+  },
+  {
+   "id": "best-buy",
+   "name": "Best Buy",
+   "category": "other"
+  },
+  {
+   "id": "bjs",
+   "name": "BJ's Wholesale Club",
+   "category": "wholesaleClub",
+   "aliases": [
+    "BJ's Wholesale"
+   ]
+  },
+  {
+   "id": "british-airways",
+   "name": "British Airways",
+   "category": "airline"
+  },
+  {
+   "id": "cabelas",
+   "name": "Cabela's",
+   "category": "other"
+  },
+  {
+   "id": "choice",
+   "name": "Choice hotels",
+   "category": "hotel",
+   "aliases": [
+    "Comfort Inn",
+    "Comfort Suites",
+    "Quality Inn",
+    "Sleep Inn",
+    "Econo Lodge",
+    "Rodeway Inn",
+    "Cambria Hotel",
+    "Clarion",
+    "MainStay Suites"
+   ]
+  },
+  {
+   "id": "costco",
+   "name": "Costco",
+   "category": "wholesaleClub",
+   "acceptedNetworks": [
+    "visa"
+   ]
+  },
+  {
+   "id": "costco-gas",
+   "name": "Costco Gas",
+   "category": "gas",
+   "acceptedNetworks": [
+    "visa"
+   ],
+   "aliases": [
+    "Costco Gasoline",
+    "Costco Gas Station"
+   ]
+  },
+  {
+   "id": "delta",
+   "name": "Delta Air Lines",
+   "category": "airline"
+  },
+  {
+   "id": "disney",
+   "name": "Disney parks and stores",
+   "category": "other",
+   "aliases": [
+    "Disney Store",
+    "Disneyland",
+    "Walt Disney World"
+   ]
+  },
+  {
+   "id": "doordash",
+   "name": "DoorDash",
+   "category": "dining",
+   "exactNameOnly": true
+  },
+  {
+   "id": "duane-reade",
+   "name": "Duane Reade",
+   "category": "drugstore"
+  },
+  {
+   "id": "exxon-mobil",
+   "name": "Exxon or Mobil",
+   "category": "gas",
+   "aliases": [
+    "Exxon",
+    "Mobil",
+    "ExxonMobil"
+   ]
+  },
+  {
+   "id": "hawaiian-airlines",
+   "name": "Hawaiian Airlines",
+   "category": "airline"
+  },
+  {
+   "id": "hertz",
+   "name": "Hertz",
+   "category": "otherTravel",
+   "aliases": [
+    "Hertz"
+   ]
+  },
+  {
+   "id": "hilton",
+   "name": "Hilton hotels",
+   "category": "hotel",
+   "aliases": [
+    "Hilton",
+    "Hampton Inn",
+    "DoubleTree",
+    "Embassy Suites",
+    "Homewood Suites",
+    "Home2 Suites",
+    "Waldorf Astoria",
+    "Conrad",
+    "Tru by Hilton",
+    "Canopy by Hilton",
+    "Curio Collection"
+   ]
+  },
+  {
+   "id": "home-depot",
+   "name": "The Home Depot",
+   "category": "homeImprovement",
+   "aliases": [
+    "Home Depot"
+   ]
+  },
+  {
+   "id": "hyatt",
+   "name": "Hyatt hotels",
+   "category": "hotel",
+   "aliases": [
+    "Hyatt",
+    "Grand Hyatt",
+    "Park Hyatt",
+    "Andaz"
+   ]
+  },
+  {
+   "id": "iberia",
+   "name": "Iberia",
+   "category": "airline",
+   "exactNameOnly": true
+  },
+  {
+   "id": "ihg",
+   "name": "IHG hotels",
+   "category": "hotel",
+   "aliases": [
+    "Holiday Inn",
+    "InterContinental",
+    "Crowne Plaza",
+    "Kimpton",
+    "Staybridge Suites",
+    "Candlewood Suites",
+    "Hotel Indigo",
+    "avid hotel",
+    "EVEN Hotel"
+   ]
+  },
+  {
+   "id": "instacart",
+   "name": "Instacart",
+   "category": "onlineRetail",
+   "exactNameOnly": true
+  },
+  {
+   "id": "jetblue",
+   "name": "JetBlue",
+   "category": "airline"
+  },
+  {
+   "id": "kohls",
+   "name": "Kohl's",
+   "category": "departmentStore"
+  },
+  {
+   "id": "lowes",
+   "name": "Lowe's",
+   "category": "homeImprovement",
+   "aliases": [
+    "Lowe's Home Improvement"
+   ]
+  },
+  {
+   "id": "lyft",
+   "name": "Lyft",
+   "category": "transit",
+   "exactNameOnly": true
+  },
+  {
+   "id": "macys",
+   "name": "Macy's",
+   "category": "departmentStore"
+  },
+  {
+   "id": "marriott",
+   "name": "Marriott hotels",
+   "category": "hotel",
+   "aliases": [
+    "Marriott",
+    "JW Marriott",
+    "Courtyard",
+    "Residence Inn",
+    "Fairfield",
+    "SpringHill Suites",
+    "TownePlace Suites",
+    "Sheraton",
+    "Westin",
+    "The Westin",
+    "Ritz-Carlton",
+    "The Ritz-Carlton",
+    "St. Regis",
+    "The St. Regis",
+    "Renaissance",
+    "Aloft",
+    "Four Points",
+    "Moxy",
+    "AC Hotel",
+    "Gaylord",
+    "Le Méridien",
+    "Delta Hotels",
+    "Autograph Collection"
+   ]
+  },
+  {
+   "id": "nike",
+   "name": "Nike",
+   "category": "other",
+   "aliases": [
+    "Nike"
+   ]
+  },
+  {
+   "id": "nordstrom",
+   "name": "Nordstrom",
+   "category": "departmentStore"
+  },
+  {
+   "id": "rei",
+   "name": "REI",
+   "category": "other"
+  },
+  {
+   "id": "sams-club",
+   "name": "Sam's Club",
+   "category": "wholesaleClub"
+  },
+  {
+   "id": "southwest",
+   "name": "Southwest Airlines",
+   "category": "airline"
+  },
+  {
+   "id": "t-mobile",
+   "name": "T-Mobile",
+   "category": "other"
+  },
+  {
+   "id": "target",
+   "name": "Target",
+   "category": "superstore"
+  },
+  {
+   "id": "uber",
+   "name": "Uber",
+   "category": "transit",
+   "exactNameOnly": true
+  },
+  {
+   "id": "united",
+   "name": "United Airlines",
+   "category": "airline"
+  },
+  {
+   "id": "verizon",
+   "name": "Verizon",
+   "category": "other"
+  },
+  {
+   "id": "walgreens",
+   "name": "Walgreens",
+   "category": "drugstore"
+  },
+  {
+   "id": "walmart",
+   "name": "Walmart",
+   "category": "superstore"
+  },
+  {
+   "id": "whole-foods",
+   "name": "Whole Foods Market",
+   "category": "groceries",
+   "aliases": [
+    "Whole Foods"
+   ]
+  },
+  {
+   "id": "wyndham",
+   "name": "Wyndham hotels",
+   "category": "hotel",
+   "aliases": [
+    "Wyndham",
+    "Days Inn",
+    "Super 8",
+    "La Quinta",
+    "Ramada",
+    "Travelodge",
+    "Howard Johnson",
+    "Microtel",
+    "Baymont",
+    "Wingate"
+   ]
+  }
+ ],
+ "cards": [
+  {
+   "id": "amex-blue-cash-everyday",
+   "name": "Blue Cash Everyday",
+   "issuer": "American Express",
+   "network": "amex",
+   "baseRate": 1,
+   "rules": [
+    {
+     "rate": 3,
+     "categories": [
+      "groceries"
+     ],
+     "cap": {
+      "dollars": 6000,
+      "period": "year"
+     },
+     "id": "amex-blue-cash-everyday.groceries"
+    },
+    {
+     "rate": 3,
+     "categories": [
+      "onlineRetail"
+     ],
+     "cap": {
+      "dollars": 6000,
+      "period": "year"
+     },
+     "id": "amex-blue-cash-everyday.online"
+    },
+    {
+     "rate": 3,
+     "categories": [
+      "gas"
+     ],
+     "cap": {
+      "dollars": 6000,
+      "period": "year"
+     },
+     "id": "amex-blue-cash-everyday.gas"
+    }
+   ],
+   "source": "https://www.americanexpress.com/en-us/credit-cards/credit-intel/amex-blue-cash-everyday-benefits/",
+   "reviewed": "2026-12-28"
+  },
+  {
+   "id": "amex-blue-cash-preferred",
+   "name": "Blue Cash Preferred",
+   "issuer": "American Express",
+   "network": "amex",
+   "baseRate": 1,
+   "rules": [
+    {
+     "rate": 6,
+     "categories": [
+      "groceries"
+     ],
+     "cap": {
+      "dollars": 6000,
+      "period": "year"
+     },
+     "id": "amex-blue-cash-preferred.groceries"
+    },
+    {
+     "rate": 6,
+     "categories": [
+      "streaming"
+     ],
+     "id": "amex-blue-cash-preferred.streaming"
+    },
+    {
+     "rate": 3,
+     "categories": [
+      "gas",
+      "transit"
+     ],
+     "id": "amex-blue-cash-preferred.three"
+    }
+   ],
+   "source": "https://www.americanexpress.com/content/dam/amex/en-us/company/legal/cardmember-agreements/public-site-2026-q2-pdf-cmas/cps-lending/blue-cash-preferred-06-30-2026.pdf",
+   "reviewed": "2026-12-28"
+  },
+  {
+   "id": "delta-blue",
+   "name": "Delta SkyMiles Blue",
+   "issuer": "American Express",
+   "network": "amex",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "delta-blue.two",
+     "rate": 2,
+     "categories": [
+      "dining"
+     ],
+     "merchants": [
+      "delta"
+     ]
+    }
+   ],
+   "source": "https://www.delta.com/us/en/skymiles/airline-credit-cards/american-express-personal-cards",
+   "reviewed": "2026-12-28",
+   "program": "delta"
+  },
+  {
+   "id": "delta-gold",
+   "name": "Delta SkyMiles Gold",
+   "issuer": "American Express",
+   "network": "amex",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "delta-gold.two",
+     "rate": 2,
+     "categories": [
+      "dining",
+      "groceries"
+     ],
+     "merchants": [
+      "delta"
+     ]
+    }
+   ],
+   "source": "https://www.delta.com/us/en/skymiles/airline-credit-cards/american-express-personal-cards",
+   "reviewed": "2026-12-28",
+   "program": "delta"
+  },
+  {
+   "id": "delta-platinum",
+   "name": "Delta SkyMiles Platinum",
+   "issuer": "American Express",
+   "network": "amex",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "delta-platinum.three",
+     "rate": 3,
+     "categories": [
+      "hotel"
+     ],
+     "merchants": [
+      "delta"
+     ]
+    }
+   ],
+   "source": "https://www.delta.com/us/en/skymiles/airline-credit-cards/american-express-personal-cards",
+   "reviewed": "2026-12-28",
+   "program": "delta",
+   "note": "Restaurant and grocery rates were not shown on Delta's page, so check your terms."
+  },
+  {
+   "id": "delta-reserve",
+   "name": "Delta SkyMiles Reserve",
+   "issuer": "American Express",
+   "network": "amex",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "delta-reserve.delta",
+     "rate": 3,
+     "merchants": [
+      "delta"
+     ]
+    }
+   ],
+   "source": "https://www.delta.com/us/en/skymiles/airline-credit-cards/american-express-personal-cards",
+   "reviewed": "2026-12-28",
+   "program": "delta"
+  },
+  {
+   "id": "amex-gold",
+   "name": "Gold Card",
+   "issuer": "American Express",
+   "network": "amex",
+   "baseRate": 1,
+   "rules": [
+    {
+     "rate": 4,
+     "categories": [
+      "dining"
+     ],
+     "cap": {
+      "dollars": 50000,
+      "period": "year"
+     },
+     "id": "amex-gold.dining"
+    },
+    {
+     "rate": 4,
+     "categories": [
+      "groceries"
+     ],
+     "cap": {
+      "dollars": 25000,
+      "period": "year"
+     },
+     "id": "amex-gold.groceries"
+    },
+    {
+     "rate": 3,
+     "categories": [
+      "airline"
+     ],
+     "id": "amex-gold.flights"
+    }
+   ],
+   "source": "https://global.americanexpress.com/card-benefits/detail/earn-membership-rewards-points/gold",
+   "reviewed": "2026-12-28",
+   "program": "amex-mr"
+  },
+  {
+   "id": "amex-green",
+   "name": "Green Card",
+   "issuer": "American Express",
+   "network": "amex",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "amex-green.three",
+     "rate": 3,
+     "categories": [
+      "dining",
+      "airline",
+      "hotel",
+      "otherTravel",
+      "transit"
+     ]
+    }
+   ],
+   "source": "https://global.americanexpress.com/card-benefits/detail/earn-membership-rewards-points/amex-green",
+   "reviewed": "2026-12-28",
+   "program": "amex-mr"
+  },
+  {
+   "id": "hilton-honors",
+   "name": "Hilton Honors",
+   "issuer": "American Express",
+   "network": "amex",
+   "baseRate": 3,
+   "program": "hilton",
+   "source": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors/",
+   "reviewed": "2026-12-28",
+   "note": "Points you earn as a hotel loyalty member are not included.",
+   "rules": [
+    {
+     "id": "hilton-honors.hilton",
+     "rate": 7,
+     "merchants": [
+      "hilton"
+     ]
+    },
+    {
+     "id": "hilton-honors.five",
+     "rate": 5,
+     "categories": [
+      "dining",
+      "groceries",
+      "gas"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hilton-aspire",
+   "name": "Hilton Honors Aspire",
+   "issuer": "American Express",
+   "network": "amex",
+   "baseRate": 3,
+   "rules": [
+    {
+     "id": "hilton-aspire.hilton",
+     "rate": 14,
+     "merchants": [
+      "hilton"
+     ]
+    },
+    {
+     "id": "hilton-aspire.dining",
+     "rate": 7,
+     "categories": [
+      "dining"
+     ]
+    }
+   ],
+   "source": "https://global.americanexpress.com/card-benefits/detail/hilton-honors-bonus-points-aspire/hilton-aspire",
+   "reviewed": "2026-12-28",
+   "program": "hilton",
+   "note": "Points you earn as a hotel loyalty member are not included. Some flight and car rental bookings may earn more."
+  },
+  {
+   "id": "hilton-surpass",
+   "name": "Hilton Honors Surpass",
+   "issuer": "American Express",
+   "network": "amex",
+   "baseRate": 3,
+   "rules": [
+    {
+     "id": "hilton-surpass.hilton",
+     "rate": 12,
+     "merchants": [
+      "hilton"
+     ]
+    },
+    {
+     "id": "hilton-surpass.six",
+     "rate": 6,
+     "categories": [
+      "dining",
+      "groceries",
+      "gas"
+     ]
+    },
+    {
+     "id": "hilton-surpass.online",
+     "rate": 4,
+     "categories": [
+      "onlineRetail"
+     ]
+    }
+   ],
+   "source": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors-surpass/",
+   "reviewed": "2026-12-28",
+   "program": "hilton",
+   "note": "Points you earn as a hotel loyalty member are not included."
+  },
+  {
+   "id": "marriott-bevy",
+   "name": "Marriott Bonvoy Bevy",
+   "issuer": "American Express",
+   "network": "amex",
+   "baseRate": 2,
+   "rules": [
+    {
+     "id": "marriott-bevy.marriott",
+     "rate": 6,
+     "merchants": [
+      "marriott"
+     ]
+    },
+    {
+     "id": "marriott-bevy.four",
+     "rate": 4,
+     "categories": [
+      "dining",
+      "groceries"
+     ],
+     "cap": {
+      "dollars": 15000,
+      "period": "year"
+     }
+    }
+   ],
+   "source": "https://www.marriott.com/credit-cards.mi",
+   "reviewed": "2026-12-28",
+   "program": "marriott",
+   "note": "Points you earn as a hotel loyalty member are not included."
+  },
+  {
+   "id": "marriott-brilliant",
+   "name": "Marriott Bonvoy Brilliant",
+   "issuer": "American Express",
+   "network": "amex",
+   "baseRate": 2,
+   "rules": [
+    {
+     "id": "marriott-brilliant.marriott",
+     "rate": 6,
+     "merchants": [
+      "marriott"
+     ]
+    },
+    {
+     "id": "marriott-brilliant.three",
+     "rate": 3,
+     "categories": [
+      "dining",
+      "airline"
+     ]
+    }
+   ],
+   "source": "https://www.marriott.com/credit-cards.mi",
+   "reviewed": "2026-12-28",
+   "program": "marriott",
+   "note": "Points you earn as a hotel loyalty member are not included."
+  },
+  {
+   "id": "amex-platinum",
+   "name": "Platinum Card",
+   "issuer": "American Express",
+   "network": "amex",
+   "baseRate": 1,
+   "rules": [
+    {
+     "rate": 5,
+     "categories": [
+      "airline"
+     ],
+     "cap": {
+      "dollars": 500000,
+      "period": "year"
+     },
+     "id": "amex-platinum.flights"
+    }
+   ],
+   "source": "https://www.americanexpress.com/us/credit-cards/card/platinum/",
+   "reviewed": "2026-12-28",
+   "program": "amex-mr",
+   "note": "Higher rates for trips booked through the issuer's travel site are not included."
+  },
+  {
+   "id": "becu-elevate",
+   "name": "Elevate Rewards Visa Signature",
+   "issuer": "BECU",
+   "network": "visa",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "becu-elevate.three",
+     "rate": 3,
+     "categories": [
+      "dining",
+      "streaming",
+      "airline",
+      "hotel",
+      "otherTravel",
+      "transit"
+     ]
+    }
+   ],
+   "source": "https://www.becu.org/everyday-banking/credit-card/rewards-points-credit-card",
+   "reviewed": "2026-12-28",
+   "program": "becu"
+  },
+  {
+   "id": "becu-rise",
+   "name": "Rise Cash Back Visa Signature",
+   "issuer": "BECU",
+   "network": "visa",
+   "baseRate": 2,
+   "rules": [],
+   "source": "https://www.becu.org/everyday-banking/credit-card/cash-back-credit-card",
+   "reviewed": "2026-12-28"
+  },
+  {
+   "id": "air-france-klm",
+   "name": "Air France KLM Visa Signature",
+   "issuer": "Bank of America",
+   "network": "visa",
+   "baseRate": 1.5,
+   "rules": [
+    {
+     "id": "air-france-klm.three",
+     "rate": 3,
+     "categories": [
+      "dining"
+     ],
+     "merchants": [
+      "air-france-klm",
+      "delta"
+     ]
+    }
+   ],
+   "source": "https://www.bankofamerica.com/credit-cards/products/air-france-credit-card/",
+   "reviewed": "2026-12-28",
+   "program": "flying-blue"
+  },
+  {
+   "id": "allegiant-visa",
+   "name": "Allways Rewards Visa (Allegiant)",
+   "issuer": "Bank of America",
+   "network": "visa",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "allegiant-visa.allegiant",
+     "rate": 3,
+     "merchants": [
+      "allegiant"
+     ]
+    },
+    {
+     "id": "allegiant-visa.dining",
+     "rate": 2,
+     "categories": [
+      "dining"
+     ]
+    }
+   ],
+   "source": "https://www.bankofamerica.com/credit-cards/products/allegiant-credit-card/",
+   "reviewed": "2026-12-28",
+   "program": "allegiant"
+  },
+  {
+   "id": "atmos-ascent",
+   "name": "Atmos Rewards Ascent (Alaska Airlines)",
+   "issuer": "Bank of America",
+   "network": "visa",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "atmos-ascent.alaska",
+     "rate": 3,
+     "merchants": [
+      "alaska-airlines",
+      "hawaiian-airlines"
+     ]
+    },
+    {
+     "id": "atmos-ascent.two",
+     "rate": 2,
+     "categories": [
+      "gas",
+      "evCharging",
+      "streaming",
+      "transit"
+     ]
+    }
+   ],
+   "source": "https://www.bankofamerica.com/credit-cards/products/alaska-airlines-credit-card/",
+   "reviewed": "2026-12-28",
+   "program": "atmos",
+   "note": "Cable also earns 2x. The 10% bonus for bank customers is not included."
+  },
+  {
+   "id": "atmos-summit",
+   "name": "Atmos Rewards Summit (Alaska Airlines)",
+   "issuer": "Bank of America",
+   "network": "visa",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "atmos-summit.three",
+     "rate": 3,
+     "categories": [
+      "dining"
+     ],
+     "merchants": [
+      "alaska-airlines",
+      "hawaiian-airlines"
+     ]
+    }
+   ],
+   "source": "https://www.bankofamerica.com/credit-cards/products/alaska-airlines-infinite-credit-card/",
+   "reviewed": "2026-12-28",
+   "program": "atmos",
+   "note": "Purchases in a foreign currency also earn 3x. The 10% bonus for bank customers is not included."
+  },
+  {
+   "id": "bankamericard",
+   "name": "BankAmericard",
+   "issuer": "Bank of America",
+   "network": "visa",
+   "baseRate": 0,
+   "rules": [],
+   "source": "https://www.bankofamerica.com/credit-cards/",
+   "reviewed": "2026-12-28",
+   "note": "This card has no rewards."
+  },
+  {
+   "id": "boa-customized-cash",
+   "name": "Customized Cash Rewards",
+   "issuer": "Bank of America",
+   "network": "visa",
+   "baseRate": 1,
+   "rules": [
+    {
+     "rate": 3,
+     "options": [
+      {
+       "name": "Gas and EV charging",
+       "categories": [
+        "gas",
+        "evCharging"
+       ]
+      },
+      {
+       "name": "Online shopping",
+       "categories": [
+        "onlineRetail",
+        "streaming",
+        "telecom"
+       ]
+      },
+      {
+       "name": "Dining",
+       "categories": [
+        "dining"
+       ]
+      },
+      {
+       "name": "Travel",
+       "categories": [
+        "airline",
+        "hotel",
+        "otherTravel"
+       ]
+      },
+      {
+       "name": "Drugstores",
+       "categories": [
+        "drugstore"
+       ]
+      },
+      {
+       "name": "Home improvement",
+       "categories": [
+        "homeImprovement"
+       ]
+      }
+     ],
+     "choiceCount": 1,
+     "cap": {
+      "dollars": 2500,
+      "period": "quarter"
+     },
+     "id": "boa-customized-cash.choice"
+    },
+    {
+     "rate": 2,
+     "categories": [
+      "groceries",
+      "wholesaleClub"
+     ],
+     "cap": {
+      "dollars": 2500,
+      "period": "quarter"
+     },
+     "id": "boa-customized-cash.two"
+    }
+   ],
+   "source": "https://www.bankofamerica.com/credit-cards/products/cash-back-credit-card/",
+   "reviewed": "2026-12-28",
+   "note": "New cards earn 6% instead of 3% for the first year. Preferred Rewards bonuses are not included. The $2,500 limit is shared."
+  },
+  {
+   "id": "norwegian-cruise",
+   "name": "Norwegian Cruise Line",
+   "issuer": "Bank of America",
+   "network": "mastercard",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "norwegian-cruise.two",
+     "rate": 2,
+     "categories": [
+      "airline",
+      "hotel"
+     ]
+    }
+   ],
+   "source": "https://www.bankofamerica.com/credit-cards/products/norwegian-cruise-lines-credit-card/",
+   "reviewed": "2026-12-28",
+   "program": "norwegian",
+   "note": "Norwegian cruises earn 3x."
+  },
+  {
+   "id": "boa-premium-rewards",
+   "name": "Premium Rewards",
+   "issuer": "Bank of America",
+   "network": "visa",
+   "baseRate": 1.5,
+   "rules": [
+    {
+     "id": "boa-premium-rewards.two",
+     "rate": 2,
+     "categories": [
+      "dining",
+      "airline",
+      "hotel",
+      "otherTravel"
+     ]
+    }
+   ],
+   "source": "https://www.bankofamerica.com/credit-cards/",
+   "reviewed": "2026-12-28",
+   "note": "Preferred Rewards bonuses are not included."
+  },
+  {
+   "id": "boa-premium-rewards-elite",
+   "name": "Premium Rewards Elite",
+   "issuer": "Bank of America",
+   "network": "visa",
+   "baseRate": 1.5,
+   "rules": [
+    {
+     "id": "boa-premium-rewards-elite.two",
+     "rate": 2,
+     "categories": [
+      "dining",
+      "airline",
+      "hotel",
+      "otherTravel"
+     ]
+    }
+   ],
+   "source": "https://www.bankofamerica.com/credit-cards/products/premium-rewards-elite-credit-card/",
+   "reviewed": "2026-12-28",
+   "note": "Preferred Rewards bonuses are not included."
+  },
+  {
+   "id": "royal-one",
+   "name": "Royal ONE",
+   "issuer": "Bank of America",
+   "network": "visa",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "royal-one.two",
+     "rate": 2,
+     "categories": [
+      "groceries",
+      "gas",
+      "evCharging"
+     ]
+    }
+   ],
+   "source": "https://www.bankofamerica.com/credit-cards/",
+   "reviewed": "2026-12-28",
+   "program": "royal-one",
+   "note": "Royal Caribbean and Celebrity cruises earn 3x."
+  },
+  {
+   "id": "royal-one-plus",
+   "name": "Royal ONE Plus",
+   "issuer": "Bank of America",
+   "network": "visa",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "royal-one-plus.two",
+     "rate": 2,
+     "categories": [
+      "airline",
+      "hotel",
+      "dining",
+      "groceries",
+      "gas",
+      "evCharging"
+     ]
+    }
+   ],
+   "source": "https://www.bankofamerica.com/credit-cards/products/royal-one-plus-credit-card/",
+   "reviewed": "2026-12-28",
+   "program": "royal-one",
+   "note": "Royal Caribbean and Celebrity cruises earn 4x."
+  },
+  {
+   "id": "boa-travel-rewards",
+   "name": "Travel Rewards",
+   "issuer": "Bank of America",
+   "network": "visa",
+   "baseRate": 1.5,
+   "rules": [],
+   "source": "https://www.bankofamerica.com/credit-cards/",
+   "reviewed": "2026-12-28",
+   "note": "Preferred Rewards bonuses are not included. Higher rates for trips booked through the issuer's travel site are not included."
+  },
+  {
+   "id": "boa-unlimited-cash",
+   "name": "Unlimited Cash Rewards",
+   "issuer": "Bank of America",
+   "network": "visa",
+   "baseRate": 1.5,
+   "rules": [],
+   "source": "https://www.bankofamerica.com/credit-cards/products/unlimited-cash-back-credit-card/",
+   "reviewed": "2026-12-28",
+   "note": "Preferred Rewards bonuses are not included."
+  },
+  {
+   "id": "jetblue-card",
+   "name": "JetBlue Card",
+   "issuer": "Barclays",
+   "network": "mastercard",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "jetblue-card.jetblue",
+     "rate": 3,
+     "merchants": [
+      "jetblue"
+     ]
+    },
+    {
+     "id": "jetblue-card.two",
+     "rate": 2,
+     "categories": [
+      "dining",
+      "groceries"
+     ]
+    }
+   ],
+   "source": "https://www.jetblue.com/trueblue/credit-cards/jetblue-card-comparison",
+   "reviewed": "2026-12-28",
+   "program": "jetblue"
+  },
+  {
+   "id": "jetblue-plus",
+   "name": "JetBlue Plus Card",
+   "issuer": "Barclays",
+   "network": "mastercard",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "jetblue-plus.jetblue",
+     "rate": 6,
+     "merchants": [
+      "jetblue"
+     ]
+    },
+    {
+     "id": "jetblue-plus.two",
+     "rate": 2,
+     "categories": [
+      "dining",
+      "groceries"
+     ]
+    }
+   ],
+   "source": "https://cards.barclaycardus.com/banking/cards/jetblue-plus-card/",
+   "reviewed": "2026-12-28",
+   "program": "jetblue"
+  },
+  {
+   "id": "jetblue-premier",
+   "name": "JetBlue Premier Card",
+   "issuer": "Barclays",
+   "network": "mastercard",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "jetblue-premier.jetblue",
+     "rate": 6,
+     "merchants": [
+      "jetblue"
+     ]
+    },
+    {
+     "id": "jetblue-premier.two",
+     "rate": 2,
+     "categories": [
+      "dining",
+      "groceries"
+     ]
+    }
+   ],
+   "source": "https://cards.barclaycardus.com/banking/cards/jetblue-premier-card/",
+   "reviewed": "2026-12-28",
+   "program": "jetblue"
+  },
+  {
+   "id": "wyndham-earner-plus",
+   "name": "Wyndham Rewards Earner Plus",
+   "issuer": "Barclays",
+   "network": "visa",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "wyndham-earner-plus.wyndham",
+     "rate": 6,
+     "merchants": [
+      "wyndham"
+     ]
+    },
+    {
+     "id": "wyndham-earner-plus.four",
+     "rate": 4,
+     "categories": [
+      "dining",
+      "groceries"
+     ]
+    }
+   ],
+   "source": "https://cards.barclaycardus.com/banking/cards/wyndham-rewards-earner-plus-card/",
+   "reviewed": "2026-12-28",
+   "program": "wyndham",
+   "note": "Barclays' pages disagree about gas (6x or 1x), so gas is counted at 1x."
+  },
+  {
+   "id": "bilt-blue",
+   "name": "Bilt Blue",
+   "issuer": "Bilt",
+   "network": "mastercard",
+   "baseRate": 1,
+   "rules": [],
+   "source": "https://www.bilt.com/card",
+   "reviewed": "2026-12-28",
+   "program": "bilt",
+   "note": "Bilt partner restaurants can earn more, and Lyft earns extra once linked. Higher rates for trips booked through the issuer's travel site are not included."
+  },
+  {
+   "id": "bilt-obsidian",
+   "name": "Bilt Obsidian",
+   "issuer": "Bilt",
+   "network": "mastercard",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "bilt-obsidian.choice",
+     "rate": 3,
+     "options": [
+      {
+       "name": "Dining",
+       "categories": [
+        "dining"
+       ]
+      },
+      {
+       "name": "Groceries, up to $25,000 a year",
+       "categories": [
+        "groceries"
+       ]
+      }
+     ],
+     "choiceCount": 1
+    },
+    {
+     "id": "bilt-obsidian.travel",
+     "rate": 2,
+     "categories": [
+      "airline",
+      "hotel",
+      "otherTravel"
+     ]
+    }
+   ],
+   "source": "https://www.bilt.com/card",
+   "reviewed": "2026-12-28",
+   "program": "bilt",
+   "note": "Bilt partner restaurants can earn more, and Lyft earns extra once linked. Higher rates for trips booked through the issuer's travel site are not included."
+  },
+  {
+   "id": "bilt-palladium",
+   "name": "Bilt Palladium",
+   "issuer": "Bilt",
+   "network": "mastercard",
+   "baseRate": 2,
+   "rules": [],
+   "source": "https://www.bilt.com/card",
+   "reviewed": "2026-12-28",
+   "program": "bilt",
+   "note": "Bilt partner restaurants can earn more, and Lyft earns extra once linked. Higher rates for trips booked through the issuer's travel site are not included."
+  },
+  {
+   "id": "bread-cashback-amex",
+   "name": "Bread Cashback American Express",
+   "issuer": "Bread Financial",
+   "network": "amex",
+   "baseRate": 2,
+   "rules": [],
+   "source": "https://www.breadfinancial.com/en/bread-financial-cashback-card.html",
+   "reviewed": "2026-12-28"
+  },
+  {
+   "id": "bass-pro-club",
+   "name": "Bass Pro Shops and Cabela's CLUB",
+   "issuer": "Capital One",
+   "network": "mastercard",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "bass-pro-club.black",
+     "rate": 5,
+     "merchants": [
+      "bass-pro",
+      "cabelas"
+     ],
+     "requirement": "I have Black status"
+    },
+    {
+     "id": "bass-pro-club.silver",
+     "rate": 3,
+     "merchants": [
+      "bass-pro",
+      "cabelas"
+     ],
+     "requirement": "I have Silver status"
+    },
+    {
+     "id": "bass-pro-club.classic",
+     "rate": 2,
+     "merchants": [
+      "bass-pro",
+      "cabelas"
+     ]
+    }
+   ],
+   "source": "https://www.capitalone.com/credit-cards/bass-pro-shops/",
+   "reviewed": "2026-12-28",
+   "note": "Points can only be used at Bass Pro Shops and Cabela's."
+  },
+  {
+   "id": "kohls-visa",
+   "name": "Kohl's Rewards Visa",
+   "issuer": "Capital One",
+   "network": "visa",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "kohls-visa.kohls",
+     "rate": 7.5,
+     "merchants": [
+      "kohls"
+     ]
+    },
+    {
+     "id": "kohls-visa.gas",
+     "rate": 3,
+     "categories": [
+      "gas"
+     ]
+    },
+    {
+     "id": "kohls-visa.groceries",
+     "rate": 2,
+     "categories": [
+      "groceries"
+     ]
+    }
+   ],
+   "source": "https://www.capitalone.com/credit-cards/kohls/",
+   "reviewed": "2026-12-28",
+   "note": "Rewards are paid in Kohl's Cash, which expires."
+  },
+  {
+   "id": "capital-one-platinum",
+   "name": "Platinum",
+   "issuer": "Capital One",
+   "network": "mastercard",
+   "baseRate": 0,
+   "rules": [],
+   "source": "https://www.capitalone.com/credit-cards/platinum/",
+   "reviewed": "2026-12-28",
+   "note": "This card has no rewards."
+  },
+  {
+   "id": "capital-one-platinum-secured",
+   "name": "Platinum Secured",
+   "issuer": "Capital One",
+   "network": "mastercard",
+   "baseRate": 0,
+   "rules": [],
+   "source": "https://www.capitalone.com/credit-cards/platinum-secured/",
+   "reviewed": "2026-12-28",
+   "note": "This card has no rewards."
+  },
+  {
+   "id": "capital-one-quicksilver",
+   "name": "Quicksilver",
+   "issuer": "Capital One",
+   "network": "mastercard",
+   "baseRate": 1.5,
+   "rules": [],
+   "source": "https://www.capitalone.com/credit-cards/quicksilver/",
+   "reviewed": "2026-12-28",
+   "note": "Higher rates for trips booked through the issuer's travel site are not included."
+  },
+  {
+   "id": "capital-one-quicksilver-secured",
+   "name": "Quicksilver Secured",
+   "issuer": "Capital One",
+   "network": "mastercard",
+   "baseRate": 1.5,
+   "rules": [],
+   "source": "https://www.capitalone.com/credit-cards/quicksilver-secured/",
+   "reviewed": "2026-12-28",
+   "note": "Higher rates for trips booked through the issuer's travel site are not included."
+  },
+  {
+   "id": "capital-one-quicksilver-student",
+   "name": "Quicksilver Student",
+   "issuer": "Capital One",
+   "network": "mastercard",
+   "baseRate": 1.5,
+   "rules": [],
+   "source": "https://www.capitalone.com/credit-cards/quicksilver-student/",
+   "reviewed": "2026-12-28",
+   "note": "Higher rates for trips booked through the issuer's travel site are not included."
+  },
+  {
+   "id": "capital-one-quicksilverone",
+   "name": "QuicksilverOne",
+   "issuer": "Capital One",
+   "network": "mastercard",
+   "baseRate": 1.5,
+   "rules": [],
+   "source": "https://www.capitalone.com/credit-cards/quicksilverone/",
+   "reviewed": "2026-12-28",
+   "note": "Higher rates for trips booked through the issuer's travel site are not included."
+  },
+  {
+   "id": "rei-mastercard",
+   "name": "REI Co-op Mastercard",
+   "issuer": "Capital One",
+   "network": "mastercard",
+   "baseRate": 1.5,
+   "rules": [
+    {
+     "id": "rei-mastercard.rei",
+     "rate": 5,
+     "merchants": [
+      "rei"
+     ]
+    }
+   ],
+   "source": "https://www.capitalone.com/credit-cards/rei/",
+   "reviewed": "2026-12-28",
+   "note": "Rewards can only be used at REI."
+  },
+  {
+   "id": "capital-one-savor",
+   "name": "Savor",
+   "issuer": "Capital One",
+   "network": "mastercard",
+   "baseRate": 1,
+   "rules": [
+    {
+     "rate": 3,
+     "categories": [
+      "dining",
+      "groceries",
+      "entertainment",
+      "streaming"
+     ],
+     "id": "capital-one-savor.three"
+    }
+   ],
+   "source": "https://www.capitalone.com/credit-cards/savor/",
+   "reviewed": "2026-12-28",
+   "note": "Higher rates for trips booked through the issuer's travel site are not included."
+  },
+  {
+   "id": "capital-one-savor-student",
+   "name": "Savor Student",
+   "issuer": "Capital One",
+   "network": "mastercard",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "capital-one-savor-student.three",
+     "rate": 3,
+     "categories": [
+      "dining",
+      "groceries",
+      "entertainment",
+      "streaming"
+     ]
+    }
+   ],
+   "source": "https://www.capitalone.com/credit-cards/savor-student/",
+   "reviewed": "2026-12-28",
+   "note": "Higher rates for trips booked through the issuer's travel site are not included."
+  },
+  {
+   "id": "t-mobile-visa",
+   "name": "T-Mobile Visa",
+   "issuer": "Capital One",
+   "network": "visa",
+   "baseRate": 2,
+   "rules": [
+    {
+     "id": "t-mobile-visa.tmobile",
+     "rate": 5,
+     "merchants": [
+      "t-mobile"
+     ]
+    }
+   ],
+   "source": "https://www.capitalone.com/credit-cards/t-mobile/",
+   "reviewed": "2026-12-28",
+   "note": "Rewards can only be used at T-Mobile. Service bills earn less."
+  },
+  {
+   "id": "capital-one-venture",
+   "name": "Venture",
+   "issuer": "Capital One",
+   "network": "visa",
+   "baseRate": 2,
+   "rules": [],
+   "source": "https://www.capitalone.com/credit-cards/venture/",
+   "reviewed": "2026-12-28",
+   "program": "capital-one-miles",
+   "note": "Higher rates for trips booked through the issuer's travel site are not included."
+  },
+  {
+   "id": "capital-one-venture-x",
+   "name": "Venture X",
+   "issuer": "Capital One",
+   "network": "visa",
+   "baseRate": 2,
+   "rules": [],
+   "source": "https://www.capitalone.com/credit-cards/venture-x/",
+   "reviewed": "2026-12-28",
+   "program": "capital-one-miles",
+   "note": "Higher rates for trips booked through the issuer's travel site are not included."
+  },
+  {
+   "id": "capital-one-ventureone",
+   "name": "VentureOne",
+   "issuer": "Capital One",
+   "network": "visa",
+   "baseRate": 1.25,
+   "rules": [],
+   "source": "https://www.capitalone.com/credit-cards/ventureone/",
+   "reviewed": "2026-12-28",
+   "program": "capital-one-miles",
+   "note": "Higher rates for trips booked through the issuer's travel site are not included."
+  },
+  {
+   "id": "aer-lingus-visa",
+   "name": "Aer Lingus Visa Signature",
+   "issuer": "Chase",
+   "network": "visa",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "aer-lingus-visa.avios",
+     "rate": 3,
+     "merchants": [
+      "british-airways",
+      "iberia",
+      "aer-lingus"
+     ]
+    },
+    {
+     "id": "aer-lingus-visa.hotel",
+     "rate": 2,
+     "categories": [
+      "hotel"
+     ]
+    }
+   ],
+   "source": "https://creditcards.chase.com/travel-credit-cards/avios/aer-lingus",
+   "reviewed": "2026-12-28",
+   "program": "avios"
+  },
+  {
+   "id": "aeroplan",
+   "name": "Aeroplan",
+   "issuer": "Chase",
+   "network": "mastercard",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "aeroplan.air-canada",
+     "rate": 3,
+     "categories": [
+      "airline",
+      "hotel",
+      "otherTravel",
+      "transit"
+     ],
+     "merchants": [
+      "air-canada"
+     ]
+    },
+    {
+     "id": "aeroplan.2026",
+     "rate": 3,
+     "categories": [
+      "groceries",
+      "dining"
+     ],
+     "validThrough": "2026-12-31"
+    },
+    {
+     "id": "aeroplan.2027",
+     "rate": 2,
+     "categories": [
+      "groceries",
+      "dining"
+     ],
+     "validFrom": "2027-01-01"
+    },
+    {
+     "id": "aeroplan.gas",
+     "rate": 2,
+     "categories": [
+      "gas"
+     ]
+    }
+   ],
+   "source": "https://creditcards.chase.com/travel-credit-cards/aircanada/aeroplan",
+   "reviewed": "2026-12-28",
+   "program": "aeroplan"
+  },
+  {
+   "id": "amazon-visa",
+   "name": "Amazon Visa",
+   "issuer": "Chase",
+   "network": "visa",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "amazon-visa.amazon",
+     "rate": 3,
+     "merchants": [
+      "amazon",
+      "whole-foods"
+     ]
+    },
+    {
+     "id": "amazon-visa.two",
+     "rate": 2,
+     "categories": [
+      "gas",
+      "dining",
+      "transit"
+     ]
+    }
+   ],
+   "source": "https://creditcards.chase.com/cash-back-credit-cards/amazon-rewards",
+   "reviewed": "2026-12-28",
+   "note": "If you have Prime, this card may be a Prime Visa, which earns 5% at Amazon."
+  },
+  {
+   "id": "british-airways-visa",
+   "name": "British Airways Visa Signature",
+   "issuer": "Chase",
+   "network": "visa",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "british-airways-visa.avios",
+     "rate": 3,
+     "merchants": [
+      "british-airways",
+      "iberia",
+      "aer-lingus"
+     ]
+    },
+    {
+     "id": "british-airways-visa.hotel",
+     "rate": 2,
+     "categories": [
+      "hotel"
+     ]
+    }
+   ],
+   "source": "https://creditcards.chase.com/travel-credit-cards/avios/british-airways",
+   "reviewed": "2026-12-28",
+   "program": "avios"
+  },
+  {
+   "id": "disney-inspire",
+   "name": "Disney Inspire Visa",
+   "issuer": "Chase",
+   "network": "visa",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "disney-inspire.three",
+     "rate": 3,
+     "categories": [
+      "gas"
+     ],
+     "merchants": [
+      "disney"
+     ]
+    },
+    {
+     "id": "disney-inspire.two",
+     "rate": 2,
+     "categories": [
+      "groceries",
+      "dining"
+     ]
+    }
+   ],
+   "source": "https://creditcards.chase.com/rewards-credit-cards/disney/inspire",
+   "reviewed": "2026-12-28",
+   "note": "Disney+, Hulu and ESPN subscriptions bought directly earn 10%."
+  },
+  {
+   "id": "disney-premier",
+   "name": "Disney Premier Visa",
+   "issuer": "Chase",
+   "network": "visa",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "disney-premier.two",
+     "rate": 2,
+     "categories": [
+      "gas",
+      "groceries",
+      "dining"
+     ],
+     "merchants": [
+      "disney"
+     ]
+    }
+   ],
+   "source": "https://creditcards.chase.com/rewards-credit-cards/disney/premier",
+   "reviewed": "2026-12-28",
+   "note": "Disney+, Hulu and ESPN subscriptions bought directly earn 5%."
+  },
+  {
+   "id": "disney-visa",
+   "name": "Disney Visa",
+   "issuer": "Chase",
+   "network": "visa",
+   "baseRate": 1,
+   "rules": [],
+   "source": "https://creditcards.chase.com/rewards-credit-cards/disney/rewards",
+   "reviewed": "2026-12-28"
+  },
+  {
+   "id": "doordash-mastercard",
+   "name": "DoorDash Rewards Mastercard",
+   "issuer": "Chase",
+   "network": "mastercard",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "doordash-mastercard.doordash",
+     "rate": 4,
+     "merchants": [
+      "doordash"
+     ]
+    },
+    {
+     "id": "doordash-mastercard.dining",
+     "rate": 3,
+     "categories": [
+      "dining"
+     ]
+    },
+    {
+     "id": "doordash-mastercard.groceries",
+     "rate": 2,
+     "categories": [
+      "groceries"
+     ]
+    }
+   ],
+   "source": "https://creditcards.chase.com/cash-back-credit-cards/doordash",
+   "reviewed": "2026-12-28"
+  },
+  {
+   "id": "chase-freedom-flex",
+   "name": "Freedom Flex",
+   "issuer": "Chase",
+   "network": "mastercard",
+   "baseRate": 1,
+   "rules": [
+    {
+     "rate": 3,
+     "categories": [
+      "dining",
+      "drugstore"
+     ],
+     "id": "chase-freedom-flex.three"
+    },
+    {
+     "id": "chase-freedom-flex.2026q4",
+     "rate": 5,
+     "categories": [
+      "groceries",
+      "dining"
+     ],
+     "requirement": "I activated this quarter's 5% categories",
+     "cap": {
+      "dollars": 1500,
+      "period": "quarter"
+     },
+     "validFrom": "2026-10-01",
+     "validThrough": "2026-12-31"
+    },
+    {
+     "rate": 5,
+     "categories": [
+      "groceries",
+      "streaming"
+     ],
+     "requirement": "Activate this quarter's 5% categories",
+     "cap": {
+      "dollars": 1500,
+      "period": "quarter"
+     },
+     "validFrom": "2027-01-01",
+     "validThrough": "2027-03-31",
+     "id": "chase-freedom-flex.2027q1"
+    },
+    {
+     "rate": 5,
+     "categories": [
+      "gas",
+      "transit",
+      "evCharging",
+      "entertainment"
+     ],
+     "requirement": "Activate this quarter's 5% categories",
+     "cap": {
+      "dollars": 1500,
+      "period": "quarter"
+     },
+     "validFrom": "2027-04-01",
+     "validThrough": "2027-06-30",
+     "id": "chase-freedom-flex.2027q2"
+    }
+   ],
+   "source": "https://creditcards.chase.com/cash-back-credit-cards/freedom/flex",
+   "reviewed": "2026-12-28",
+   "note": "Higher rates for trips booked through the issuer's travel site are not included."
+  },
+  {
+   "id": "chase-freedom-rise",
+   "name": "Freedom Rise",
+   "issuer": "Chase",
+   "network": "visa",
+   "baseRate": 1.5,
+   "rules": [],
+   "source": "https://creditcards.chase.com/cash-back-credit-cards/freedom/rise",
+   "reviewed": "2026-12-28"
+  },
+  {
+   "id": "chase-freedom-unlimited",
+   "name": "Freedom Unlimited",
+   "issuer": "Chase",
+   "network": "visa",
+   "baseRate": 1.5,
+   "rules": [
+    {
+     "rate": 3,
+     "categories": [
+      "dining",
+      "drugstore"
+     ],
+     "id": "chase-freedom-unlimited.three"
+    }
+   ],
+   "source": "https://creditcards.chase.com/cash-back-credit-cards/freedom/unlimited",
+   "reviewed": "2026-12-28",
+   "note": "Higher rates for trips booked through the issuer's travel site are not included."
+  },
+  {
+   "id": "ihg-one-rewards",
+   "name": "IHG One Rewards",
+   "issuer": "Chase",
+   "network": "mastercard",
+   "baseRate": 2,
+   "rules": [
+    {
+     "id": "ihg-one-rewards.ihg",
+     "rate": 5,
+     "merchants": [
+      "ihg"
+     ]
+    },
+    {
+     "id": "ihg-one-rewards.three",
+     "rate": 3,
+     "categories": [
+      "dining",
+      "gas",
+      "groceries"
+     ]
+    },
+    {
+     "id": "ihg-one-rewards.2026",
+     "rate": 3,
+     "categories": [
+      "utilities",
+      "telecom",
+      "streaming"
+     ],
+     "validThrough": "2026-12-31"
+    }
+   ],
+   "source": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/one-rewards",
+   "reviewed": "2026-12-28",
+   "program": "ihg",
+   "note": "Points you earn as a hotel loyalty member are not included. Also known as the IHG Traveler card."
+  },
+  {
+   "id": "ihg-premier",
+   "name": "IHG One Rewards Premier",
+   "issuer": "Chase",
+   "network": "mastercard",
+   "baseRate": 3,
+   "rules": [
+    {
+     "id": "ihg-premier.ihg",
+     "rate": 10,
+     "merchants": [
+      "ihg"
+     ]
+    },
+    {
+     "id": "ihg-premier.five",
+     "rate": 5,
+     "categories": [
+      "groceries",
+      "gas",
+      "dining",
+      "airline"
+     ],
+     "merchants": [
+      "hertz"
+     ]
+    },
+    {
+     "id": "ihg-premier.2026",
+     "rate": 5,
+     "categories": [
+      "hotel",
+      "otherTravel",
+      "transit"
+     ],
+     "validThrough": "2026-12-31"
+    }
+   ],
+   "source": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier",
+   "reviewed": "2026-12-28",
+   "program": "ihg",
+   "note": "Points you earn as a hotel loyalty member are not included. Car rentals also earn 5x."
+  },
+  {
+   "id": "ihg-premier-select",
+   "name": "IHG One Rewards Premier Select",
+   "issuer": "Chase",
+   "network": "mastercard",
+   "baseRate": 3,
+   "rules": [
+    {
+     "id": "ihg-premier-select.ihg",
+     "rate": 12,
+     "merchants": [
+      "ihg"
+     ]
+    },
+    {
+     "id": "ihg-premier-select.six",
+     "rate": 6,
+     "categories": [
+      "dining",
+      "airline",
+      "hotel",
+      "otherTravel",
+      "transit"
+     ]
+    }
+   ],
+   "source": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier-select",
+   "reviewed": "2026-12-28",
+   "program": "ihg",
+   "note": "Points you earn as a hotel loyalty member are not included."
+  },
+  {
+   "id": "iberia-visa",
+   "name": "Iberia Visa Signature",
+   "issuer": "Chase",
+   "network": "visa",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "iberia-visa.avios",
+     "rate": 3,
+     "merchants": [
+      "british-airways",
+      "iberia",
+      "aer-lingus"
+     ]
+    },
+    {
+     "id": "iberia-visa.hotel",
+     "rate": 2,
+     "categories": [
+      "hotel"
+     ]
+    }
+   ],
+   "source": "https://creditcards.chase.com/travel-credit-cards/avios/iberia",
+   "reviewed": "2026-12-28",
+   "program": "avios"
+  },
+  {
+   "id": "instacart-mastercard",
+   "name": "Instacart Mastercard",
+   "issuer": "Chase",
+   "network": "mastercard",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "instacart-mastercard.instacart",
+     "rate": 5,
+     "merchants": [
+      "instacart"
+     ],
+     "cap": {
+      "dollars": 6000,
+      "period": "year"
+     }
+    },
+    {
+     "id": "instacart-mastercard.two",
+     "rate": 2,
+     "categories": [
+      "dining",
+      "gas",
+      "streaming"
+     ]
+    }
+   ],
+   "source": "https://creditcards.chase.com/cash-back-credit-cards/instacart",
+   "reviewed": "2026-12-28",
+   "note": "Higher rates for trips booked through the issuer's travel site are not included."
+  },
+  {
+   "id": "marriott-bold",
+   "name": "Marriott Bonvoy Bold",
+   "issuer": "Chase",
+   "network": "visa",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "marriott-bold.marriott",
+     "rate": 3,
+     "merchants": [
+      "marriott"
+     ]
+    },
+    {
+     "id": "marriott-bold.two",
+     "rate": 2,
+     "categories": [
+      "groceries",
+      "telecom",
+      "streaming"
+     ],
+     "merchants": [
+      "uber",
+      "lyft"
+     ]
+    }
+   ],
+   "source": "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/bold",
+   "reviewed": "2026-12-28",
+   "program": "marriott",
+   "note": "Points you earn as a hotel loyalty member are not included."
+  },
+  {
+   "id": "marriott-boundless",
+   "name": "Marriott Bonvoy Boundless",
+   "issuer": "Chase",
+   "network": "visa",
+   "baseRate": 2,
+   "rules": [
+    {
+     "id": "marriott-boundless.marriott",
+     "rate": 6,
+     "merchants": [
+      "marriott"
+     ]
+    },
+    {
+     "id": "marriott-boundless.three",
+     "rate": 3,
+     "categories": [
+      "groceries",
+      "gas",
+      "dining"
+     ],
+     "cap": {
+      "dollars": 6000,
+      "period": "year"
+     }
+    }
+   ],
+   "source": "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/boundless",
+   "reviewed": "2026-12-28",
+   "program": "marriott",
+   "note": "Points you earn as a hotel loyalty member are not included."
+  },
+  {
+   "id": "marriott-bountiful",
+   "name": "Marriott Bonvoy Bountiful",
+   "issuer": "Chase",
+   "network": "visa",
+   "baseRate": 2,
+   "rules": [
+    {
+     "id": "marriott-bountiful.marriott",
+     "rate": 6,
+     "merchants": [
+      "marriott"
+     ]
+    },
+    {
+     "id": "marriott-bountiful.four",
+     "rate": 4,
+     "categories": [
+      "groceries",
+      "dining"
+     ],
+     "cap": {
+      "dollars": 15000,
+      "period": "year"
+     }
+    }
+   ],
+   "source": "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/bountiful",
+   "reviewed": "2026-12-28",
+   "program": "marriott",
+   "note": "Points you earn as a hotel loyalty member are not included."
+  },
+  {
+   "id": "amazon-prime-visa",
+   "name": "Prime Visa",
+   "issuer": "Chase",
+   "network": "visa",
+   "baseRate": 1,
+   "rules": [
+    {
+     "rate": 5,
+     "merchants": [
+      "amazon",
+      "whole-foods"
+     ],
+     "requirement": "I have an eligible Prime membership",
+     "id": "amazon-prime-visa.prime"
+    },
+    {
+     "rate": 3,
+     "merchants": [
+      "amazon",
+      "whole-foods"
+     ],
+     "id": "amazon-prime-visa.noprime"
+    },
+    {
+     "rate": 2,
+     "categories": [
+      "gas",
+      "dining",
+      "transit"
+     ],
+     "id": "amazon-prime-visa.two"
+    }
+   ],
+   "source": "https://creditcards.chase.com/cash-back-credit-cards/amazon-prime-rewards",
+   "reviewed": "2026-12-28"
+  },
+  {
+   "id": "chase-sapphire-preferred",
+   "name": "Sapphire Preferred",
+   "issuer": "Chase",
+   "network": "visa",
+   "baseRate": 1,
+   "rules": [
+    {
+     "rate": 3,
+     "categories": [
+      "dining",
+      "streaming",
+      "gas",
+      "evCharging"
+     ],
+     "id": "chase-sapphire-preferred.three"
+    },
+    {
+     "rate": 2,
+     "categories": [
+      "airline",
+      "hotel",
+      "otherTravel",
+      "transit"
+     ],
+     "id": "chase-sapphire-preferred.travel"
+    }
+   ],
+   "source": "https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred",
+   "reviewed": "2026-12-28",
+   "program": "chase-ur",
+   "note": "Online grocery orders also earn 3x but are not included yet. Higher rates for trips booked through the issuer's travel site are not included."
+  },
+  {
+   "id": "chase-sapphire-reserve",
+   "name": "Sapphire Reserve",
+   "issuer": "Chase",
+   "network": "visa",
+   "baseRate": 1,
+   "rules": [
+    {
+     "rate": 4,
+     "categories": [
+      "airline",
+      "hotel"
+     ],
+     "id": "chase-sapphire-reserve.direct"
+    },
+    {
+     "rate": 3,
+     "categories": [
+      "dining"
+     ],
+     "id": "chase-sapphire-reserve.dining"
+    }
+   ],
+   "source": "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve",
+   "reviewed": "2026-12-28",
+   "program": "chase-ur",
+   "note": "Higher rates for trips booked through the issuer's travel site are not included."
+  },
+  {
+   "id": "southwest-plus",
+   "name": "Southwest Rapid Rewards Plus",
+   "issuer": "Chase",
+   "network": "visa",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "southwest-plus.southwest",
+     "rate": 2,
+     "merchants": [
+      "southwest"
+     ]
+    },
+    {
+     "id": "southwest-plus.two",
+     "rate": 2,
+     "categories": [
+      "gas",
+      "groceries"
+     ],
+     "cap": {
+      "dollars": 5000,
+      "period": "year"
+     }
+    }
+   ],
+   "source": "https://creditcards.chase.com/travel-credit-cards/southwest/plus",
+   "reviewed": "2026-12-28",
+   "program": "southwest"
+  },
+  {
+   "id": "southwest-premier",
+   "name": "Southwest Rapid Rewards Premier",
+   "issuer": "Chase",
+   "network": "visa",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "southwest-premier.southwest",
+     "rate": 3,
+     "merchants": [
+      "southwest"
+     ]
+    },
+    {
+     "id": "southwest-premier.two",
+     "rate": 2,
+     "categories": [
+      "groceries",
+      "dining"
+     ],
+     "cap": {
+      "dollars": 8000,
+      "period": "year"
+     }
+    }
+   ],
+   "source": "https://creditcards.chase.com/travel-credit-cards/southwest/premier",
+   "reviewed": "2026-12-28",
+   "program": "southwest"
+  },
+  {
+   "id": "southwest-priority",
+   "name": "Southwest Rapid Rewards Priority",
+   "issuer": "Chase",
+   "network": "visa",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "southwest-priority.southwest",
+     "rate": 4,
+     "merchants": [
+      "southwest"
+     ]
+    },
+    {
+     "id": "southwest-priority.two",
+     "rate": 2,
+     "categories": [
+      "gas",
+      "dining"
+     ]
+    }
+   ],
+   "source": "https://creditcards.chase.com/travel-credit-cards/southwest/priority",
+   "reviewed": "2026-12-28",
+   "program": "southwest"
+  },
+  {
+   "id": "united-club",
+   "name": "United Club",
+   "issuer": "Chase",
+   "network": "visa",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "united-club.united",
+     "rate": 5,
+     "merchants": [
+      "united"
+     ]
+    },
+    {
+     "id": "united-club.two",
+     "rate": 2,
+     "categories": [
+      "airline",
+      "hotel",
+      "otherTravel",
+      "transit",
+      "dining"
+     ]
+    }
+   ],
+   "source": "https://creditcards.chase.com/travel-credit-cards/united/club-infinite",
+   "reviewed": "2026-12-28",
+   "program": "united",
+   "note": "United also gives members fare miles on flights. Those are not included."
+  },
+  {
+   "id": "united-explorer",
+   "name": "United Explorer",
+   "issuer": "Chase",
+   "network": "visa",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "united-explorer.united",
+     "rate": 3,
+     "merchants": [
+      "united"
+     ]
+    },
+    {
+     "id": "united-explorer.two",
+     "rate": 2,
+     "categories": [
+      "hotel",
+      "dining"
+     ]
+    }
+   ],
+   "source": "https://creditcards.chase.com/travel-credit-cards/united/united-explorer",
+   "reviewed": "2026-12-28",
+   "program": "united",
+   "note": "United also gives members fare miles on flights. Those are not included."
+  },
+  {
+   "id": "united-gateway",
+   "name": "United Gateway",
+   "issuer": "Chase",
+   "network": "visa",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "united-gateway.two",
+     "rate": 2,
+     "categories": [
+      "gas",
+      "transit"
+     ],
+     "merchants": [
+      "united"
+     ]
+    }
+   ],
+   "source": "https://creditcards.chase.com/travel-credit-cards/united/united-gateway",
+   "reviewed": "2026-12-28",
+   "program": "united",
+   "note": "United also gives members fare miles on flights. Those are not included."
+  },
+  {
+   "id": "united-quest",
+   "name": "United Quest",
+   "issuer": "Chase",
+   "network": "visa",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "united-quest.united",
+     "rate": 4,
+     "merchants": [
+      "united"
+     ]
+    },
+    {
+     "id": "united-quest.two",
+     "rate": 2,
+     "categories": [
+      "airline",
+      "hotel",
+      "otherTravel",
+      "transit",
+      "dining",
+      "streaming"
+     ]
+    }
+   ],
+   "source": "https://creditcards.chase.com/travel-credit-cards/united/united-quest",
+   "reviewed": "2026-12-28",
+   "program": "united",
+   "note": "United also gives members fare miles on flights. Those are not included."
+  },
+  {
+   "id": "world-of-hyatt",
+   "name": "World of Hyatt",
+   "issuer": "Chase",
+   "network": "visa",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "world-of-hyatt.hyatt",
+     "rate": 4,
+     "merchants": [
+      "hyatt"
+     ]
+    },
+    {
+     "id": "world-of-hyatt.two",
+     "rate": 2,
+     "categories": [
+      "dining",
+      "airline",
+      "transit",
+      "fitness"
+     ]
+    }
+   ],
+   "source": "https://creditcards.chase.com/travel-credit-cards/world-of-hyatt-credit-card",
+   "reviewed": "2026-12-28",
+   "program": "hyatt",
+   "note": "Points you earn as a hotel loyalty member are not included."
+  },
+  {
+   "id": "aa-executive",
+   "name": "AAdvantage Executive",
+   "issuer": "Citi",
+   "network": "mastercard",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "aa-executive.american",
+     "rate": 4,
+     "merchants": [
+      "american-airlines"
+     ]
+    }
+   ],
+   "source": "https://www.citi.com/credit-cards/citi-aadvantage-executive-world-legend-mastercard",
+   "reviewed": "2026-12-28",
+   "program": "aadvantage"
+  },
+  {
+   "id": "aa-globe",
+   "name": "AAdvantage Globe",
+   "issuer": "Citi",
+   "network": "mastercard",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "aa-globe.american",
+     "rate": 3,
+     "merchants": [
+      "american-airlines"
+     ]
+    },
+    {
+     "id": "aa-globe.two",
+     "rate": 2,
+     "categories": [
+      "dining",
+      "transit"
+     ]
+    }
+   ],
+   "source": "https://www.citi.com/credit-cards/citi-aadvantage-globe-mastercard",
+   "reviewed": "2026-12-28",
+   "program": "aadvantage"
+  },
+  {
+   "id": "aa-mileup",
+   "name": "AAdvantage MileUp",
+   "issuer": "Citi",
+   "network": "mastercard",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "aa-mileup.two",
+     "rate": 2,
+     "categories": [
+      "groceries"
+     ],
+     "merchants": [
+      "american-airlines"
+     ]
+    }
+   ],
+   "source": "https://www.citi.com/credit-cards/aadvantage-mile-up-credit-card",
+   "reviewed": "2026-12-28",
+   "program": "aadvantage"
+  },
+  {
+   "id": "aa-platinum-select",
+   "name": "AAdvantage Platinum Select",
+   "issuer": "Citi",
+   "network": "mastercard",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "aa-platinum-select.two",
+     "rate": 2,
+     "categories": [
+      "dining",
+      "gas"
+     ],
+     "merchants": [
+      "american-airlines"
+     ]
+    }
+   ],
+   "source": "https://www.citi.com/credit-cards/citi-aadvantage-platinum-select-world-elite-mastercard",
+   "reviewed": "2026-12-28",
+   "program": "aadvantage"
+  },
+  {
+   "id": "att-points-plus",
+   "name": "AT&T Points Plus",
+   "issuer": "Citi",
+   "network": "mastercard",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "att-points-plus.gas",
+     "rate": 3,
+     "categories": [
+      "gas",
+      "evCharging"
+     ]
+    },
+    {
+     "id": "att-points-plus.two",
+     "rate": 2,
+     "categories": [
+      "groceries"
+     ],
+     "merchants": [
+      "att"
+     ]
+    }
+   ],
+   "source": "https://www.citi.com/credit-cards/citi-att-pointsplus-credit-card",
+   "reviewed": "2026-12-28",
+   "program": "citi-typ"
+  },
+  {
+   "id": "citi-costco-anywhere",
+   "name": "Costco Anywhere Visa",
+   "issuer": "Citi",
+   "network": "visa",
+   "baseRate": 1,
+   "rules": [
+    {
+     "rate": 5,
+     "merchants": [
+      "costco-gas"
+     ],
+     "cap": {
+      "dollars": 7000,
+      "period": "year"
+     },
+     "id": "citi-costco-anywhere.costco-gas"
+    },
+    {
+     "rate": 4,
+     "categories": [
+      "gas",
+      "evCharging"
+     ],
+     "cap": {
+      "dollars": 7000,
+      "period": "year"
+     },
+     "id": "citi-costco-anywhere.gas"
+    },
+    {
+     "rate": 3,
+     "categories": [
+      "dining",
+      "airline",
+      "hotel",
+      "otherTravel"
+     ],
+     "id": "citi-costco-anywhere.three"
+    },
+    {
+     "rate": 2,
+     "merchants": [
+      "costco"
+     ],
+     "id": "citi-costco-anywhere.costco"
+    }
+   ],
+   "source": "https://www.citi.com/credit-cards/costco-anywhere-visa-card",
+   "reviewed": "2026-12-28",
+   "note": "The $7,000 yearly limit covers all gas and EV charging together."
+  },
+  {
+   "id": "citi-custom-cash",
+   "name": "Custom Cash",
+   "issuer": "Citi",
+   "network": "mastercard",
+   "baseRate": 1,
+   "rules": [
+    {
+     "rate": 5,
+     "options": [
+      {
+       "name": "Restaurants",
+       "categories": [
+        "dining"
+       ]
+      },
+      {
+       "name": "Gas stations",
+       "categories": [
+        "gas"
+       ]
+      },
+      {
+       "name": "Grocery stores",
+       "categories": [
+        "groceries"
+       ]
+      },
+      {
+       "name": "Travel",
+       "categories": [
+        "airline",
+        "hotel",
+        "otherTravel"
+       ]
+      },
+      {
+       "name": "Transit",
+       "categories": [
+        "transit"
+       ]
+      },
+      {
+       "name": "Streaming",
+       "categories": [
+        "streaming"
+       ]
+      },
+      {
+       "name": "Drugstores",
+       "categories": [
+        "drugstore"
+       ]
+      },
+      {
+       "name": "Home improvement",
+       "categories": [
+        "homeImprovement"
+       ]
+      },
+      {
+       "name": "Fitness clubs",
+       "categories": [
+        "fitness"
+       ]
+      },
+      {
+       "name": "Live entertainment",
+       "categories": [
+        "entertainment"
+       ]
+      }
+     ],
+     "choiceCount": 1,
+     "cap": {
+      "dollars": 500,
+      "period": "month"
+     },
+     "id": "citi-custom-cash.top"
+    }
+   ],
+   "source": "https://www.citi.com/credit-cards/credit-card-rewards/citi-custom-cash-vs-double-cash-credit-card",
+   "reviewed": "2026-12-28",
+   "note": "Citi pays 5% on whichever category you spend most in each billing cycle. Choose the one you use this card for. Citi stopped taking new applications in May 2026."
+  },
+  {
+   "id": "citi-double-cash",
+   "name": "Double Cash",
+   "issuer": "Citi",
+   "network": "mastercard",
+   "baseRate": 2,
+   "rules": [],
+   "source": "https://www.citi.com/credit-cards/citi-double-cash-credit-card",
+   "reviewed": "2026-12-28",
+   "note": "1% when you buy plus 1% when you pay your bill. Higher rates for trips booked through the issuer's travel site are not included."
+  },
+  {
+   "id": "best-buy-visa",
+   "name": "My Best Buy Visa",
+   "issuer": "Citi",
+   "network": "visa",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "best-buy-visa.best-buy",
+     "rate": 5,
+     "merchants": [
+      "best-buy"
+     ]
+    },
+    {
+     "id": "best-buy-visa.gas",
+     "rate": 3,
+     "categories": [
+      "gas"
+     ]
+    },
+    {
+     "id": "best-buy-visa.two",
+     "rate": 2,
+     "categories": [
+      "dining",
+      "groceries"
+     ]
+    }
+   ],
+   "source": "https://www.bestbuy.com/site/misc/financing-rewards/pcmcat102500050032.c?id=pcmcat102500050032",
+   "reviewed": "2026-12-28",
+   "note": "Rewards can only be used at Best Buy."
+  },
+  {
+   "id": "citi-strata",
+   "name": "Strata",
+   "issuer": "Citi",
+   "network": "mastercard",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "citi-strata.three",
+     "rate": 3,
+     "categories": [
+      "groceries",
+      "transit",
+      "gas",
+      "evCharging"
+     ]
+    },
+    {
+     "id": "citi-strata.choice",
+     "rate": 3,
+     "options": [
+      {
+       "name": "Streaming",
+       "categories": [
+        "streaming"
+       ]
+      },
+      {
+       "name": "Fitness clubs",
+       "categories": [
+        "fitness"
+       ]
+      },
+      {
+       "name": "Live entertainment",
+       "categories": [
+        "entertainment"
+       ]
+      }
+     ],
+     "choiceCount": 1
+    },
+    {
+     "id": "citi-strata.dining",
+     "rate": 2,
+     "categories": [
+      "dining"
+     ]
+    }
+   ],
+   "source": "https://www.citi.com/credit-cards/citi-strata-credit-card",
+   "reviewed": "2026-12-28",
+   "program": "citi-typ",
+   "note": "Higher rates for trips booked through the issuer's travel site are not included. You can also choose salons or pet stores as your category."
+  },
+  {
+   "id": "citi-strata-elite",
+   "name": "Strata Elite",
+   "issuer": "Citi",
+   "network": "mastercard",
+   "baseRate": 1.5,
+   "rules": [
+    {
+     "id": "citi-strata-elite.dining",
+     "rate": 3,
+     "categories": [
+      "dining"
+     ]
+    }
+   ],
+   "source": "https://www.citi.com/credit-cards/citi-strata-elite-credit-card",
+   "reviewed": "2026-12-28",
+   "program": "citi-typ",
+   "note": "Restaurants earn 6x on Friday and Saturday from 6 PM to 6 AM ET. That is not counted yet. Higher rates for trips booked through the issuer's travel site are not included."
+  },
+  {
+   "id": "citi-strata-premier",
+   "name": "Strata Premier",
+   "issuer": "Citi",
+   "network": "mastercard",
+   "baseRate": 1,
+   "rules": [
+    {
+     "rate": 3,
+     "categories": [
+      "airline",
+      "hotel",
+      "dining",
+      "groceries",
+      "gas",
+      "evCharging"
+     ],
+     "id": "citi-strata-premier.three"
+    }
+   ],
+   "source": "https://www.citi.com/credit-cards/citi-strata-premier-credit-card",
+   "reviewed": "2026-12-28",
+   "program": "citi-typ",
+   "note": "Higher rates for trips booked through the issuer's travel site are not included."
+  },
+  {
+   "id": "discover-it-cash-back",
+   "name": "Discover it Cash Back",
+   "issuer": "Discover",
+   "network": "discover",
+   "baseRate": 1,
+   "rules": [
+    {
+     "rate": 5,
+     "categories": [
+      "groceries",
+      "homeImprovement",
+      "departmentStore"
+     ],
+     "requirement": "Activate this quarter's 5% categories",
+     "cap": {
+      "dollars": 1500,
+      "period": "quarter"
+     },
+     "validFrom": "2027-01-01",
+     "validThrough": "2027-03-31",
+     "id": "discover-it-cash-back.2027q1"
+    }
+   ],
+   "source": "https://www.discover.com/credit-cards/cash-back/cashback-calendar.html",
+   "reviewed": "2026-12-28",
+   "note": "Rotating categories are included from January 1, 2027. The last quarter of 2026 is missing."
+  },
+  {
+   "id": "discover-chrome",
+   "name": "Discover it Chrome",
+   "issuer": "Discover",
+   "network": "discover",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "discover-chrome.two",
+     "rate": 2,
+     "categories": [
+      "gas",
+      "dining"
+     ],
+     "cap": {
+      "dollars": 1000,
+      "period": "quarter"
+     }
+    }
+   ],
+   "source": "https://www.discover.com/credit-cards/cash-back/chrome/",
+   "reviewed": "2026-12-28"
+  },
+  {
+   "id": "discover-miles",
+   "name": "Discover it Miles",
+   "issuer": "Discover",
+   "network": "discover",
+   "baseRate": 1.5,
+   "rules": [],
+   "source": "https://www.discover.com/credit-cards/travel/",
+   "reviewed": "2026-12-28"
+  },
+  {
+   "id": "discover-secured",
+   "name": "Discover it Secured",
+   "issuer": "Discover",
+   "network": "discover",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "discover-secured.2027q1",
+     "rate": 5,
+     "categories": [
+      "groceries",
+      "homeImprovement",
+      "departmentStore"
+     ],
+     "requirement": "Activate this quarter's 5% categories",
+     "cap": {
+      "dollars": 1500,
+      "period": "quarter"
+     },
+     "validFrom": "2027-01-01",
+     "validThrough": "2027-03-31"
+    }
+   ],
+   "source": "https://www.discover.com/credit-cards/secured-credit-card/",
+   "reviewed": "2026-12-28",
+   "note": "Rotating categories are included from January 1, 2027."
+  },
+  {
+   "id": "discover-student-cash-back",
+   "name": "Discover it Student Cash Back",
+   "issuer": "Discover",
+   "network": "discover",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "discover-student-cash-back.2027q1",
+     "rate": 5,
+     "categories": [
+      "groceries",
+      "homeImprovement",
+      "departmentStore"
+     ],
+     "requirement": "Activate this quarter's 5% categories",
+     "cap": {
+      "dollars": 1500,
+      "period": "quarter"
+     },
+     "validFrom": "2027-01-01",
+     "validThrough": "2027-03-31"
+    }
+   ],
+   "source": "https://www.discover.com/credit-cards/student-credit-card/it-card/",
+   "reviewed": "2026-12-28",
+   "note": "Rotating categories are included from January 1, 2027."
+  },
+  {
+   "id": "discover-student-chrome",
+   "name": "Discover it Student Chrome",
+   "issuer": "Discover",
+   "network": "discover",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "discover-student-chrome.two",
+     "rate": 2,
+     "categories": [
+      "gas",
+      "dining"
+     ],
+     "cap": {
+      "dollars": 1000,
+      "period": "quarter"
+     }
+    }
+   ],
+   "source": "https://www.discover.com/credit-cards/student-credit-card/chrome-card/",
+   "reviewed": "2026-12-28"
+  },
+  {
+   "id": "discover-nhl",
+   "name": "NHL Discover it",
+   "issuer": "Discover",
+   "network": "discover",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "discover-nhl.2027q1",
+     "rate": 5,
+     "categories": [
+      "groceries",
+      "homeImprovement",
+      "departmentStore"
+     ],
+     "requirement": "Activate this quarter's 5% categories",
+     "cap": {
+      "dollars": 1500,
+      "period": "quarter"
+     },
+     "validFrom": "2027-01-01",
+     "validThrough": "2027-03-31"
+    }
+   ],
+   "source": "https://www.discover.com/credit-cards/cash-back/nhl-card/",
+   "reviewed": "2026-12-28",
+   "note": "Rotating categories are included from January 1, 2027."
+  },
+  {
+   "id": "fidelity-visa",
+   "name": "Fidelity Rewards Visa Signature",
+   "issuer": "Fidelity",
+   "network": "visa",
+   "baseRate": 2,
+   "rules": [],
+   "source": "https://www.fidelity.com/investing/manage-cash-credit-lending",
+   "reviewed": "2026-12-28",
+   "note": "You get the full 2% when you deposit rewards into a Fidelity account."
+  },
+  {
+   "id": "gemini-mastercard",
+   "name": "Gemini Credit Card",
+   "issuer": "Gemini",
+   "network": "mastercard",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "gemini-mastercard.four",
+     "rate": 4,
+     "categories": [
+      "gas",
+      "evCharging",
+      "transit"
+     ],
+     "cap": {
+      "dollars": 300,
+      "period": "month"
+     }
+    },
+    {
+     "id": "gemini-mastercard.dining",
+     "rate": 3,
+     "categories": [
+      "dining"
+     ]
+    },
+    {
+     "id": "gemini-mastercard.groceries",
+     "rate": 2,
+     "categories": [
+      "groceries"
+     ]
+    }
+   ],
+   "source": "https://www.gemini.com/credit-card",
+   "reviewed": "2026-12-28",
+   "note": "Rewards are paid in crypto."
+  },
+  {
+   "id": "apple-card",
+   "name": "Apple Card",
+   "issuer": "Goldman Sachs",
+   "network": "mastercard",
+   "baseRate": 2,
+   "rules": [
+    {
+     "rate": 3,
+     "merchants": [
+      "apple",
+      "ace-hardware",
+      "exxon-mobil",
+      "nike",
+      "walgreens",
+      "duane-reade",
+      "uber",
+      "hertz"
+     ],
+     "id": "apple-card.three"
+    }
+   ],
+   "source": "https://support.apple.com/en-us/120400",
+   "reviewed": "2026-12-28",
+   "note": "Rates are for Apple Pay. The physical card earns 1%."
+  },
+  {
+   "id": "mt-visa-rewards",
+   "name": "Visa with Rewards",
+   "issuer": "M&T Bank",
+   "network": "visa",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "mt-visa-rewards.groceries",
+     "rate": 3,
+     "categories": [
+      "groceries"
+     ],
+     "cap": {
+      "dollars": 15000,
+      "period": "year"
+     }
+    },
+    {
+     "id": "mt-visa-rewards.gas",
+     "rate": 2,
+     "categories": [
+      "gas"
+     ]
+    }
+   ],
+   "source": "https://www.mtb.com/personal/credit-cards/card-with-rewards",
+   "reviewed": "2026-12-28",
+   "program": "mt"
+  },
+  {
+   "id": "navy-flagship",
+   "name": "Flagship Premier Visa Signature",
+   "issuer": "Navy Federal",
+   "network": "visa",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "navy-flagship.travel",
+     "rate": 4,
+     "categories": [
+      "airline",
+      "hotel",
+      "otherTravel"
+     ]
+    },
+    {
+     "id": "navy-flagship.dining",
+     "rate": 3,
+     "categories": [
+      "dining"
+     ]
+    }
+   ],
+   "source": "https://www.navyfederal.org/loans-cards/credit-cards.html",
+   "reviewed": "2026-12-28",
+   "program": "navy-federal"
+  },
+  {
+   "id": "navy-go-rewards",
+   "name": "GO REWARDS",
+   "issuer": "Navy Federal",
+   "network": "visa",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "navy-go-rewards.dining",
+     "rate": 3,
+     "categories": [
+      "dining"
+     ]
+    },
+    {
+     "id": "navy-go-rewards.gas",
+     "rate": 2,
+     "categories": [
+      "gas"
+     ]
+    }
+   ],
+   "source": "https://www.navyfederal.org/loans-cards/credit-cards.html",
+   "reviewed": "2026-12-28",
+   "program": "navy-federal"
+  },
+  {
+   "id": "navy-more-rewards",
+   "name": "More Rewards American Express",
+   "issuer": "Navy Federal",
+   "network": "amex",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "navy-more-rewards.three",
+     "rate": 3,
+     "categories": [
+      "dining",
+      "groceries",
+      "gas",
+      "transit"
+     ]
+    }
+   ],
+   "source": "https://www.navyfederal.org/loans-cards/credit-cards.html",
+   "reviewed": "2026-12-28",
+   "program": "navy-federal"
+  },
+  {
+   "id": "navy-cashrewards",
+   "name": "cashRewards",
+   "issuer": "Navy Federal",
+   "network": "visa",
+   "baseRate": 1.5,
+   "rules": [],
+   "source": "https://www.navyfederal.org/loans-cards/credit-cards.html",
+   "reviewed": "2026-12-28"
+  },
+  {
+   "id": "navy-cashrewards-plus",
+   "name": "cashRewards Plus",
+   "issuer": "Navy Federal",
+   "network": "visa",
+   "baseRate": 2,
+   "rules": [],
+   "source": "https://www.navyfederal.org/loans-cards/credit-cards.html",
+   "reviewed": "2026-12-28"
+  },
+  {
+   "id": "pnc-cash-rewards",
+   "name": "Cash Rewards",
+   "issuer": "PNC",
+   "network": "visa",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "pnc-cash-rewards.gas",
+     "rate": 4,
+     "categories": [
+      "gas"
+     ],
+     "cap": {
+      "dollars": 8000,
+      "period": "year"
+     }
+    },
+    {
+     "id": "pnc-cash-rewards.dining",
+     "rate": 3,
+     "categories": [
+      "dining"
+     ],
+     "cap": {
+      "dollars": 8000,
+      "period": "year"
+     }
+    },
+    {
+     "id": "pnc-cash-rewards.groceries",
+     "rate": 2,
+     "categories": [
+      "groceries"
+     ],
+     "cap": {
+      "dollars": 8000,
+      "period": "year"
+     }
+    }
+   ],
+   "source": "https://www.pnc.com/en/personal-banking/banking/credit-cards.html",
+   "reviewed": "2026-12-28",
+   "note": "The $8,000 yearly limit is shared by all bonus categories."
+  },
+  {
+   "id": "pnc-cash-unlimited",
+   "name": "Cash Unlimited",
+   "issuer": "PNC",
+   "network": "visa",
+   "baseRate": 2,
+   "rules": [],
+   "source": "https://www.pnc.com/en/personal-banking/banking/credit-cards.html",
+   "reviewed": "2026-12-28"
+  },
+  {
+   "id": "penfed-pathfinder",
+   "name": "Pathfinder Rewards",
+   "issuer": "PenFed",
+   "network": "visa",
+   "baseRate": 1.5,
+   "rules": [
+    {
+     "id": "penfed-pathfinder.honors",
+     "rate": 4,
+     "categories": [
+      "airline",
+      "hotel",
+      "otherTravel"
+     ],
+     "requirement": "I qualify for PenFed Honors Advantage"
+    },
+    {
+     "id": "penfed-pathfinder.travel",
+     "rate": 3,
+     "categories": [
+      "airline",
+      "hotel",
+      "otherTravel"
+     ]
+    }
+   ],
+   "source": "https://www.penfed.org/credit-cards/compare-credit-cards",
+   "reviewed": "2026-12-28",
+   "program": "penfed"
+  },
+  {
+   "id": "penfed-platinum",
+   "name": "Platinum Rewards",
+   "issuer": "PenFed",
+   "network": "visa",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "penfed-platinum.gas",
+     "rate": 5,
+     "categories": [
+      "gas",
+      "evCharging"
+     ]
+    },
+    {
+     "id": "penfed-platinum.three",
+     "rate": 3,
+     "categories": [
+      "groceries",
+      "dining",
+      "streaming"
+     ]
+    }
+   ],
+   "source": "https://www.penfed.org/credit-cards/platinum-rewards-visa",
+   "reviewed": "2026-12-28",
+   "program": "penfed"
+  },
+  {
+   "id": "penfed-power-cash",
+   "name": "Power Cash Rewards",
+   "issuer": "PenFed",
+   "network": "visa",
+   "baseRate": 1.5,
+   "rules": [
+    {
+     "id": "penfed-power-cash.honors",
+     "rate": 2,
+     "categories": [
+      "dining",
+      "groceries",
+      "superstore",
+      "wholesaleClub",
+      "gas",
+      "evCharging",
+      "transit",
+      "airline",
+      "hotel",
+      "otherTravel",
+      "drugstore",
+      "homeImprovement",
+      "departmentStore",
+      "onlineRetail",
+      "streaming",
+      "entertainment",
+      "fitness",
+      "telecom",
+      "utilities",
+      "other"
+     ],
+     "requirement": "I qualify for PenFed Honors Advantage"
+    }
+   ],
+   "source": "https://www.penfed.org/credit-cards/power-cash-rewards-visa",
+   "reviewed": "2026-12-28"
+  },
+  {
+   "id": "regions-cash-rewards",
+   "name": "Cash Rewards Visa Signature",
+   "issuer": "Regions",
+   "network": "visa",
+   "baseRate": 1.5,
+   "rules": [],
+   "source": "https://www.regions.com/personal-banking/credit-cards",
+   "reviewed": "2026-12-28"
+  },
+  {
+   "id": "regions-prestige",
+   "name": "Prestige Visa Signature",
+   "issuer": "Regions",
+   "network": "visa",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "regions-prestige.three",
+     "rate": 3,
+     "categories": [
+      "dining",
+      "entertainment"
+     ]
+    },
+    {
+     "id": "regions-prestige.two",
+     "rate": 2,
+     "categories": [
+      "gas",
+      "groceries"
+     ]
+    }
+   ],
+   "source": "https://www.regions.com/personal-banking/credit-cards",
+   "reviewed": "2026-12-28",
+   "note": "Regions says new customers earn the 3% rates. Check your terms if you have had this card for a while."
+  },
+  {
+   "id": "robinhood-gold",
+   "name": "Robinhood Gold Card",
+   "issuer": "Robinhood",
+   "network": "visa",
+   "baseRate": 3,
+   "rules": [],
+   "source": "https://robinhood.com/creditcard",
+   "reviewed": "2026-12-28",
+   "note": "You need an active Robinhood Gold membership to earn. Cash back is paid into a Robinhood brokerage account."
+  },
+  {
+   "id": "robinhood-platinum",
+   "name": "Robinhood Platinum Card",
+   "issuer": "Robinhood",
+   "network": "visa",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "robinhood-platinum.dining",
+     "rate": 5,
+     "categories": [
+      "dining"
+     ],
+     "cap": {
+      "dollars": 50000,
+      "period": "year"
+     }
+    }
+   ],
+   "source": "https://api.robinhood.com/creditcard/legal/platinum-reward-terms",
+   "reviewed": "2026-12-28",
+   "note": "Cash back is paid into a Robinhood brokerage account. Higher rates for trips booked through the issuer's travel site are not included."
+  },
+  {
+   "id": "sofi-everyday",
+   "name": "SoFi Everyday Cash Rewards",
+   "issuer": "SoFi",
+   "network": "mastercard",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "sofi-everyday.dining",
+     "rate": 3,
+     "categories": [
+      "dining"
+     ]
+    },
+    {
+     "id": "sofi-everyday.groceries",
+     "rate": 2,
+     "categories": [
+      "groceries"
+     ]
+    }
+   ],
+   "source": "https://www.sofi.com/credit-card/everyday-cash/",
+   "reviewed": "2026-12-28"
+  },
+  {
+   "id": "sofi-unlimited",
+   "name": "SoFi Unlimited 2%",
+   "issuer": "SoFi",
+   "network": "mastercard",
+   "baseRate": 2,
+   "rules": [],
+   "source": "https://www.sofi.com/credit-card/",
+   "reviewed": "2026-12-28",
+   "note": "You get the full 2% when you redeem into a SoFi account or loan."
+  },
+  {
+   "id": "onepay-cashrewards",
+   "name": "OnePay CashRewards (Walmart)",
+   "issuer": "Synchrony",
+   "network": "mastercard",
+   "baseRate": 1.5,
+   "rules": [
+    {
+     "id": "onepay-cashrewards.walmart-plus",
+     "rate": 5,
+     "merchants": [
+      "walmart"
+     ],
+     "requirement": "I have Walmart+"
+    },
+    {
+     "id": "onepay-cashrewards.walmart",
+     "rate": 3,
+     "merchants": [
+      "walmart"
+     ]
+    }
+   ],
+   "source": "https://www.onepay.com/credit-card",
+   "reviewed": "2026-12-28"
+  },
+  {
+   "id": "paypal-cashback",
+   "name": "PayPal Cashback Mastercard",
+   "issuer": "Synchrony",
+   "network": "mastercard",
+   "baseRate": 1.5,
+   "rules": [],
+   "source": "https://www.paypal.com/us/digital-wallet/manage-money/paypal-cashback-mastercard",
+   "reviewed": "2026-12-28",
+   "note": "Paying through PayPal earns 3%."
+  },
+  {
+   "id": "sams-club-mastercard",
+   "name": "Sam's Club Mastercard",
+   "issuer": "Synchrony",
+   "network": "mastercard",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "sams-club-mastercard.gas",
+     "rate": 5,
+     "categories": [
+      "gas",
+      "evCharging"
+     ],
+     "cap": {
+      "dollars": 6000,
+      "period": "year"
+     }
+    },
+    {
+     "id": "sams-club-mastercard.dining",
+     "rate": 3,
+     "categories": [
+      "dining"
+     ]
+    },
+    {
+     "id": "sams-club-mastercard.plus",
+     "rate": 3,
+     "merchants": [
+      "sams-club"
+     ],
+     "requirement": "I have Sam's Club Plus"
+    }
+   ],
+   "source": "https://www.samsclub.com/credit",
+   "reviewed": "2026-12-28",
+   "note": "Rewards are paid in Sam's Cash, up to $5,000 a year."
+  },
+  {
+   "id": "venmo-visa",
+   "name": "Venmo Credit Card",
+   "issuer": "Synchrony",
+   "network": "visa",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "venmo-visa.three",
+     "rate": 3,
+     "categories": [
+      "dining",
+      "entertainment",
+      "streaming"
+     ]
+    }
+   ],
+   "source": "https://venmo.com/about/creditcard",
+   "reviewed": "2026-12-28",
+   "note": "Paying with Venmo also earns 3%, and split purchases can earn 1% more."
+  },
+  {
+   "id": "verizon-visa",
+   "name": "Verizon Visa",
+   "issuer": "Synchrony",
+   "network": "visa",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "verizon-visa.four",
+     "rate": 4,
+     "categories": [
+      "groceries",
+      "dining",
+      "gas",
+      "evCharging"
+     ],
+     "merchants": [
+      "verizon"
+     ]
+    }
+   ],
+   "source": "https://www.verizon.com/financial-services/verizon-visa-card/",
+   "reviewed": "2026-12-28",
+   "note": "Rewards are Verizon Dollars. Verizon bills earn 1%."
+  },
+  {
+   "id": "td-cash",
+   "name": "Cash",
+   "issuer": "TD Bank",
+   "network": "visa",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "td-cash.three",
+     "rate": 3,
+     "options": [
+      {
+       "name": "Dining",
+       "categories": [
+        "dining"
+       ]
+      },
+      {
+       "name": "Entertainment",
+       "categories": [
+        "entertainment"
+       ]
+      },
+      {
+       "name": "Gas stations",
+       "categories": [
+        "gas"
+       ]
+      },
+      {
+       "name": "Grocery stores",
+       "categories": [
+        "groceries"
+       ]
+      },
+      {
+       "name": "Travel",
+       "categories": [
+        "airline",
+        "hotel",
+        "otherTravel"
+       ]
+      }
+     ],
+     "choiceCount": 1
+    },
+    {
+     "id": "td-cash.two",
+     "rate": 2,
+     "options": [
+      {
+       "name": "Dining",
+       "categories": [
+        "dining"
+       ]
+      },
+      {
+       "name": "Entertainment",
+       "categories": [
+        "entertainment"
+       ]
+      },
+      {
+       "name": "Gas stations",
+       "categories": [
+        "gas"
+       ]
+      },
+      {
+       "name": "Grocery stores",
+       "categories": [
+        "groceries"
+       ]
+      },
+      {
+       "name": "Travel",
+       "categories": [
+        "airline",
+        "hotel",
+        "otherTravel"
+       ]
+      }
+     ],
+     "choiceCount": 1
+    }
+   ],
+   "source": "https://www.td.com/us/en/personal-banking/credit-cards",
+   "reviewed": "2026-12-28"
+  },
+  {
+   "id": "td-double-up",
+   "name": "Double Up",
+   "issuer": "TD Bank",
+   "network": "visa",
+   "baseRate": 2,
+   "rules": [],
+   "source": "https://www.td.com/us/en/personal-banking/credit-cards",
+   "reviewed": "2026-12-28"
+  },
+  {
+   "id": "td-first-class",
+   "name": "First Class",
+   "issuer": "TD Bank",
+   "network": "visa",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "td-first-class.three",
+     "rate": 3,
+     "categories": [
+      "dining",
+      "airline",
+      "hotel",
+      "otherTravel"
+     ]
+    }
+   ],
+   "source": "https://www.td.com/us/en/personal-banking/credit-cards",
+   "reviewed": "2026-12-28",
+   "program": "td-miles"
+  },
+  {
+   "id": "target-mastercard",
+   "name": "Target Circle Mastercard",
+   "issuer": "TD Bank",
+   "network": "mastercard",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "target-mastercard.target",
+     "rate": 5,
+     "merchants": [
+      "target"
+     ]
+    },
+    {
+     "id": "target-mastercard.two",
+     "rate": 2,
+     "categories": [
+      "dining",
+      "gas"
+     ]
+    }
+   ],
+   "source": "https://www.target.com/circlecard",
+   "reviewed": "2026-12-28",
+   "note": "The 5% at Target is a discount at the register."
+  },
+  {
+   "id": "truist-enjoy-beyond",
+   "name": "Enjoy Beyond",
+   "issuer": "Truist",
+   "network": "visa",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "truist-enjoy-beyond.three",
+     "rate": 3,
+     "categories": [
+      "airline",
+      "hotel"
+     ],
+     "merchants": [
+      "hertz"
+     ]
+    },
+    {
+     "id": "truist-enjoy-beyond.dining",
+     "rate": 2,
+     "categories": [
+      "dining"
+     ]
+    }
+   ],
+   "source": "https://www.truist.com/credit-cards",
+   "reviewed": "2026-12-28",
+   "program": "truist",
+   "note": "Car rentals also earn 3x."
+  },
+  {
+   "id": "truist-enjoy-cash-flat",
+   "name": "Enjoy Cash (1.5%)",
+   "issuer": "Truist",
+   "network": "visa",
+   "baseRate": 1.5,
+   "rules": [],
+   "source": "https://www.truist.com/credit-cards",
+   "reviewed": "2026-12-28"
+  },
+  {
+   "id": "truist-enjoy-cash",
+   "name": "Enjoy Cash (3-2-1%)",
+   "issuer": "Truist",
+   "network": "visa",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "truist-enjoy-cash.gas",
+     "rate": 3,
+     "categories": [
+      "gas",
+      "evCharging"
+     ],
+     "cap": {
+      "dollars": 1000,
+      "period": "month"
+     }
+    },
+    {
+     "id": "truist-enjoy-cash.two",
+     "rate": 2,
+     "categories": [
+      "utilities",
+      "groceries"
+     ],
+     "cap": {
+      "dollars": 1000,
+      "period": "month"
+     }
+    }
+   ],
+   "source": "https://www.truist.com/credit-cards",
+   "reviewed": "2026-12-28",
+   "note": "The $1,000 monthly limit is shared."
+  },
+  {
+   "id": "truist-enjoy-travel",
+   "name": "Enjoy Travel",
+   "issuer": "Truist",
+   "network": "visa",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "truist-enjoy-travel.two",
+     "rate": 2,
+     "categories": [
+      "airline",
+      "hotel"
+     ],
+     "merchants": [
+      "hertz"
+     ]
+    }
+   ],
+   "source": "https://www.truist.com/credit-cards",
+   "reviewed": "2026-12-28",
+   "program": "truist",
+   "note": "Car rentals also earn 2x."
+  },
+  {
+   "id": "us-bank-altitude-connect",
+   "name": "Altitude Connect",
+   "issuer": "U.S. Bank",
+   "network": "visa",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "us-bank-altitude-connect.travel",
+     "rate": 4,
+     "categories": [
+      "airline",
+      "hotel",
+      "otherTravel",
+      "transit"
+     ]
+    },
+    {
+     "id": "us-bank-altitude-connect.gas",
+     "rate": 4,
+     "categories": [
+      "gas",
+      "evCharging"
+     ],
+     "excludedMerchants": [
+      "costco-gas"
+     ],
+     "cap": {
+      "dollars": 1000,
+      "period": "quarter"
+     }
+    },
+    {
+     "id": "us-bank-altitude-connect.two",
+     "rate": 2,
+     "categories": [
+      "dining",
+      "groceries",
+      "streaming"
+     ]
+    }
+   ],
+   "source": "https://www.usbank.com/credit-cards/altitude-connect-visa-signature-credit-card.html",
+   "reviewed": "2026-12-28",
+   "program": "us-bank-points",
+   "note": "Higher rates for trips booked through the issuer's travel site are not included."
+  },
+  {
+   "id": "us-bank-altitude-go",
+   "name": "Altitude Go",
+   "issuer": "U.S. Bank",
+   "network": "visa",
+   "baseRate": 1,
+   "rules": [
+    {
+     "rate": 4,
+     "categories": [
+      "dining"
+     ],
+     "cap": {
+      "dollars": 2000,
+      "period": "quarter"
+     },
+     "id": "us-bank-altitude-go.dining"
+    },
+    {
+     "rate": 2,
+     "categories": [
+      "groceries",
+      "gas",
+      "evCharging",
+      "streaming"
+     ],
+     "excludedMerchants": [
+      "costco-gas"
+     ],
+     "id": "us-bank-altitude-go.two"
+    }
+   ],
+   "source": "https://www.usbank.com/credit-cards/altitude-go-visa-signature-credit-card.html",
+   "reviewed": "2026-12-28",
+   "program": "us-bank-points"
+  },
+  {
+   "id": "us-bank-smartly",
+   "name": "Bank Smartly",
+   "issuer": "U.S. Bank",
+   "network": "visa",
+   "baseRate": 2,
+   "rules": [
+    {
+     "id": "us-bank-smartly.100k",
+     "rate": 4,
+     "categories": [
+      "dining",
+      "groceries",
+      "superstore",
+      "wholesaleClub",
+      "gas",
+      "evCharging",
+      "transit",
+      "airline",
+      "hotel",
+      "otherTravel",
+      "drugstore",
+      "homeImprovement",
+      "departmentStore",
+      "onlineRetail",
+      "streaming",
+      "entertainment",
+      "fitness",
+      "telecom",
+      "utilities",
+      "other"
+     ],
+     "requirement": "My qualifying balance is $100,000 or more",
+     "cap": {
+      "dollars": 10000,
+      "period": "month"
+     }
+    },
+    {
+     "id": "us-bank-smartly.50k",
+     "rate": 3,
+     "categories": [
+      "dining",
+      "groceries",
+      "superstore",
+      "wholesaleClub",
+      "gas",
+      "evCharging",
+      "transit",
+      "airline",
+      "hotel",
+      "otherTravel",
+      "drugstore",
+      "homeImprovement",
+      "departmentStore",
+      "onlineRetail",
+      "streaming",
+      "entertainment",
+      "fitness",
+      "telecom",
+      "utilities",
+      "other"
+     ],
+     "requirement": "My qualifying balance is $50,000 to $99,999",
+     "cap": {
+      "dollars": 10000,
+      "period": "month"
+     }
+    },
+    {
+     "id": "us-bank-smartly.10k",
+     "rate": 2.5,
+     "categories": [
+      "dining",
+      "groceries",
+      "superstore",
+      "wholesaleClub",
+      "gas",
+      "evCharging",
+      "transit",
+      "airline",
+      "hotel",
+      "otherTravel",
+      "drugstore",
+      "homeImprovement",
+      "departmentStore",
+      "onlineRetail",
+      "streaming",
+      "entertainment",
+      "fitness",
+      "telecom",
+      "utilities",
+      "other"
+     ],
+     "requirement": "My qualifying balance is $10,000 to $49,999",
+     "cap": {
+      "dollars": 10000,
+      "period": "month"
+     }
+    }
+   ],
+   "source": "https://www.usbank.com/credit-cards/bank-smartly-visa-signature-credit-card.html",
+   "reviewed": "2026-12-28"
+  },
+  {
+   "id": "us-bank-cash-plus",
+   "name": "Cash+",
+   "issuer": "U.S. Bank",
+   "network": "visa",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "us-bank-cash-plus.five",
+     "rate": 5,
+     "options": [
+      {
+       "name": "TV, internet and streaming",
+       "categories": [
+        "streaming"
+       ]
+      },
+      {
+       "name": "Cell phone providers",
+       "categories": [
+        "telecom"
+       ]
+      },
+      {
+       "name": "Department stores",
+       "categories": [
+        "departmentStore"
+       ]
+      },
+      {
+       "name": "Home utilities",
+       "categories": [
+        "utilities"
+       ]
+      },
+      {
+       "name": "Gyms",
+       "categories": [
+        "fitness"
+       ]
+      },
+      {
+       "name": "Ground transportation",
+       "categories": [
+        "transit"
+       ]
+      }
+     ],
+     "choiceCount": 2,
+     "cap": {
+      "dollars": 2000,
+      "period": "quarter"
+     }
+    },
+    {
+     "id": "us-bank-cash-plus.two",
+     "rate": 2,
+     "excludedMerchants": [
+      "costco-gas"
+     ],
+     "options": [
+      {
+       "name": "Gas and EV charging",
+       "categories": [
+        "gas",
+        "evCharging"
+       ]
+      },
+      {
+       "name": "Restaurants",
+       "categories": [
+        "dining"
+       ]
+      },
+      {
+       "name": "Grocery stores",
+       "categories": [
+        "groceries"
+       ]
+      }
+     ],
+     "choiceCount": 1
+    }
+   ],
+   "source": "https://www.usbank.com/credit-cards/cash-plus-visa-signature-credit-card.html",
+   "reviewed": "2026-12-28",
+   "note": "You must choose your categories with U.S. Bank every quarter. Fast food, furniture, electronics, clothing, sporting goods and movie theaters are 5% choices the app cannot track yet."
+  },
+  {
+   "id": "usaa-cashback-plus",
+   "name": "Cashback Rewards Plus",
+   "issuer": "USAA",
+   "network": "amex",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "usaa-cashback-plus.gas",
+     "rate": 5,
+     "categories": [
+      "gas"
+     ],
+     "cap": {
+      "dollars": 3000,
+      "period": "year"
+     }
+    },
+    {
+     "id": "usaa-cashback-plus.groceries",
+     "rate": 3,
+     "categories": [
+      "groceries"
+     ],
+     "cap": {
+      "dollars": 3000,
+      "period": "year"
+     }
+    }
+   ],
+   "source": "https://www.usaa.com/banking/credit-cards-public/cash-back/rewards-plus/",
+   "reviewed": "2026-12-28",
+   "note": "Military base purchases earn 5%, up to $5,000 a year."
+  },
+  {
+   "id": "usaa-rewards-amex",
+   "name": "Rewards American Express",
+   "issuer": "USAA",
+   "network": "amex",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "usaa-rewards-amex.dining",
+     "rate": 3,
+     "categories": [
+      "dining"
+     ]
+    },
+    {
+     "id": "usaa-rewards-amex.two",
+     "rate": 2,
+     "categories": [
+      "gas",
+      "groceries"
+     ]
+    }
+   ],
+   "source": "https://www.usaa.com/banking/credit-cards-public/rewards/american-express/",
+   "reviewed": "2026-12-28",
+   "program": "usaa"
+  },
+  {
+   "id": "upgrade-cash-rewards",
+   "name": "Upgrade OneCard Cash Rewards",
+   "issuer": "Upgrade",
+   "network": "visa",
+   "baseRate": 1.5,
+   "rules": [],
+   "source": "https://www.upgrade.com/credit-card/onecard-cash-rewards/",
+   "reviewed": "2026-12-28"
+  },
+  {
+   "id": "wells-fargo-active-cash",
+   "name": "Active Cash",
+   "issuer": "Wells Fargo",
+   "network": "visa",
+   "baseRate": 2,
+   "rules": [],
+   "source": "https://creditcards.wellsfargo.com/active-cash-credit-card/",
+   "reviewed": "2026-12-28"
+  },
+  {
+   "id": "wells-fargo-autograph",
+   "name": "Autograph",
+   "issuer": "Wells Fargo",
+   "network": "visa",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "wells-fargo-autograph.three",
+     "rate": 3,
+     "categories": [
+      "dining",
+      "streaming",
+      "telecom",
+      "gas",
+      "evCharging",
+      "airline",
+      "hotel",
+      "otherTravel",
+      "transit"
+     ],
+     "excludedMerchants": [
+      "costco-gas"
+     ]
+    }
+   ],
+   "source": "https://www.wellsfargo.com/credit-cards/autograph-visa/terms/",
+   "reviewed": "2026-12-28",
+   "program": "wells-fargo-rewards"
+  },
+  {
+   "id": "wells-fargo-autograph-journey",
+   "name": "Autograph Journey",
+   "issuer": "Wells Fargo",
+   "network": "visa",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "wells-fargo-autograph-journey.hotel",
+     "rate": 5,
+     "categories": [
+      "hotel"
+     ]
+    },
+    {
+     "id": "wells-fargo-autograph-journey.airline",
+     "rate": 4,
+     "categories": [
+      "airline"
+     ]
+    },
+    {
+     "id": "wells-fargo-autograph-journey.three",
+     "rate": 3,
+     "categories": [
+      "dining",
+      "otherTravel"
+     ]
+    }
+   ],
+   "source": "https://www.wellsfargo.com/credit-cards/autograph-journey-visa/terms/",
+   "reviewed": "2026-12-28",
+   "program": "wells-fargo-rewards"
+  },
+  {
+   "id": "choice-privileges",
+   "name": "Choice Privileges",
+   "issuer": "Wells Fargo",
+   "network": "mastercard",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "choice-privileges.choice",
+     "rate": 5,
+     "merchants": [
+      "choice"
+     ]
+    },
+    {
+     "id": "choice-privileges.bonus",
+     "rate": 3,
+     "categories": [
+      "groceries",
+      "telecom",
+      "homeImprovement",
+      "gas",
+      "evCharging"
+     ]
+    }
+   ],
+   "source": "https://www.wellsfargo.com/credit-cards/choice/terms/",
+   "reviewed": "2026-12-28",
+   "program": "choice-privileges"
+  },
+  {
+   "id": "choice-privileges-select",
+   "name": "Choice Privileges Select",
+   "issuer": "Wells Fargo",
+   "network": "mastercard",
+   "baseRate": 1,
+   "rules": [
+    {
+     "id": "choice-privileges-select.choice",
+     "rate": 10,
+     "merchants": [
+      "choice"
+     ]
+    },
+    {
+     "id": "choice-privileges-select.bonus",
+     "rate": 5,
+     "categories": [
+      "groceries",
+      "telecom",
+      "homeImprovement",
+      "gas",
+      "evCharging"
+     ]
+    }
+   ],
+   "source": "https://www.wellsfargo.com/credit-cards/choice-select/terms/",
+   "reviewed": "2026-12-28",
+   "program": "choice-privileges"
+  },
+  {
+   "id": "one-key",
+   "name": "One Key (Expedia)",
+   "issuer": "Wells Fargo",
+   "network": "mastercard",
+   "baseRate": 1.5,
+   "rules": [
+    {
+     "id": "one-key.three",
+     "rate": 3,
+     "categories": [
+      "groceries",
+      "dining",
+      "gas",
+      "evCharging"
+     ]
+    }
+   ],
+   "source": "https://www.wellsfargo.com/credit-cards/documents/one-key-terms/?subproduct_code=OW&tabularIndicator=N",
+   "reviewed": "2026-12-28",
+   "note": "Rewards are OneKeyCash, for Expedia, Hotels.com and Vrbo. Those sites also earn 3%."
+  },
+  {
+   "id": "one-key-plus",
+   "name": "One Key+ (Expedia)",
+   "issuer": "Wells Fargo",
+   "network": "mastercard",
+   "baseRate": 2,
+   "rules": [
+    {
+     "id": "one-key-plus.three",
+     "rate": 3,
+     "categories": [
+      "groceries",
+      "dining",
+      "gas",
+      "evCharging"
+     ]
+    }
+   ],
+   "source": "https://www.wellsfargo.com/credit-cards/documents/one-key-plus-terms/?subproduct_code=OF&tabularIndicator=N",
+   "reviewed": "2026-12-28",
+   "note": "Rewards are OneKeyCash, for Expedia, Hotels.com and Vrbo. Those sites also earn 3%."
+  },
+  {
+   "id": "wells-fargo-reflect",
+   "name": "Reflect",
+   "issuer": "Wells Fargo",
+   "network": "visa",
+   "baseRate": 0,
+   "rules": [],
+   "source": "https://www.wellsfargo.com/credit-cards/reflect-visa/terms/",
+   "reviewed": "2026-12-28",
+   "note": "This card has no rewards."
+  }
+ ]
+}

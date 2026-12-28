@@ -1,0 +1,61 @@
+name: Check rates
+on:
+  schedule:
+    - cron: "17 14 * * *" # Mondays: every page. Other days: only pages left over from Monday.
+  workflow_dispatch:
+concurrency: check
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - run: sudo apt-get install -y -q poppler-utils >/dev/null
+      - run: python3 -m unittest
+      - name: Read the banks' pages
+        id: read
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          EVENT: ${{ github.event_name }}
+        run: |
+          if [ "$EVENT" = schedule ] && [ "$(date -u +%u)" != 1 ]; then
+            if [ "$(jq '.pending | length' state.json)" = 0 ]; then echo "Nothing left over"; exit 0; fi
+            python3 check.py --pending
+          else
+            python3 check.py
+          fi
+          python3 -m unittest
+          echo "ran=true" >> "$GITHUB_OUTPUT"
+      - name: Suggest changes and list what needs a person
+        if: steps.read.outputs.ran == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state.json
+          git diff --cached --quiet || git commit -q -m "Record the page check"
+          git push -q origin main
+          if [ -f out/pull-request.md ]; then
+            branch="rates-$(date -u +%F)-$GITHUB_RUN_NUMBER"
+            git switch -q -c "$branch"
+            git commit -q -m "Update card rates" catalog.json
+            git push -q origin "$branch"
+            gh pr create --base main --head "$branch" --title "Card rate changes, $(date -u +%F)" \
+              --body-file out/pull-request.md --assignee "$GITHUB_REPOSITORY_OWNER"
+          fi
+          title="Cards to check by hand"
+          issue=$(gh issue list --state open --search "\"$title\" in:title" --json number,title \
+            --jq "[.[] | select(.title == \"$title\")][0].number // empty")
+          if [ -z "$issue" ]; then
+            gh issue create --title "$title" --body-file out/by-hand.md --assignee "$GITHUB_REPOSITORY_OWNER"
+          else
+            gh issue edit "$issue" --body-file out/by-hand.md
+            if [ -f out/new-flags.md ]; then gh issue comment "$issue" --body-file out/new-flags.md; fi
+          fi

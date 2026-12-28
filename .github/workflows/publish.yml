@@ -1,0 +1,28 @@
+name: Publish rates
+on:
+  push:
+    branches: [main]
+    paths: [catalog.json, publish.py, .github/workflows/publish.yml]
+  workflow_dispatch:
+concurrency: publish
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 -m unittest
+      - run: python3 publish.py "https://$GITHUB_REPOSITORY_OWNER.github.io/smartpay-rates/catalog-v1.json" "$GITHUB_RUN_NUMBER"
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+      - uses: actions/deploy-pages@v5
+        id: deploy
