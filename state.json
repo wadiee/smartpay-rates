@@ -14,7 +14,7 @@
   "https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred": "146a8f28b3ce081380ab3742",
   "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve": "f69b664d37163a68ff971954",
   "https://creditcards.chase.com/travel-credit-cards/aircanada/aeroplan": "0a26d0002d1b4174c5f1d738",
-  "https://creditcards.chase.com/travel-credit-cards/avios/aer-lingus": "93118be52e0f73236f8c9a4d",
+  "https://creditcards.chase.com/travel-credit-cards/avios/aer-lingus": "d90697d33dd58a197fb79984",
   "https://creditcards.chase.com/travel-credit-cards/avios/british-airways": "81b9b820295ffcce8d9047bf",
   "https://creditcards.chase.com/travel-credit-cards/avios/iberia": "6936167be469b54bd3bfa49e",
   "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/one-rewards": "4a7e3aafce6ae29f4b934efb",
@@ -89,6 +89,7 @@
   "https://www.mtb.com/personal/credit-cards/card-with-rewards": "cb119581e4d0d25606452231",
   "https://www.navyfederal.org/loans-cards/credit-cards.html": "5d6dc26289d3f294e0adbb74",
   "https://www.onepay.com/credit-card": "0cc1f380fdd4534eeb581163",
+  "https://www.paypal.com/us/digital-wallet/manage-money/paypal-cashback-mastercard": "fa4b1d7fa03f2e4a895b6e3e",
   "https://www.penfed.org/credit-cards/compare-credit-cards": "5a3b65614e0fa385bc5dec4e",
   "https://www.penfed.org/credit-cards/platinum-rewards-visa": "c92329f69a850adc322142c9",
   "https://www.penfed.org/credit-cards/power-cash-rewards-visa": "eea1862db901ce6debe81f0b",
@@ -110,7 +111,68 @@
   "https://www.wellsfargo.com/credit-cards/choice/terms/": "d194d13a30f8ed12c2ceba60",
   "https://www.wellsfargo.com/credit-cards/reflect-visa/terms/": "379cc139f6fd17f8d1240b23"
  },
- "pending": {},
+ "pending": {
+  "https://creditcards.chase.com/cash-back-credit-cards/amazon-prime-rewards": {
+   "mark": "5dbd594749c3274a284609f0",
+   "cards": []
+  },
+  "https://creditcards.chase.com/cash-back-credit-cards/doordash": {
+   "mark": "1bf6d87ec41d3ff11042376b",
+   "cards": []
+  },
+  "https://creditcards.chase.com/cash-back-credit-cards/freedom/flex": {
+   "mark": "e0b6e37f5b91ea0536ba5028",
+   "cards": []
+  },
+  "https://creditcards.chase.com/cash-back-credit-cards/freedom/rise": {
+   "mark": "6b98cb5367d048e7c3b82290",
+   "cards": []
+  },
+  "https://creditcards.chase.com/cash-back-credit-cards/freedom/unlimited": {
+   "mark": "86813842fb8ed4dea8b6e4e9",
+   "cards": []
+  },
+  "https://creditcards.chase.com/rewards-credit-cards/disney/premier": {
+   "mark": "6bfe40a9a2e901657bb29234",
+   "cards": []
+  },
+  "https://creditcards.chase.com/rewards-credit-cards/disney/rewards": {
+   "mark": "a2e11ff50bb43b5cf122853b",
+   "cards": []
+  },
+  "https://creditcards.chase.com/travel-credit-cards/aircanada/aeroplan": {
+   "mark": "d91e556ef673e365f719faee",
+   "cards": []
+  },
+  "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier": {
+   "mark": "15e813946edb65c82467c31b",
+   "cards": []
+  },
+  "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier-select": {
+   "mark": "e0f882ccbf01dd05a597991f",
+   "cards": []
+  },
+  "https://creditcards.chase.com/travel-credit-cards/southwest/plus": {
+   "mark": "9a9b2ae5302aefc7066310a6",
+   "cards": []
+  },
+  "https://creditcards.chase.com/travel-credit-cards/united/united-explorer": {
+   "mark": "68ca76c474792da09f6efb4b",
+   "cards": []
+  },
+  "https://creditcards.chase.com/travel-credit-cards/united/united-quest": {
+   "mark": "39493290ed1b15c3a11d52e5",
+   "cards": []
+  },
+  "https://creditcards.wellsfargo.com/active-cash-credit-card/": {
+   "mark": "174455d09e89f245075835a5",
+   "cards": []
+  },
+  "https://www.target.com/circlecard": {
+   "mark": "c87cf653764d043e334a7fea",
+   "cards": []
+  }
+ },
  "flags": {},
  "unreadable": {
   "https://cards.barclaycardus.com/banking/cards/jetblue-plus-card/": "HTTP 403",
@@ -126,7 +188,6 @@
   "https://www.bankofamerica.com/credit-cards/products/premium-rewards-elite-credit-card/": "page opened without any rates",
   "https://www.bankofamerica.com/credit-cards/products/royal-one-plus-credit-card/": "page opened without any rates",
   "https://www.bankofamerica.com/credit-cards/products/unlimited-cash-back-credit-card/": "page opened without any rates",
-  "https://www.paypal.com/us/digital-wallet/manage-money/paypal-cashback-mastercard": "HTTP 403",
   "https://www.regions.com/personal-banking/credit-cards": "refused",
   "https://www.samsclub.com/credit": "page opened without any rates",
   "https://www.usaa.com/banking/credit-cards-public/cash-back/rewards-plus/": "refused",
