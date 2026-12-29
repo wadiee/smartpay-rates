@@ -293,7 +293,8 @@
    "63f0ae7abd25744aa6bba065"
   ],
   "https://www.target.com/circlecard": [
-   "1b2498db3ada3d7f52eb1e46"
+   "1b2498db3ada3d7f52eb1e46",
+   "ed58f8010139373a9673641c"
   ],
   "https://www.td.com/us/en/personal-banking/credit-cards": [
    "d308d978181f4f6171cd67c9"
@@ -335,23 +336,7 @@
    "71eb8557b6f1f97e3a8c6744"
   ]
  },
- "pending": {
-  "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier": {
-   "mark": "15f979efafbb05ac0cc9849e",
-   "cards": [],
-   "differs": false
-  },
-  "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier-select": {
-   "mark": "e13b63c1dd0b84d292833bfe",
-   "cards": [],
-   "differs": false
-  },
-  "https://www.target.com/circlecard": {
-   "mark": "ed58f8010139373a9673641c",
-   "cards": [],
-   "differs": false
-  }
- },
+ "pending": {},
  "flags": {},
  "unreadable": {
   "https://cards.barclaycardus.com/banking/cards/jetblue-plus-card/": "HTTP 403",
