@@ -4442,10 +4442,10 @@
    "name": "Active Cash",
    "issuer": "Wells Fargo",
    "network": "visa",
-   "baseRate": 1,
+   "baseRate": 2,
    "rules": [],
    "source": "https://creditcards.wellsfargo.com/active-cash-credit-card/",
-   "reviewed": "2026-12-28"
+   "reviewed": "2026-12-29"
   },
   {
    "id": "wells-fargo-autograph",
