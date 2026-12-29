@@ -154,10 +154,10 @@ def fetch(wanted):
 
 
 def wording(text):
-    """The words around each rate, without interest rates."""
-    found = re.finditer(r"(?<![\d.,])\d{1,2}(?:\.\d+)?\s*(?:%|percent|[x×](?!\w)|points?\b|miles?\b)(?:[^\w.;]+\w+){0,6}", text, re.I)
+    """The words around each rate, without interest rates such as 27.49% and discounts such as 10% off."""
+    found = re.finditer(r"(?<![\d.,])(?!\d\d\.\d\d)\d{1,2}(?:\.\d+)?\s*(?:%|percent|[x×](?!\w)|points?\b|miles?\b)(?:[^\w.;]+\w+){0,6}", text, re.I)
     return sorted({re.sub(r"\W+", " ", m[0].lower()) + ("%" if "%" in m[0] else "") for m in found
-                   if not re.search(r"\bAPR\b", m[0])})
+                   if not re.search(r"\bAPR\b|%\s*(?:off|or more)\b", m[0], re.I)})
 
 
 def fingerprint(text):

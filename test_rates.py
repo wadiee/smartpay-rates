@@ -77,6 +77,8 @@ class PageTests(unittest.TestCase):
     def test_fingerprint_ignores_everything_but_rates(self):
         one = pages.fingerprint("Welcome! Earn 3% back on dining. Copyright 2026")
         self.assertEqual(one, pages.fingerprint("Hello. Earn 3%  back on dining. Copyright 2026 Bank"))
+        self.assertEqual(one, pages.fingerprint("Earn 3% back on dining. 18.49% to 27.49% variable. 10% off tours. 19.99% APR"))
+        self.assertNotEqual(one, pages.fingerprint("Welcome! Earn 1.25X on all. Earn 3% back on dining"))
         self.assertNotEqual(one, pages.fingerprint("Welcome! Earn 4% back on dining. Copyright 2026"))
 
     def test_refusals(self):
@@ -88,7 +90,7 @@ class CheckTests(unittest.TestCase):
     PAGE = "3% dining and gas. 4% dining and gas now! 1% elsewhere"
 
     def state(self, **pages_seen):
-        return {"pages": {URL: "old"}, "pending": {}, "flags": {}, "unreadable": {}, **pages_seen}
+        return {"pages": {URL: ["old"]}, "pending": {}, "flags": {}, "unreadable": {}, **pages_seen}
 
     def run_with(self, reply, catalog=None, state=None, problem=None):
         catalog, state = catalog or sample(), state or self.state()
@@ -104,7 +106,16 @@ class CheckTests(unittest.TestCase):
         self.assertEqual(len(proposals), 1)
         self.assertIn("| restaurants | 3 | 4 |", proposals[0])
         self.assertEqual(catalog["cards"][0]["rules"][0]["rate"], 4)
-        self.assertEqual(state["pages"][URL], pages.fingerprint(self.PAGE))
+        self.assertEqual(state["pages"][URL], [pages.fingerprint(self.PAGE)])
+
+    def test_page_versions_are_remembered_until_a_rate_changes(self):
+        mark = pages.fingerprint(self.PAGE)
+        _, _, state = self.run_with(answer())
+        self.assertEqual(state["pages"][URL], ["old", mark])
+        _, _, state = self.run_with(gemini.OutOfQuota, state=state)
+        self.assertEqual(state["pending"], {})
+        proposals, catalog, state = check.run(sample(), self.state(), {URL: (None, self.PAGE)}, None, DAY, learn=True), None, None
+        self.assertEqual(proposals, [])
 
     def test_nothing_changes_without_evidence(self):
         for reply in (answer(), None, answer(on_page=False), answer(rules=((9, ["dining"], "9% dining"),)),
@@ -120,7 +131,7 @@ class CheckTests(unittest.TestCase):
 
     def test_out_of_quota_waits(self):
         _, _, state = self.run_with(gemini.OutOfQuota)
-        self.assertEqual((state["pages"][URL], list(state["pending"])), ("old", [URL]))
+        self.assertEqual((state["pages"][URL], list(state["pending"])), (["old"], [URL]))
         _, _, state = self.run_with(answer(), state=state)
         self.assertEqual(state["pending"], {})
 
@@ -128,7 +139,7 @@ class CheckTests(unittest.TestCase):
         _, _, state = self.run_with(gemini.OutOfQuota, state=self.state(pages={}))
         self.assertEqual((state["pending"], list(state["pages"])), ({}, [URL]))
         _, _, state = self.run_with(gemini.OutOfQuota, problem="HTTP 403")
-        self.assertEqual((state["pages"][URL], state["unreadable"]), ("old", {URL: "HTTP 403"}))
+        self.assertEqual((state["pages"][URL], state["unreadable"]), (["old"], {URL: "HTTP 403"}))
 
     def test_page_text_cannot_format_or_notify(self):
         self.assertEqual(check.safe("a `b`\n@someone"), "`a b @someone`")

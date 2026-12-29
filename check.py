@@ -3,6 +3,7 @@
 
 Usage: python3 check.py            every page
        python3 check.py --pending  only pages left over because the free AI limit ran out
+       python3 check.py --learn    record more versions of each page, right after checking the catalog by hand
 """
 import argparse
 import collections
@@ -15,6 +16,8 @@ import catalog as cat
 import gemini
 import pages
 
+# Banks show several versions of a page, so each page keeps the last few versions that were checked.
+VERSIONS = 10
 STATE = cat.ROOT / "state.json"
 OUT = cat.ROOT / "out"
 
@@ -56,7 +59,7 @@ class Reader:
         raise gemini.OutOfQuota
 
 
-def run(catalog, state, fetched, read, today):
+def run(catalog, state, fetched, read, today, learn=False):
     """Compare fetched pages with the catalog. Returns the proposed changes as Markdown."""
     merchants = {m["id"]: m["name"] for m in catalog["merchants"]}
     seen, pending, flags = state["pages"], state["pending"], state["flags"]
@@ -69,20 +72,25 @@ def run(catalog, state, fetched, read, today):
         mark = pages.fingerprint(text)
         if url not in seen:
             # First sight of a page: the catalog was checked by hand when it was added.
-            seen[url] = mark
+            seen[url] = [mark]
             continue
-        if seen[url] == mark:
+        if mark in seen[url]:
             pending.pop(url, None)
             continue
-        done = pending.setdefault(url, {"mark": mark, "cards": []})
+        if learn:
+            seen[url] = [*seen[url], mark][-VERSIONS:]
+            pending.pop(url, None)
+            continue
+        done = pending.setdefault(url, {"mark": mark, "cards": [], "differs": False})
         if done["mark"] != mark:
-            done.update(mark=mark, cards=[])
+            done.update(mark=mark, cards=[], differs=False)
         for card in [c for c in catalog["cards"] if c["source"] == url and c["id"] not in done["cards"]]:
             try:
                 answer, model = read(card, text)
             except gemini.OutOfQuota:
                 break
             ours = cat.pairs(card["baseRate"], cat.current(card, today))
+            theirs = ours
             flags.pop(card["id"], None)
             if answer is None:
                 flags[card["id"]] = "The page changed, but the AI gave no usable answer."
@@ -99,8 +107,10 @@ def run(catalog, state, fetched, read, today):
                     else:
                         proposals.append(text_block)
             done["cards"].append(card["id"])
+            done["differs"] |= card["id"] in flags or answer is not None and ours != theirs
         else:
-            seen[url] = mark
+            # After a real change, forget older versions, so that changing back is noticed too.
+            seen[url] = [mark] if done["differs"] else [*seen[url], mark][-VERSIONS:]
             pending.pop(url)
     return proposals
 
@@ -136,6 +146,7 @@ def by_hand(catalog, state, manual, today):
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--pending", action="store_true")
+    parser.add_argument("--learn", action="store_true", help="accept every page as it is now, without asking the AI")
     args = parser.parse_args()
 
     today = dt.date.today().isoformat()
@@ -154,7 +165,7 @@ def main():
     if fetched and not args.pending and opened < len(fetched) / 4:
         raise SystemExit(f"Only {opened} of {len(fetched)} pages opened. Leaving everything as it was.")
     merchants = {m["id"]: m["name"] for m in catalog["merchants"]}
-    proposals = run(catalog, state, fetched, Reader(merchants).read, today)
+    proposals = run(catalog, state, fetched, Reader(merchants).read, today, args.learn)
     live = {card["source"] for card in catalog["cards"]}
     for part in ("pages", "pending", "unreadable"):
         state[part] = {url: value for url, value in sorted(state[part].items()) if url in live}

@@ -1,183 +1,344 @@
 {
  "pages": {
-  "https://api.robinhood.com/creditcard/legal/platinum-reward-terms": "57dccab532aa125996ee4088",
-  "https://creditcards.chase.com/cash-back-credit-cards/amazon-prime-rewards": "28576722589875ed2ce86c1d",
-  "https://creditcards.chase.com/cash-back-credit-cards/amazon-rewards": "d4533ce3619f45598cd74327",
-  "https://creditcards.chase.com/cash-back-credit-cards/doordash": "319ee68c642ae5661e62702f",
-  "https://creditcards.chase.com/cash-back-credit-cards/freedom/flex": "9b7d91fa751d906d5526d3a1",
-  "https://creditcards.chase.com/cash-back-credit-cards/freedom/rise": "f7947cf2dbb074be7699d81e",
-  "https://creditcards.chase.com/cash-back-credit-cards/freedom/unlimited": "dbb5174c8a32c4b178fdcb17",
-  "https://creditcards.chase.com/cash-back-credit-cards/instacart": "2e8279db05e79014fb259990",
-  "https://creditcards.chase.com/rewards-credit-cards/disney/inspire": "8ff2956c23cdf4e372c349b7",
-  "https://creditcards.chase.com/rewards-credit-cards/disney/premier": "4032e6d59e18424e82b6e99c",
-  "https://creditcards.chase.com/rewards-credit-cards/disney/rewards": "602b52422ef5534489b78838",
-  "https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred": "146a8f28b3ce081380ab3742",
-  "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve": "f69b664d37163a68ff971954",
-  "https://creditcards.chase.com/travel-credit-cards/aircanada/aeroplan": "0a26d0002d1b4174c5f1d738",
-  "https://creditcards.chase.com/travel-credit-cards/avios/aer-lingus": "d90697d33dd58a197fb79984",
-  "https://creditcards.chase.com/travel-credit-cards/avios/british-airways": "81b9b820295ffcce8d9047bf",
-  "https://creditcards.chase.com/travel-credit-cards/avios/iberia": "6936167be469b54bd3bfa49e",
-  "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/one-rewards": "4a7e3aafce6ae29f4b934efb",
-  "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier": "764b6fa494bd0431dc812855",
-  "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier-select": "8dbb80a3660375f8e85dfd62",
-  "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/bold": "753fbc75e4ac24c65280c5f0",
-  "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/boundless": "3c585f66b0243273f51108b5",
-  "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/bountiful": "702ebcbb7ab032e45289f6b9",
-  "https://creditcards.chase.com/travel-credit-cards/southwest/plus": "74a84c144078e5dceca747b5",
-  "https://creditcards.chase.com/travel-credit-cards/southwest/premier": "a64cc96a8f9aa50f4e0bc1e3",
-  "https://creditcards.chase.com/travel-credit-cards/southwest/priority": "a0ae20ec5cbef67fe2876761",
-  "https://creditcards.chase.com/travel-credit-cards/united/club-infinite": "5d7fb6f57706579f5cab0656",
-  "https://creditcards.chase.com/travel-credit-cards/united/united-explorer": "37bf8c1d5e8383295ed1164f",
-  "https://creditcards.chase.com/travel-credit-cards/united/united-gateway": "a1e03f0a787a60e9a04a0033",
-  "https://creditcards.chase.com/travel-credit-cards/united/united-quest": "5e5af115cbbb9fd9c63cf442",
-  "https://creditcards.chase.com/travel-credit-cards/world-of-hyatt-credit-card": "17ed2ac276cac62e48d704db",
-  "https://creditcards.wellsfargo.com/active-cash-credit-card/": "drill",
-  "https://global.americanexpress.com/card-benefits/detail/earn-membership-rewards-points/amex-green": "e5b47bb8a03450f42ebc082a",
-  "https://global.americanexpress.com/card-benefits/detail/earn-membership-rewards-points/gold": "cf77e8aa8b1247fd0bf77cae",
-  "https://global.americanexpress.com/card-benefits/detail/hilton-honors-bonus-points-aspire/hilton-aspire": "bac1cd6418cda44e8b6a51be",
-  "https://robinhood.com/creditcard": "381c5da64cd978051c219120",
-  "https://support.apple.com/en-us/120400": "acf49d70cd91f00d2cd4061f",
-  "https://venmo.com/about/creditcard": "8f50dd8239286451bc1ad326",
-  "https://www.americanexpress.com/content/dam/amex/en-us/company/legal/cardmember-agreements/public-site-2026-q2-pdf-cmas/cps-lending/blue-cash-preferred-06-30-2026.pdf": "15c5d4a01cc010e9aa21376f",
-  "https://www.americanexpress.com/en-us/credit-cards/credit-intel/amex-blue-cash-everyday-benefits/": "90b9edd1ebb4c0614979f3a2",
-  "https://www.americanexpress.com/us/credit-cards/card/hilton-honors-surpass/": "9a0cd1246d2072f7cf526a29",
-  "https://www.americanexpress.com/us/credit-cards/card/hilton-honors/": "0e5b4e316a98b15961883d23",
-  "https://www.americanexpress.com/us/credit-cards/card/platinum/": "85df153d725e50d6116a9ada",
-  "https://www.becu.org/everyday-banking/credit-card/cash-back-credit-card": "5c9ae11a986098b7b3e2d204",
-  "https://www.becu.org/everyday-banking/credit-card/rewards-points-credit-card": "ecb44646b24cf3011ca2ed94",
-  "https://www.bestbuy.com/site/misc/financing-rewards/pcmcat102500050032.c?id=pcmcat102500050032": "22db22804dee2ff14a7bcc33",
-  "https://www.bilt.com/card": "303f50ba7b5b1dc2a62b8a31",
-  "https://www.breadfinancial.com/en/bread-financial-cashback-card.html": "6350f674538d09a463f993b2",
-  "https://www.capitalone.com/credit-cards/bass-pro-shops/": "6cae4defeff529664ec223fd",
-  "https://www.capitalone.com/credit-cards/kohls/": "09c207be0f5f8180d51d486e",
-  "https://www.capitalone.com/credit-cards/platinum-secured/": "67796272d53ac3b77b6cfcc2",
-  "https://www.capitalone.com/credit-cards/platinum/": "67796272d53ac3b77b6cfcc2",
-  "https://www.capitalone.com/credit-cards/quicksilver-secured/": "5d5900926772bfff121d4e99",
-  "https://www.capitalone.com/credit-cards/quicksilver-student/": "690ccc01d9853236d4641d13",
-  "https://www.capitalone.com/credit-cards/quicksilver/": "527f35f9ac375b8a77784801",
-  "https://www.capitalone.com/credit-cards/quicksilverone/": "2ee574e4236094403cfc802d",
-  "https://www.capitalone.com/credit-cards/rei/": "a95f0dbf3ca28fe67579958f",
-  "https://www.capitalone.com/credit-cards/savor-student/": "2d7f003f1475ca9ff525506f",
-  "https://www.capitalone.com/credit-cards/savor/": "dd8ad6506a79995e843fbb7a",
-  "https://www.capitalone.com/credit-cards/t-mobile/": "b42394587b57e77f4229c573",
-  "https://www.capitalone.com/credit-cards/venture-x/": "ae6e975d7aee65d2c1dfac5b",
-  "https://www.capitalone.com/credit-cards/venture/": "0220d6eef62b018ed6a496e0",
-  "https://www.capitalone.com/credit-cards/ventureone/": "56fbbcf74afa6c9bcf7db436",
-  "https://www.citi.com/credit-cards/aadvantage-mile-up-credit-card": "4d4b6a1093e804a8ed326b55",
-  "https://www.citi.com/credit-cards/citi-aadvantage-executive-world-legend-mastercard": "a05d81421231c9f10e1c8a05",
-  "https://www.citi.com/credit-cards/citi-aadvantage-globe-mastercard": "a05d81421231c9f10e1c8a05",
-  "https://www.citi.com/credit-cards/citi-aadvantage-platinum-select-world-elite-mastercard": "2f2306c811bbe4ac9d97fd0b",
-  "https://www.citi.com/credit-cards/citi-att-pointsplus-credit-card": "650468e5016bb9edd6bb762d",
-  "https://www.citi.com/credit-cards/citi-double-cash-credit-card": "192d90ec03900238ffbab590",
-  "https://www.citi.com/credit-cards/citi-strata-credit-card": "0c55961b59e6f560a8d96cfc",
-  "https://www.citi.com/credit-cards/citi-strata-elite-credit-card": "9672a18b7c9f5289bbf00fd0",
-  "https://www.citi.com/credit-cards/citi-strata-premier-credit-card": "38b93970827f8efb19ed7b1d",
-  "https://www.citi.com/credit-cards/costco-anywhere-visa-card": "6989e0908a56765497f8c73e",
-  "https://www.citi.com/credit-cards/credit-card-rewards/citi-custom-cash-vs-double-cash-credit-card": "4c3343d95bfb47ee2cd8ab2a",
-  "https://www.delta.com/us/en/skymiles/airline-credit-cards/american-express-personal-cards": "69efe7ddcec6dc3e95d736a3",
-  "https://www.discover.com/credit-cards/cash-back/cashback-calendar.html": "8616e93ee6524658ca9a5638",
-  "https://www.discover.com/credit-cards/cash-back/chrome/": "cfe251f5f3a47fd28e02b020",
-  "https://www.discover.com/credit-cards/cash-back/nhl-card/": "78ca8e3299c99d321afd51b1",
-  "https://www.discover.com/credit-cards/secured-credit-card/": "46c2415bae91366a5532b6db",
-  "https://www.discover.com/credit-cards/student-credit-card/chrome-card/": "f4602c4201da059a1e552c8d",
-  "https://www.discover.com/credit-cards/student-credit-card/it-card/": "065dea3885b6f0e275fb59a8",
-  "https://www.discover.com/credit-cards/travel/": "a73991fd1647054f9ba0e519",
-  "https://www.fidelity.com/investing/manage-cash-credit-lending": "0789ad49a917bc0723fcd1ca",
-  "https://www.gemini.com/credit-card": "2af1441246855019dcbe7eef",
-  "https://www.jetblue.com/trueblue/credit-cards/jetblue-card-comparison": "8b897869edb3a72f757551af",
-  "https://www.marriott.com/credit-cards.mi": "f9dde7c33c6410778a9914c1",
-  "https://www.mtb.com/personal/credit-cards/card-with-rewards": "cb119581e4d0d25606452231",
-  "https://www.navyfederal.org/loans-cards/credit-cards.html": "5d6dc26289d3f294e0adbb74",
-  "https://www.onepay.com/credit-card": "0cc1f380fdd4534eeb581163",
-  "https://www.paypal.com/us/digital-wallet/manage-money/paypal-cashback-mastercard": "fa4b1d7fa03f2e4a895b6e3e",
-  "https://www.penfed.org/credit-cards/compare-credit-cards": "5a3b65614e0fa385bc5dec4e",
-  "https://www.penfed.org/credit-cards/platinum-rewards-visa": "c92329f69a850adc322142c9",
-  "https://www.penfed.org/credit-cards/power-cash-rewards-visa": "eea1862db901ce6debe81f0b",
-  "https://www.pnc.com/en/personal-banking/banking/credit-cards.html": "aa91f637ba5fc10f5e9fa4e9",
-  "https://www.sofi.com/credit-card/": "caaab1c18c23124999894d71",
-  "https://www.sofi.com/credit-card/everyday-cash/": "a4da0eb84b8d49cd313304b1",
-  "https://www.target.com/circlecard": "e1ffe7b5f6a0dc431f8a704e",
-  "https://www.td.com/us/en/personal-banking/credit-cards": "0c3075c663dd1e2d8c27ce61",
-  "https://www.truist.com/credit-cards": "0d417cba39b05ad9e6bbf0b2",
-  "https://www.upgrade.com/credit-card/onecard-cash-rewards/": "54aba7e69a9b445f2fba3600",
-  "https://www.usbank.com/credit-cards/altitude-connect-visa-signature-credit-card.html": "791bee05f2385999490370ba",
-  "https://www.usbank.com/credit-cards/altitude-go-visa-signature-credit-card.html": "b23b5e4669880fff706b4880",
-  "https://www.usbank.com/credit-cards/bank-smartly-visa-signature-credit-card.html": "922ddf3aee86f2675a202130",
-  "https://www.usbank.com/credit-cards/cash-plus-visa-signature-credit-card.html": "9f1bf791a1a06b8b1dc9ae47",
-  "https://www.verizon.com/financial-services/verizon-visa-card/": "30e53d62674c7175eb69b15b",
-  "https://www.wellsfargo.com/credit-cards/autograph-journey-visa/terms/": "30834a0c077e4098c249b65b",
-  "https://www.wellsfargo.com/credit-cards/autograph-visa/terms/": "b210842895ee00c6f995dcf1",
-  "https://www.wellsfargo.com/credit-cards/choice-select/terms/": "33c2e8f1f68261df2e6bba81",
-  "https://www.wellsfargo.com/credit-cards/choice/terms/": "d194d13a30f8ed12c2ceba60",
-  "https://www.wellsfargo.com/credit-cards/reflect-visa/terms/": "379cc139f6fd17f8d1240b23"
+  "https://api.robinhood.com/creditcard/legal/platinum-reward-terms": [
+   "57dccab532aa125996ee4088"
+  ],
+  "https://creditcards.chase.com/cash-back-credit-cards/amazon-prime-rewards": [
+   "aa5d140734b8b79b4ba9c61e"
+  ],
+  "https://creditcards.chase.com/cash-back-credit-cards/amazon-rewards": [
+   "500dc9c9483913ccd623ab20"
+  ],
+  "https://creditcards.chase.com/cash-back-credit-cards/doordash": [
+   "c9e182572fe0c01e08787fb7"
+  ],
+  "https://creditcards.chase.com/cash-back-credit-cards/freedom/flex": [
+   "c8eeeb6d783ca2d9d068eba3"
+  ],
+  "https://creditcards.chase.com/cash-back-credit-cards/freedom/rise": [
+   "c34ae56f6b701fd0d25d9e06"
+  ],
+  "https://creditcards.chase.com/cash-back-credit-cards/freedom/unlimited": [
+   "dfd23b7870891170ac776f57"
+  ],
+  "https://creditcards.chase.com/cash-back-credit-cards/instacart": [
+   "253e55f744f8ec97e3769fb4"
+  ],
+  "https://creditcards.chase.com/rewards-credit-cards/disney/inspire": [
+   "ef647f31e6257d70bbb39260"
+  ],
+  "https://creditcards.chase.com/rewards-credit-cards/disney/premier": [
+   "a98b7b1a3ea2aedfae47484c"
+  ],
+  "https://creditcards.chase.com/rewards-credit-cards/disney/rewards": [
+   "f0a1ba3d5ea96fb1ae1b171e"
+  ],
+  "https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred": [
+   "126875ae8ca8e38880eeb833"
+  ],
+  "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve": [
+   "258c2ea39dbfdf27851e27f5",
+   "b935e21e754a767b51a65036"
+  ],
+  "https://creditcards.chase.com/travel-credit-cards/aircanada/aeroplan": [
+   "91c67a5c03bd59a8760e932e"
+  ],
+  "https://creditcards.chase.com/travel-credit-cards/avios/aer-lingus": [
+   "9a3490473fd8233776000d66"
+  ],
+  "https://creditcards.chase.com/travel-credit-cards/avios/british-airways": [
+   "8fadaa0f5b69a4fb6af35016"
+  ],
+  "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/one-rewards": [
+   "686ed687783014df16134d5f",
+   "ad3b64ab985d8fbee2a71e98"
+  ],
+  "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier": [
+   "15f979efafbb05ac0cc9849e"
+  ],
+  "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier-select": [
+   "42b038677f47be9935378ffe"
+  ],
+  "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/bold": [
+   "74c0501764341c55606c36e4"
+  ],
+  "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/boundless": [
+   "9a8d0b5dc9ecb045733a8b9c"
+  ],
+  "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/bountiful": [
+   "1f7cacb3b1b99ac93e9b3ae7"
+  ],
+  "https://creditcards.chase.com/travel-credit-cards/southwest/plus": [
+   "9584e55aaccf0cfbdcd907fa"
+  ],
+  "https://creditcards.chase.com/travel-credit-cards/southwest/premier": [
+   "74df15522437c999a4cea468"
+  ],
+  "https://creditcards.chase.com/travel-credit-cards/southwest/priority": [
+   "427865a7acb42eb795683a1c",
+   "d7698977dfa8ee0e98648ddc"
+  ],
+  "https://creditcards.chase.com/travel-credit-cards/united/club-infinite": [
+   "1f7424e1f7582f9429a271c6",
+   "299a0fe6f8fb4c796d8be232"
+  ],
+  "https://creditcards.chase.com/travel-credit-cards/united/united-explorer": [
+   "0a59f463de25855c1fe0e02b"
+  ],
+  "https://creditcards.chase.com/travel-credit-cards/united/united-gateway": [
+   "0d46da446975bc0eb46e803e"
+  ],
+  "https://creditcards.chase.com/travel-credit-cards/united/united-quest": [
+   "396e24ed30ba2b5c9aa5dcd3"
+  ],
+  "https://creditcards.chase.com/travel-credit-cards/world-of-hyatt-credit-card": [
+   "231c304dcda2a486acbbfc1d"
+  ],
+  "https://creditcards.wellsfargo.com/active-cash-credit-card/": [
+   "26ef4347f854c888f704ca81"
+  ],
+  "https://global.americanexpress.com/card-benefits/detail/earn-membership-rewards-points/amex-green": [
+   "e5b47bb8a03450f42ebc082a"
+  ],
+  "https://global.americanexpress.com/card-benefits/detail/earn-membership-rewards-points/gold": [
+   "cf77e8aa8b1247fd0bf77cae"
+  ],
+  "https://global.americanexpress.com/card-benefits/detail/hilton-honors-bonus-points-aspire/hilton-aspire": [
+   "bac1cd6418cda44e8b6a51be"
+  ],
+  "https://robinhood.com/creditcard": [
+   "381c5da64cd978051c219120"
+  ],
+  "https://support.apple.com/en-us/120400": [
+   "1f31f9e6be89c572db754bc7"
+  ],
+  "https://venmo.com/about/creditcard": [
+   "8f50dd8239286451bc1ad326"
+  ],
+  "https://www.americanexpress.com/content/dam/amex/en-us/company/legal/cardmember-agreements/public-site-2026-q2-pdf-cmas/cps-lending/blue-cash-preferred-06-30-2026.pdf": [
+   "c3cbd48c6905baefcc212748"
+  ],
+  "https://www.americanexpress.com/en-us/credit-cards/credit-intel/amex-blue-cash-everyday-benefits/": [
+   "90b9edd1ebb4c0614979f3a2"
+  ],
+  "https://www.americanexpress.com/us/credit-cards/card/hilton-honors-surpass/": [
+   "9a0cd1246d2072f7cf526a29"
+  ],
+  "https://www.americanexpress.com/us/credit-cards/card/hilton-honors/": [
+   "0e5b4e316a98b15961883d23"
+  ],
+  "https://www.americanexpress.com/us/credit-cards/card/platinum/": [
+   "85df153d725e50d6116a9ada"
+  ],
+  "https://www.becu.org/everyday-banking/credit-card/cash-back-credit-card": [
+   "c49ab8874dc452dd619e53b0"
+  ],
+  "https://www.becu.org/everyday-banking/credit-card/rewards-points-credit-card": [
+   "80ef0fd7fae210fe4383fb7c"
+  ],
+  "https://www.bestbuy.com/site/misc/financing-rewards/pcmcat102500050032.c?id=pcmcat102500050032": [
+   "b300e730b658e01558893130"
+  ],
+  "https://www.bilt.com/card": [
+   "303f50ba7b5b1dc2a62b8a31"
+  ],
+  "https://www.breadfinancial.com/en/bread-financial-cashback-card.html": [
+   "3c29b0eb0c00ef37c75da277"
+  ],
+  "https://www.capitalone.com/credit-cards/bass-pro-shops/": [
+   "6cae4defeff529664ec223fd"
+  ],
+  "https://www.capitalone.com/credit-cards/kohls/": [
+   "09c207be0f5f8180d51d486e"
+  ],
+  "https://www.capitalone.com/credit-cards/platinum-secured/": [
+   "e3b0c44298fc1c149afbf4c8"
+  ],
+  "https://www.capitalone.com/credit-cards/platinum/": [
+   "e3b0c44298fc1c149afbf4c8"
+  ],
+  "https://www.capitalone.com/credit-cards/quicksilver-secured/": [
+   "9fa4b74b1af004c65306fa6d"
+  ],
+  "https://www.capitalone.com/credit-cards/quicksilver-student/": [
+   "88264516855920a44fb34656"
+  ],
+  "https://www.capitalone.com/credit-cards/quicksilver/": [
+   "01981e8f0ac941f471418f29"
+  ],
+  "https://www.capitalone.com/credit-cards/quicksilverone/": [
+   "f20bd98850387e281d4387bd"
+  ],
+  "https://www.capitalone.com/credit-cards/rei/": [
+   "46cf8e90a19658412a4d6eec"
+  ],
+  "https://www.capitalone.com/credit-cards/savor-student/": [
+   "708b90b48f0e3938caf7ed37"
+  ],
+  "https://www.capitalone.com/credit-cards/savor/": [
+   "b29aaf8b1093551df16aa740"
+  ],
+  "https://www.capitalone.com/credit-cards/t-mobile/": [
+   "b42394587b57e77f4229c573"
+  ],
+  "https://www.capitalone.com/credit-cards/venture-x/": [
+   "5e5bcb170a5c1f4e6c645058"
+  ],
+  "https://www.capitalone.com/credit-cards/venture/": [
+   "97f8df7c5beb13ec9c92cb4d"
+  ],
+  "https://www.capitalone.com/credit-cards/ventureone/": [
+   "c922803d69dcd1873b67027d"
+  ],
+  "https://www.citi.com/credit-cards/aadvantage-mile-up-credit-card": [
+   "4d4b6a1093e804a8ed326b55"
+  ],
+  "https://www.citi.com/credit-cards/citi-aadvantage-executive-world-legend-mastercard": [
+   "a05d81421231c9f10e1c8a05"
+  ],
+  "https://www.citi.com/credit-cards/citi-aadvantage-globe-mastercard": [
+   "a05d81421231c9f10e1c8a05"
+  ],
+  "https://www.citi.com/credit-cards/citi-aadvantage-platinum-select-world-elite-mastercard": [
+   "2f2306c811bbe4ac9d97fd0b"
+  ],
+  "https://www.citi.com/credit-cards/citi-att-pointsplus-credit-card": [
+   "650468e5016bb9edd6bb762d"
+  ],
+  "https://www.citi.com/credit-cards/citi-double-cash-credit-card": [
+   "192d90ec03900238ffbab590"
+  ],
+  "https://www.citi.com/credit-cards/citi-strata-credit-card": [
+   "0c55961b59e6f560a8d96cfc"
+  ],
+  "https://www.citi.com/credit-cards/citi-strata-elite-credit-card": [
+   "9672a18b7c9f5289bbf00fd0"
+  ],
+  "https://www.citi.com/credit-cards/citi-strata-premier-credit-card": [
+   "1e167209be281e2ff9f6de6a"
+  ],
+  "https://www.citi.com/credit-cards/costco-anywhere-visa-card": [
+   "6989e0908a56765497f8c73e"
+  ],
+  "https://www.citi.com/credit-cards/credit-card-rewards/citi-custom-cash-vs-double-cash-credit-card": [
+   "4c3343d95bfb47ee2cd8ab2a"
+  ],
+  "https://www.delta.com/us/en/skymiles/airline-credit-cards/american-express-personal-cards": [
+   "69efe7ddcec6dc3e95d736a3"
+  ],
+  "https://www.discover.com/credit-cards/cash-back/cashback-calendar.html": [
+   "8616e93ee6524658ca9a5638"
+  ],
+  "https://www.discover.com/credit-cards/cash-back/chrome/": [
+   "088cac4629b8056171e50402"
+  ],
+  "https://www.discover.com/credit-cards/cash-back/nhl-card/": [
+   "11a3804753026405be43314c"
+  ],
+  "https://www.discover.com/credit-cards/secured-credit-card/": [
+   "46c2415bae91366a5532b6db"
+  ],
+  "https://www.discover.com/credit-cards/student-credit-card/chrome-card/": [
+   "bf873a5834ca376d95abfb9d"
+  ],
+  "https://www.discover.com/credit-cards/student-credit-card/it-card/": [
+   "7237facdca6434cd130af287"
+  ],
+  "https://www.discover.com/credit-cards/travel/": [
+   "b28932f5111514183a5f8b5e"
+  ],
+  "https://www.fidelity.com/investing/manage-cash-credit-lending": [
+   "0789ad49a917bc0723fcd1ca"
+  ],
+  "https://www.gemini.com/credit-card": [
+   "2af1441246855019dcbe7eef"
+  ],
+  "https://www.jetblue.com/trueblue/credit-cards/jetblue-card-comparison": [
+   "c56689b6904f3f80fd925366"
+  ],
+  "https://www.marriott.com/credit-cards.mi": [
+   "f9dde7c33c6410778a9914c1"
+  ],
+  "https://www.mtb.com/personal/credit-cards/card-with-rewards": [
+   "15179424bf598285fa2cf363"
+  ],
+  "https://www.navyfederal.org/loans-cards/credit-cards.html": [
+   "925124f42e521602296df9e9"
+  ],
+  "https://www.onepay.com/credit-card": [
+   "0cc1f380fdd4534eeb581163"
+  ],
+  "https://www.paypal.com/us/digital-wallet/manage-money/paypal-cashback-mastercard": [
+   "fa4b1d7fa03f2e4a895b6e3e"
+  ],
+  "https://www.penfed.org/credit-cards/compare-credit-cards": [
+   "5a3b65614e0fa385bc5dec4e"
+  ],
+  "https://www.penfed.org/credit-cards/platinum-rewards-visa": [
+   "c92329f69a850adc322142c9"
+  ],
+  "https://www.penfed.org/credit-cards/power-cash-rewards-visa": [
+   "eea1862db901ce6debe81f0b"
+  ],
+  "https://www.pnc.com/en/personal-banking/banking/credit-cards.html": [
+   "b4f9f916ad67157564424447"
+  ],
+  "https://www.sofi.com/credit-card/": [
+   "caaab1c18c23124999894d71"
+  ],
+  "https://www.sofi.com/credit-card/everyday-cash/": [
+   "63f0ae7abd25744aa6bba065"
+  ],
+  "https://www.target.com/circlecard": [
+   "1b2498db3ada3d7f52eb1e46"
+  ],
+  "https://www.td.com/us/en/personal-banking/credit-cards": [
+   "d308d978181f4f6171cd67c9"
+  ],
+  "https://www.truist.com/credit-cards": [
+   "56164fd57ecc91aad2a56d01"
+  ],
+  "https://www.upgrade.com/credit-card/onecard-cash-rewards/": [
+   "54aba7e69a9b445f2fba3600"
+  ],
+  "https://www.usbank.com/credit-cards/altitude-connect-visa-signature-credit-card.html": [
+   "791bee05f2385999490370ba"
+  ],
+  "https://www.usbank.com/credit-cards/altitude-go-visa-signature-credit-card.html": [
+   "b23b5e4669880fff706b4880"
+  ],
+  "https://www.usbank.com/credit-cards/bank-smartly-visa-signature-credit-card.html": [
+   "922ddf3aee86f2675a202130"
+  ],
+  "https://www.usbank.com/credit-cards/cash-plus-visa-signature-credit-card.html": [
+   "9f1bf791a1a06b8b1dc9ae47"
+  ],
+  "https://www.verizon.com/financial-services/verizon-visa-card/": [
+   "f64c5584b8dcf87c0d3289a1"
+  ],
+  "https://www.wellsfargo.com/credit-cards/autograph-journey-visa/terms/": [
+   "82694cace2139cef12a8c68c"
+  ],
+  "https://www.wellsfargo.com/credit-cards/autograph-visa/terms/": [
+   "ef9b2c8f95906dde4f464ec8"
+  ],
+  "https://www.wellsfargo.com/credit-cards/choice-select/terms/": [
+   "f97848ca8cb9730d08a34e60"
+  ],
+  "https://www.wellsfargo.com/credit-cards/choice/terms/": [
+   "aecd84d1aec8dae2007b0882"
+  ],
+  "https://www.wellsfargo.com/credit-cards/reflect-visa/terms/": [
+   "71eb8557b6f1f97e3a8c6744"
+  ]
  },
- "pending": {
-  "https://creditcards.chase.com/cash-back-credit-cards/amazon-prime-rewards": {
-   "mark": "5dbd594749c3274a284609f0",
-   "cards": []
-  },
-  "https://creditcards.chase.com/cash-back-credit-cards/doordash": {
-   "mark": "1bf6d87ec41d3ff11042376b",
-   "cards": []
-  },
-  "https://creditcards.chase.com/cash-back-credit-cards/freedom/flex": {
-   "mark": "e0b6e37f5b91ea0536ba5028",
-   "cards": []
-  },
-  "https://creditcards.chase.com/cash-back-credit-cards/freedom/rise": {
-   "mark": "6b98cb5367d048e7c3b82290",
-   "cards": []
-  },
-  "https://creditcards.chase.com/cash-back-credit-cards/freedom/unlimited": {
-   "mark": "86813842fb8ed4dea8b6e4e9",
-   "cards": []
-  },
-  "https://creditcards.chase.com/rewards-credit-cards/disney/premier": {
-   "mark": "6bfe40a9a2e901657bb29234",
-   "cards": []
-  },
-  "https://creditcards.chase.com/rewards-credit-cards/disney/rewards": {
-   "mark": "a2e11ff50bb43b5cf122853b",
-   "cards": []
-  },
-  "https://creditcards.chase.com/travel-credit-cards/aircanada/aeroplan": {
-   "mark": "d91e556ef673e365f719faee",
-   "cards": []
-  },
-  "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier": {
-   "mark": "15e813946edb65c82467c31b",
-   "cards": []
-  },
-  "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier-select": {
-   "mark": "e0f882ccbf01dd05a597991f",
-   "cards": []
-  },
-  "https://creditcards.chase.com/travel-credit-cards/southwest/plus": {
-   "mark": "9a9b2ae5302aefc7066310a6",
-   "cards": []
-  },
-  "https://creditcards.chase.com/travel-credit-cards/united/united-explorer": {
-   "mark": "68ca76c474792da09f6efb4b",
-   "cards": []
-  },
-  "https://creditcards.chase.com/travel-credit-cards/united/united-quest": {
-   "mark": "39493290ed1b15c3a11d52e5",
-   "cards": []
-  },
-  "https://creditcards.wellsfargo.com/active-cash-credit-card/": {
-   "mark": "174455d09e89f245075835a5",
-   "cards": []
-  },
-  "https://www.target.com/circlecard": {
-   "mark": "c87cf653764d043e334a7fea",
-   "cards": []
-  }
- },
+ "pending": {},
  "flags": {},
  "unreadable": {
   "https://cards.barclaycardus.com/banking/cards/jetblue-plus-card/": "HTTP 403",
   "https://cards.barclaycardus.com/banking/cards/jetblue-premier-card/": "HTTP 403",
   "https://cards.barclaycardus.com/banking/cards/wyndham-rewards-earner-plus-card/": "HTTP 403",
+  "https://creditcards.chase.com/travel-credit-cards/avios/iberia": "page opened without any rates",
   "https://www.bankofamerica.com/credit-cards/": "page opened without any rates",
   "https://www.bankofamerica.com/credit-cards/products/air-france-credit-card/": "page opened without any rates",
   "https://www.bankofamerica.com/credit-cards/products/alaska-airlines-credit-card/": "page opened without any rates",

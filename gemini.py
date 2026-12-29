@@ -10,8 +10,8 @@ import urllib.request
 from catalog import CATEGORIES
 from pages import TLS
 
-# The free plan allows about 20 pages a day on each.
-MODELS = ["gemini-3.8-flash", "gemini-3.6-flash"]
+# Best first. The free plan allows roughly 10 to 20 pages a day on each.
+MODELS = ["gemini-4-helium", "gemini-3.8-flash", "gemini-4-hydrogen", "gemini-3.6-flash"]
 TRAVEL = "airline, hotel, transit and otherTravel"
 
 
