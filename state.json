@@ -335,10 +335,7 @@
   ]
  },
  "pending": {},
- "flags": {
-  "chase-freedom-flex": "This card has choices, dates or conditions, so change it by hand.\n\n### Chase Freedom Flex\n\n| Where | We have | Page says |\n|---|---|---|\n| restaurants | 5 | 3 |\n| supermarkets | 5 | none |\n\n[Bank's page](https://creditcards.chase.com/cash-back-credit-cards/freedom/flex). Read by gemini-4-helium. Its wording:\n\n- `Earn 1% on all other purchases.`\n- `Plus, earn 5% back on travel purchased through Chase Travel℠, 3% on dining including takeout and drugstores, and 1% on all other purchases.`",
-  "ihg-premier": "This card has choices, dates or conditions, so change it by hand.\n\n### Chase IHG One Rewards Premier\n\n| Where | We have | Page says |\n|---|---|---|\n| Hertz | 5 | none |\n| hotels booked directly with any hotel | 5 | none |\n| general travel such as car rental and cruises | 5 | none |\n| local transit, commuting, taxis and rideshare | 5 | none |\n\n[Bank's page](https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier). Read by gemini-3.8-flash. Its wording:\n\n- `Earn 3X points per $1 spent on all other purchases.`\n- `You'll earn 10 points for each $1 spent on qualifying purchases made at hotels participating in IHG One Rewards.`\n- `Earn 5X points on flights booked directly, car rental agencies, on dining, at grocery stores or gas stations.`"
- },
+ "flags": {},
  "unreadable": {
   "https://cards.barclaycardus.com/banking/cards/jetblue-plus-card/": "HTTP 403",
   "https://cards.barclaycardus.com/banking/cards/jetblue-premier-card/": "HTTP 403",

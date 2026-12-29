@@ -124,6 +124,15 @@ class CheckTests(unittest.TestCase):
             self.assertEqual((proposals, catalog), ([], sample()))
             self.assertEqual(len(state["flags"]), 0 if reply == answer() else 1)
 
+    def test_limited_time_rates_are_not_flagged(self):
+        catalog = sample()
+        catalog["cards"][0]["rules"].append({"id": "a.q", "rate": 5, "categories": ["dining", "transit"], "requirement": "Activate",
+                                             "validThrough": "2026-12-31"})
+        proposals, _, state = self.run_with(answer(), copy.deepcopy(catalog))
+        self.assertEqual((proposals, state["flags"]), ([], {}))
+        _, _, state = self.run_with(answer(rules=((4, ["dining", "gas"], "4% dining and gas now!"),)), catalog)
+        self.assertEqual(list(state["flags"]), ["a"])
+
     def test_special_card_is_flagged(self):
         catalog = sample(requirement="Activate")
         proposals, _, state = self.run_with(answer(rules=((4, ["dining", "gas"], "4% dining and gas now!"),)), catalog)

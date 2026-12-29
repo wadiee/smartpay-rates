@@ -125,6 +125,11 @@ def pairs(base, rules):
     return best
 
 
+def lasting(card, today):
+    """What the card earns without limited-time rates or ones the customer must activate."""
+    return pairs(card["baseRate"], [r for r in current(card, today) if "validThrough" not in r and "requirement" not in r])
+
+
 def number(value):
     return int(value) if float(value).is_integer() else value
 

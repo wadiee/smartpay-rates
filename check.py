@@ -98,6 +98,11 @@ def run(catalog, state, fetched, read, today, learn=False):
                 flags[card["id"]] = "The page no longer seems to state this card's rates."
             else:
                 theirs = cat.pairs(answer["baseRate"], answer["rules"])
+                # The AI leaves out limited-time rates, so matching our lasting rate is no change.
+                plain = cat.lasting(card, today)
+                for place in ours.keys() | plain.keys():
+                    if theirs.get(place) == plain.get(place) and place in ours:
+                        theirs[place] = ours[place]
                 if ours != theirs:
                     text_block = describe(card, ours, theirs, answer, model, merchants)
                     if gemini.unsupported(answer, text):

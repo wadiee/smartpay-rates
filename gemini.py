@@ -40,6 +40,7 @@ Rules:
 - baseRate is what all other purchases earn. Use 0 if the card earns no rewards.
 - One rule for each higher rate, with the categories or merchants it covers.
 - When the bank says travel in general, use {TRAVEL}.
+- When the bank names car rentals but not travel in general, use the merchant hertz.
 - A rate only at a named brand goes in merchants, never in categories. "2x on Delta purchases" is the merchant Delta, not
   the category airline. "6x at Marriott hotels" is the merchant Marriott, not the category hotel. If the brand is not in
   the list, leave the rule out.
