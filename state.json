@@ -13,7 +13,7 @@
    "c9e182572fe0c01e08787fb7"
   ],
   "https://creditcards.chase.com/cash-back-credit-cards/freedom/flex": [
-   "c8eeeb6d783ca2d9d068eba3"
+   "2a3efbb22b6599f02694a0ed"
   ],
   "https://creditcards.chase.com/cash-back-credit-cards/freedom/rise": [
    "c34ae56f6b701fd0d25d9e06"
@@ -25,7 +25,8 @@
    "253e55f744f8ec97e3769fb4"
   ],
   "https://creditcards.chase.com/rewards-credit-cards/disney/inspire": [
-   "ef647f31e6257d70bbb39260"
+   "ef647f31e6257d70bbb39260",
+   "ce9624d6a88b61c43779e456"
   ],
   "https://creditcards.chase.com/rewards-credit-cards/disney/premier": [
    "a98b7b1a3ea2aedfae47484c"
@@ -54,7 +55,7 @@
    "ad3b64ab985d8fbee2a71e98"
   ],
   "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier": [
-   "15f979efafbb05ac0cc9849e"
+   "a9f20a2af7005dcadbf0e28e"
   ],
   "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier-select": [
    "42b038677f47be9935378ffe"
@@ -72,7 +73,8 @@
    "9584e55aaccf0cfbdcd907fa"
   ],
   "https://creditcards.chase.com/travel-credit-cards/southwest/premier": [
-   "74df15522437c999a4cea468"
+   "74df15522437c999a4cea468",
+   "6341700cb6187595b1fd5a2d"
   ],
   "https://creditcards.chase.com/travel-credit-cards/southwest/priority": [
    "427865a7acb42eb795683a1c",
@@ -95,7 +97,7 @@
    "231c304dcda2a486acbbfc1d"
   ],
   "https://creditcards.wellsfargo.com/active-cash-credit-card/": [
-   "drill"
+   "26ef4347f854c888f704ca81"
   ],
   "https://global.americanexpress.com/card-benefits/detail/earn-membership-rewards-points/amex-green": [
    "e5b47bb8a03450f42ebc082a"
@@ -333,7 +335,10 @@
   ]
  },
  "pending": {},
- "flags": {},
+ "flags": {
+  "chase-freedom-flex": "This card has choices, dates or conditions, so change it by hand.\n\n### Chase Freedom Flex\n\n| Where | We have | Page says |\n|---|---|---|\n| restaurants | 5 | 3 |\n| supermarkets | 5 | none |\n\n[Bank's page](https://creditcards.chase.com/cash-back-credit-cards/freedom/flex). Read by gemini-4-helium. Its wording:\n\n- `Earn 1% on all other purchases.`\n- `Plus, earn 5% back on travel purchased through Chase Travel℠, 3% on dining including takeout and drugstores, and 1% on all other purchases.`",
+  "ihg-premier": "This card has choices, dates or conditions, so change it by hand.\n\n### Chase IHG One Rewards Premier\n\n| Where | We have | Page says |\n|---|---|---|\n| Hertz | 5 | none |\n| hotels booked directly with any hotel | 5 | none |\n| general travel such as car rental and cruises | 5 | none |\n| local transit, commuting, taxis and rideshare | 5 | none |\n\n[Bank's page](https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier). Read by gemini-3.8-flash. Its wording:\n\n- `Earn 3X points per $1 spent on all other purchases.`\n- `You'll earn 10 points for each $1 spent on qualifying purchases made at hotels participating in IHG One Rewards.`\n- `Earn 5X points on flights booked directly, car rental agencies, on dining, at grocery stores or gas stations.`"
+ },
  "unreadable": {
   "https://cards.barclaycardus.com/banking/cards/jetblue-plus-card/": "HTTP 403",
   "https://cards.barclaycardus.com/banking/cards/jetblue-premier-card/": "HTTP 403",
