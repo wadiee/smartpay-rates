@@ -1011,7 +1011,7 @@
     }
    ],
    "source": "https://www.bankofamerica.com/credit-cards/products/air-france-credit-card/",
-   "reviewed": "2026-12-28",
+   "reviewed": "2026-12-30",
    "program": "flying-blue"
   },
   {
@@ -1037,7 +1037,7 @@
     }
    ],
    "source": "https://www.bankofamerica.com/credit-cards/products/allegiant-credit-card/",
-   "reviewed": "2026-12-28",
+   "reviewed": "2026-12-30",
    "program": "allegiant"
   },
   {
@@ -1067,7 +1067,7 @@
     }
    ],
    "source": "https://www.bankofamerica.com/credit-cards/products/alaska-airlines-credit-card/",
-   "reviewed": "2026-12-28",
+   "reviewed": "2026-12-30",
    "program": "atmos",
    "note": "Cable also earns 2x. The 10% bonus for bank customers is not included."
   },
@@ -1091,7 +1091,7 @@
     }
    ],
    "source": "https://www.bankofamerica.com/credit-cards/products/alaska-airlines-infinite-credit-card/",
-   "reviewed": "2026-12-28",
+   "reviewed": "2026-12-30",
    "program": "atmos",
    "note": "Purchases in a foreign currency also earn 3x. The 10% bonus for bank customers is not included."
   },
@@ -1099,11 +1099,11 @@
    "id": "bankamericard",
    "name": "BankAmericard",
    "issuer": "Bank of America",
-   "network": "visa",
+   "network": "mastercard",
    "baseRate": 0,
    "rules": [],
-   "source": "https://www.bankofamerica.com/credit-cards/",
-   "reviewed": "2026-12-28",
+   "source": "https://www.bankofamerica.com/credit-cards/products/bankamericard-credit-card/",
+   "reviewed": "2026-12-30",
    "note": "This card has no rewards."
   },
   {
@@ -1179,7 +1179,7 @@
     }
    ],
    "source": "https://www.bankofamerica.com/credit-cards/products/cash-back-credit-card/",
-   "reviewed": "2026-12-28",
+   "reviewed": "2026-12-30",
    "note": "New cards earn 6% instead of 3% for the first year. Preferred Rewards bonuses are not included. The $2,500 limit is shared."
   },
   {
@@ -1198,8 +1198,8 @@
      ]
     }
    ],
-   "source": "https://www.bankofamerica.com/credit-cards/products/norwegian-cruise-lines-credit-card/",
-   "reviewed": "2026-12-28",
+   "source": "https://app.ncl.com/world-points",
+   "reviewed": "2026-12-30",
    "program": "norwegian",
    "note": "Norwegian cruises earn 3x."
   },
@@ -1221,8 +1221,8 @@
      ]
     }
    ],
-   "source": "https://www.bankofamerica.com/credit-cards/",
-   "reviewed": "2026-12-28",
+   "source": "https://www.bankofamerica.com/credit-cards/products/premium-rewards-credit-card/",
+   "reviewed": "2026-12-30",
    "note": "Preferred Rewards bonuses are not included."
   },
   {
@@ -1264,8 +1264,8 @@
      ]
     }
    ],
-   "source": "https://www.bankofamerica.com/credit-cards/",
-   "reviewed": "2026-12-28",
+   "source": "https://www.royalcaribbean.com/plan-a-cruise/visa-signature-card",
+   "reviewed": "2026-12-30",
    "program": "royal-one",
    "note": "Royal Caribbean and Celebrity cruises earn 3x."
   },
@@ -1289,8 +1289,8 @@
      ]
     }
    ],
-   "source": "https://www.bankofamerica.com/credit-cards/products/royal-one-plus-credit-card/",
-   "reviewed": "2026-12-28",
+   "source": "https://www.royalcaribbean.com/plan-a-cruise/visa-signature-card",
+   "reviewed": "2026-12-30",
    "program": "royal-one",
    "note": "Royal Caribbean and Celebrity cruises earn 4x."
   },
@@ -1301,8 +1301,8 @@
    "network": "visa",
    "baseRate": 1.5,
    "rules": [],
-   "source": "https://www.bankofamerica.com/credit-cards/",
-   "reviewed": "2026-12-28",
+   "source": "https://www.bankofamerica.com/credit-cards/products/travel-rewards-credit-card/",
+   "reviewed": "2026-12-30",
    "note": "Preferred Rewards bonuses are not included. Higher rates for trips booked through the issuer's travel site are not included."
   },
   {
@@ -1313,8 +1313,8 @@
    "baseRate": 1.5,
    "rules": [],
    "source": "https://www.bankofamerica.com/credit-cards/products/unlimited-cash-back-credit-card/",
-   "reviewed": "2026-12-28",
-   "note": "Preferred Rewards bonuses are not included."
+   "reviewed": "2026-12-30",
+   "note": "New cards earn 2% for the first year. Preferred Rewards bonuses are not included."
   },
   {
    "id": "jetblue-card",
@@ -1366,8 +1366,8 @@
      ]
     }
    ],
-   "source": "https://cards.barclaycardus.com/banking/cards/jetblue-plus-card/",
-   "reviewed": "2026-12-28",
+   "source": "https://www.jetblue.com/trueblue/credit-cards/jetblue-card-comparison",
+   "reviewed": "2026-12-30",
    "program": "jetblue"
   },
   {
@@ -1393,8 +1393,8 @@
      ]
     }
    ],
-   "source": "https://cards.barclaycardus.com/banking/cards/jetblue-premier-card/",
-   "reviewed": "2026-12-28",
+   "source": "https://www.jetblue.com/trueblue/credit-cards/jetblue-card-comparison",
+   "reviewed": "2026-12-30",
    "program": "jetblue"
   },
   {
@@ -1416,14 +1416,33 @@
      "rate": 4,
      "categories": [
       "dining",
-      "groceries"
+      "groceries",
+      "gas"
      ]
+    },
+    {
+     "id": "wyndham-earner-plus.old-gas",
+     "rate": 6,
+     "categories": [
+      "gas"
+     ],
+     "requirement": "I got this card before June 17, 2026"
+    },
+    {
+     "id": "wyndham-earner-plus.new-travel",
+     "rate": 4,
+     "categories": [
+      "airline",
+      "transit",
+      "evCharging"
+     ],
+     "requirement": "I got this card on or after June 17, 2026"
     }
    ],
    "source": "https://cards.barclaycardus.com/banking/cards/wyndham-rewards-earner-plus-card/",
-   "reviewed": "2026-12-28",
+   "reviewed": "2026-12-30",
    "program": "wyndham",
-   "note": "Barclays' pages disagree about gas (6x or 1x), so gas is counted at 1x."
+   "note": "Rates changed for cards opened from June 17, 2026. On those, car rentals and tolls also earn 4x."
   },
   {
    "id": "bilt-blue",
@@ -1830,7 +1849,7 @@
     }
    ],
    "source": "https://creditcards.chase.com/travel-credit-cards/aircanada/aeroplan",
-   "reviewed": "2026-12-28",
+   "reviewed": "2026-12-30",
    "program": "aeroplan"
   },
   {
@@ -2050,7 +2069,7 @@
     }
    ],
    "source": "https://creditcards.chase.com/cash-back-credit-cards/freedom/flex",
-   "reviewed": "2026-12-28",
+   "reviewed": "2026-12-30",
    "note": "Higher rates for trips booked through the issuer's travel site are not included."
   },
   {
@@ -2118,7 +2137,7 @@
     }
    ],
    "source": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/one-rewards",
-   "reviewed": "2026-12-28",
+   "reviewed": "2026-12-30",
    "program": "ihg",
    "note": "Points you earn as a hotel loyalty member are not included. Also known as the IHG Traveler card."
   },
@@ -2161,7 +2180,7 @@
     }
    ],
    "source": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier",
-   "reviewed": "2026-12-28",
+   "reviewed": "2026-12-30",
    "program": "ihg",
    "note": "Points you earn as a hotel loyalty member are not included. Car rentals also earn 5x."
   },
@@ -2221,7 +2240,7 @@
     }
    ],
    "source": "https://creditcards.chase.com/travel-credit-cards/avios/iberia",
-   "reviewed": "2026-12-28",
+   "reviewed": "2026-12-30",
    "program": "avios"
   },
   {
@@ -2771,11 +2790,22 @@
      "merchants": [
       "american-airlines"
      ]
+    },
+    {
+     "id": "aa-platinum-select.two-2027",
+     "rate": 2,
+     "categories": [
+      "evCharging",
+      "streaming",
+      "transit"
+     ],
+     "validFrom": "2027-01-24"
     }
    ],
    "source": "https://www.citi.com/credit-cards/citi-aadvantage-platinum-select-world-elite-mastercard",
-   "reviewed": "2026-12-28",
-   "program": "aadvantage"
+   "reviewed": "2026-12-30",
+   "program": "aadvantage",
+   "note": "From January 24, 2027, hotels and cars booked through AAdvantage also earn 3x."
   },
   {
    "id": "att-points-plus",
@@ -2941,7 +2971,7 @@
     }
    ],
    "source": "https://www.citi.com/credit-cards/credit-card-rewards/citi-custom-cash-vs-double-cash-credit-card",
-   "reviewed": "2026-12-28",
+   "reviewed": "2026-12-30",
    "note": "Citi pays 5% on whichever category you spend most in each billing cycle. Choose the one you use this card for. Citi stopped taking new applications in May 2026."
   },
   {
@@ -3114,7 +3144,7 @@
     }
    ],
    "source": "https://www.discover.com/credit-cards/cash-back/cashback-calendar.html",
-   "reviewed": "2026-12-28",
+   "reviewed": "2026-12-30",
    "note": "Rotating categories are included from January 1, 2027. The last quarter of 2026 is missing."
   },
   {
@@ -3175,7 +3205,7 @@
     }
    ],
    "source": "https://www.discover.com/credit-cards/secured-credit-card/",
-   "reviewed": "2026-12-28",
+   "reviewed": "2026-12-30",
    "note": "Rotating categories are included from January 1, 2027."
   },
   {
@@ -3203,7 +3233,7 @@
     }
    ],
    "source": "https://www.discover.com/credit-cards/student-credit-card/it-card/",
-   "reviewed": "2026-12-28",
+   "reviewed": "2026-12-30",
    "note": "Rotating categories are included from January 1, 2027."
   },
   {
@@ -3254,7 +3284,7 @@
     }
    ],
    "source": "https://www.discover.com/credit-cards/cash-back/nhl-card/",
-   "reviewed": "2026-12-28",
+   "reviewed": "2026-12-30",
    "note": "Rotating categories are included from January 1, 2027."
   },
   {
@@ -3620,7 +3650,7 @@
    "baseRate": 1.5,
    "rules": [],
    "source": "https://www.regions.com/personal-banking/credit-cards",
-   "reviewed": "2026-12-28"
+   "reviewed": "2026-12-30"
   },
   {
    "id": "regions-prestige",
@@ -3647,7 +3677,7 @@
     }
    ],
    "source": "https://www.regions.com/personal-banking/credit-cards",
-   "reviewed": "2026-12-28",
+   "reviewed": "2026-12-30",
    "note": "Regions says new customers earn the 3% rates. Check your terms if you have had this card for a while."
   },
   {
@@ -3793,7 +3823,7 @@
     }
    ],
    "source": "https://www.samsclub.com/credit",
-   "reviewed": "2026-12-28",
+   "reviewed": "2026-12-30",
    "note": "Rewards are paid in Sam's Cash, up to $5,000 a year."
   },
   {
@@ -4397,7 +4427,7 @@
     }
    ],
    "source": "https://www.usaa.com/banking/credit-cards-public/cash-back/rewards-plus/",
-   "reviewed": "2026-12-28",
+   "reviewed": "2026-12-30",
    "note": "Military base purchases earn 5%, up to $5,000 a year."
   },
   {
@@ -4424,7 +4454,7 @@
     }
    ],
    "source": "https://www.usaa.com/banking/credit-cards-public/rewards/american-express/",
-   "reviewed": "2026-12-28",
+   "reviewed": "2026-12-30",
    "program": "usaa"
   },
   {
