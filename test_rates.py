@@ -154,5 +154,17 @@ class CheckTests(unittest.TestCase):
         self.assertEqual(check.safe("a `b`\n@someone"), "`a b @someone`")
 
 
+class Credits(unittest.TestCase):
+    def test_bad_credits_are_caught(self):
+        good = {"id": "a.x", "name": "X", "dollars": 10, "period": "month", "where": "Somewhere", "months": {"12": 35}}
+        self.assertEqual(cat.credit_problems({"id": "a", "credits": [good], "creditSource": "https://bank.example"}, set()), [])
+        self.assertEqual(cat.credit_problems({"id": "a"}, set()), [])
+        self.assertTrue(cat.credit_problems({"id": "a", "credits": [good]}, set()))
+        for change in ({"id": "b.x"}, {"dollars": 0}, {"dollars": True}, {"period": "week"}, {"anniversary": True}, {"months": {"13": 5}},
+                       {"where": ""}, {"merchants": ["nowhere"]}, {"categories": ["nothing"]}, {"validThrough": "2027-13-01"}, {"extra": 1}):
+            card = {"id": "a", "credits": [{**good, **change}], "creditSource": "https://bank.example"}
+            self.assertTrue(cat.credit_problems(card, set()), change)
+
+
 if __name__ == "__main__":
     unittest.main()
