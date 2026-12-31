@@ -628,7 +628,18 @@
     }
    ],
    "source": "https://www.americanexpress.com/content/dam/amex/en-us/company/legal/cardmember-agreements/public-site-2026-q2-pdf-cmas/cps-lending/blue-cash-preferred-06-30-2026.pdf",
-   "reviewed": "2026-12-28"
+   "reviewed": "2026-12-28",
+   "creditSource": "https://www.americanexpress.com/us/credit-cards/card/blue-cash-preferred/",
+   "credits": [
+    {
+     "id": "amex-blue-cash-preferred.disney",
+     "name": "Disney streaming",
+     "dollars": 10,
+     "period": "month",
+     "where": "Disney+, Hulu or ESPN subscriptions bought on their websites",
+     "enroll": true
+    }
+   ]
   },
   {
    "id": "delta-blue",
@@ -673,7 +684,29 @@
    ],
    "source": "https://www.delta.com/us/en/skymiles/airline-credit-cards/american-express-personal-cards",
    "reviewed": "2026-12-28",
-   "program": "delta"
+   "program": "delta",
+   "creditSource": "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-gold-american-express-card/",
+   "credits": [
+    {
+     "id": "delta-gold.stays",
+     "name": "Delta Stays",
+     "dollars": 100,
+     "period": "year",
+     "where": "Prepaid hotels and rentals on Delta Stays"
+    },
+    {
+     "id": "delta-gold.rideshare",
+     "name": "Rideshare",
+     "dollars": 10,
+     "period": "month",
+     "where": "Rideshare in the U.S., such as Uber and Lyft, after your first renewal",
+     "merchants": [
+      "uber",
+      "lyft"
+     ],
+     "enroll": true
+    }
+   ]
   },
   {
    "id": "delta-platinum",
@@ -696,7 +729,37 @@
    "source": "https://www.delta.com/us/en/skymiles/airline-credit-cards/american-express-personal-cards",
    "reviewed": "2026-12-28",
    "program": "delta",
-   "note": "Restaurant and grocery rates were not shown on Delta's page, so check your terms."
+   "note": "Restaurant and grocery rates were not shown on Delta's page, so check your terms.",
+   "creditSource": "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-platinum-american-express-card/",
+   "credits": [
+    {
+     "id": "delta-platinum.stays",
+     "name": "Delta Stays",
+     "dollars": 150,
+     "period": "year",
+     "where": "Prepaid hotels and rentals on Delta Stays"
+    },
+    {
+     "id": "delta-platinum.rideshare",
+     "name": "Rideshare",
+     "dollars": 10,
+     "period": "month",
+     "where": "Rideshare in the U.S., such as Uber and Lyft",
+     "merchants": [
+      "uber",
+      "lyft"
+     ],
+     "enroll": true
+    },
+    {
+     "id": "delta-platinum.resy",
+     "name": "Resy",
+     "dollars": 10,
+     "period": "month",
+     "where": "Restaurants on Resy in the U.S.",
+     "enroll": true
+    }
+   ]
   },
   {
    "id": "delta-reserve",
@@ -715,7 +778,37 @@
    ],
    "source": "https://www.delta.com/us/en/skymiles/airline-credit-cards/american-express-personal-cards",
    "reviewed": "2026-12-28",
-   "program": "delta"
+   "program": "delta",
+   "creditSource": "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-reserve-american-express-card/",
+   "credits": [
+    {
+     "id": "delta-reserve.stays",
+     "name": "Delta Stays",
+     "dollars": 200,
+     "period": "year",
+     "where": "Prepaid hotels and rentals on Delta Stays"
+    },
+    {
+     "id": "delta-reserve.rideshare",
+     "name": "Rideshare",
+     "dollars": 10,
+     "period": "month",
+     "where": "Rideshare in the U.S., such as Uber and Lyft",
+     "merchants": [
+      "uber",
+      "lyft"
+     ],
+     "enroll": true
+    },
+    {
+     "id": "delta-reserve.resy",
+     "name": "Resy",
+     "dollars": 20,
+     "period": "month",
+     "where": "Restaurants on Resy in the U.S.",
+     "enroll": true
+    }
+   ]
   },
   {
    "id": "amex-gold",
@@ -756,7 +849,56 @@
    ],
    "source": "https://global.americanexpress.com/card-benefits/detail/earn-membership-rewards-points/gold",
    "reviewed": "2026-12-28",
-   "program": "amex-mr"
+   "program": "amex-mr",
+   "creditSource": "https://www.americanexpress.com/us/credit-cards/card/gold-card/",
+   "credits": [
+    {
+     "id": "amex-gold.dining",
+     "name": "Dining",
+     "dollars": 10,
+     "period": "month",
+     "where": "Grubhub, Seamless, Buffalo Wild Wings, Five Guys, The Cheesecake Factory and Wonder",
+     "shops": [
+      "Grubhub",
+      "Seamless",
+      "Buffalo Wild Wings",
+      "Five Guys",
+      "The Cheesecake Factory",
+      "Wonder"
+     ],
+     "enroll": true
+    },
+    {
+     "id": "amex-gold.uber",
+     "name": "Uber Cash",
+     "dollars": 10,
+     "period": "month",
+     "where": "Uber rides and Uber Eats in the U.S., with this card in your Uber account",
+     "merchants": [
+      "uber"
+     ],
+     "enroll": true
+    },
+    {
+     "id": "amex-gold.resy",
+     "name": "Resy",
+     "dollars": 50,
+     "period": "half",
+     "where": "Restaurants on Resy in the U.S.",
+     "enroll": true
+    },
+    {
+     "id": "amex-gold.dunkin",
+     "name": "Dunkin’",
+     "dollars": 7,
+     "period": "month",
+     "where": "Dunkin’ in the U.S.",
+     "shops": [
+      "Dunkin"
+     ],
+     "enroll": true
+    }
+   ]
   },
   {
    "id": "amex-green",
@@ -835,7 +977,34 @@
    "source": "https://global.americanexpress.com/card-benefits/detail/hilton-honors-bonus-points-aspire/hilton-aspire",
    "reviewed": "2026-12-28",
    "program": "hilton",
-   "note": "Points you earn as a hotel loyalty member are not included. Some flight and car rental bookings may earn more."
+   "note": "Points you earn as a hotel loyalty member are not included. Some flight and car rental bookings may earn more.",
+   "creditSource": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors-aspire/",
+   "credits": [
+    {
+     "id": "hilton-aspire.resort",
+     "name": "Hilton resorts",
+     "dollars": 200,
+     "period": "half",
+     "where": "Hilton Resorts that take part"
+    },
+    {
+     "id": "hilton-aspire.flight",
+     "name": "Flights",
+     "dollars": 50,
+     "period": "quarter",
+     "where": "Flights booked with an airline or on Amex Travel",
+     "categories": [
+      "airline"
+     ]
+    },
+    {
+     "id": "hilton-aspire.clear",
+     "name": "CLEAR+",
+     "dollars": 219,
+     "period": "year",
+     "where": "A CLEAR+ membership"
+    }
+   ]
   },
   {
    "id": "hilton-surpass",
@@ -871,7 +1040,20 @@
    "source": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors-surpass/",
    "reviewed": "2026-12-28",
    "program": "hilton",
-   "note": "Points you earn as a hotel loyalty member are not included."
+   "note": "Points you earn as a hotel loyalty member are not included.",
+   "creditSource": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors-surpass/",
+   "credits": [
+    {
+     "id": "hilton-surpass.hilton",
+     "name": "Hilton",
+     "dollars": 50,
+     "period": "quarter",
+     "where": "Purchases made directly with a Hilton hotel",
+     "merchants": [
+      "hilton"
+     ]
+    }
+   ]
   },
   {
    "id": "marriott-bevy",
@@ -931,7 +1113,20 @@
    "source": "https://www.marriott.com/credit-cards.mi",
    "reviewed": "2026-12-28",
    "program": "marriott",
-   "note": "Points you earn as a hotel loyalty member are not included."
+   "note": "Points you earn as a hotel loyalty member are not included.",
+   "creditSource": "https://www.americanexpress.com/us/credit-cards/card/marriott-bonvoy-brilliant/",
+   "credits": [
+    {
+     "id": "marriott-brilliant.dining",
+     "name": "Dining",
+     "dollars": 25,
+     "period": "month",
+     "where": "Restaurants worldwide",
+     "categories": [
+      "dining"
+     ]
+    }
+   ]
   },
   {
    "id": "amex-platinum",
@@ -955,7 +1150,87 @@
    "source": "https://www.americanexpress.com/us/credit-cards/card/platinum/",
    "reviewed": "2026-12-28",
    "program": "amex-mr",
-   "note": "Higher rates for trips booked through the issuer's travel site are not included."
+   "note": "Higher rates for trips booked through the issuer's travel site are not included.",
+   "creditSource": "https://www.americanexpress.com/us/credit-cards/card/platinum/",
+   "credits": [
+    {
+     "id": "amex-platinum.hotel",
+     "name": "Hotels",
+     "dollars": 300,
+     "period": "half",
+     "where": "Prepaid Fine Hotels + Resorts or The Hotel Collection stays on Amex Travel, 2 nights or more"
+    },
+    {
+     "id": "amex-platinum.uber",
+     "name": "Uber Cash",
+     "dollars": 15,
+     "period": "month",
+     "where": "Uber rides and Uber Eats in the U.S., with this card in your Uber account",
+     "months": {
+      "12": 35
+     },
+     "merchants": [
+      "uber"
+     ],
+     "enroll": true
+    },
+    {
+     "id": "amex-platinum.uber-one",
+     "name": "Uber One",
+     "dollars": 120,
+     "period": "year",
+     "where": "An Uber One membership that renews itself"
+    },
+    {
+     "id": "amex-platinum.airline",
+     "name": "Airline fees",
+     "dollars": 200,
+     "period": "year",
+     "where": "Bags, seats and other fees at the one airline you choose",
+     "enroll": true
+    },
+    {
+     "id": "amex-platinum.clear",
+     "name": "CLEAR+",
+     "dollars": 219,
+     "period": "year",
+     "where": "A CLEAR+ membership"
+    },
+    {
+     "id": "amex-platinum.resy",
+     "name": "Resy",
+     "dollars": 100,
+     "period": "quarter",
+     "where": "Restaurants on Resy in the U.S.",
+     "enroll": true
+    },
+    {
+     "id": "amex-platinum.entertainment",
+     "name": "Digital entertainment",
+     "dollars": 25,
+     "period": "month",
+     "where": "Streaming and news services on Amex’s list",
+     "enroll": true
+    },
+    {
+     "id": "amex-platinum.lululemon",
+     "name": "lululemon",
+     "dollars": 75,
+     "period": "quarter",
+     "where": "lululemon stores in the U.S., except outlets, and lululemon.com",
+     "shops": [
+      "lululemon"
+     ],
+     "enroll": true
+    },
+    {
+     "id": "amex-platinum.walmart",
+     "name": "Walmart+",
+     "dollars": 12.95,
+     "period": "month",
+     "where": "A monthly Walmart+ membership"
+    }
+   ]
   },
   {
    "id": "becu-elevate",
@@ -1495,7 +1770,17 @@
    "source": "https://www.bilt.com/card",
    "reviewed": "2026-12-28",
    "program": "bilt",
-   "note": "Bilt partner restaurants can earn more, and Lyft earns extra once linked. Higher rates for trips booked through the issuer's travel site are not included."
+   "note": "Bilt partner restaurants can earn more, and Lyft earns extra once linked. Higher rates for trips booked through the issuer's travel site are not included.",
+   "creditSource": "https://www.bilt.com/card",
+   "credits": [
+    {
+     "id": "bilt-obsidian.hotel",
+     "name": "Bilt Travel hotels",
+     "dollars": 50,
+     "period": "half",
+     "where": "Hotels booked on Bilt Travel"
+    }
+   ]
   },
   {
    "id": "bilt-palladium",
@@ -1507,7 +1792,17 @@
    "source": "https://www.bilt.com/card",
    "reviewed": "2026-12-28",
    "program": "bilt",
-   "note": "Bilt partner restaurants can earn more, and Lyft earns extra once linked. Higher rates for trips booked through the issuer's travel site are not included."
+   "note": "Bilt partner restaurants can earn more, and Lyft earns extra once linked. Higher rates for trips booked through the issuer's travel site are not included.",
+   "creditSource": "https://www.bilt.com/card",
+   "credits": [
+    {
+     "id": "bilt-palladium.hotel",
+     "name": "Bilt Travel hotels",
+     "dollars": 200,
+     "period": "half",
+     "where": "Hotels booked on Bilt Travel"
+    }
+   ]
   },
   {
    "id": "bread-cashback-amex",
@@ -1760,7 +2055,18 @@
    "source": "https://www.capitalone.com/credit-cards/venture-x/",
    "reviewed": "2026-12-28",
    "program": "capital-one-miles",
-   "note": "Higher rates for trips booked through the issuer's travel site are not included."
+   "note": "Higher rates for trips booked through the issuer's travel site are not included.",
+   "creditSource": "https://www.capitalone.com/credit-cards/venture-x/",
+   "credits": [
+    {
+     "id": "capital-one-venture-x.travel",
+     "name": "Capital One Travel",
+     "dollars": 300,
+     "period": "year",
+     "where": "Bookings on Capital One Travel",
+     "anniversary": true
+    }
+   ]
   },
   {
    "id": "capital-one-ventureone",
@@ -2182,7 +2488,59 @@
    "source": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier",
    "reviewed": "2026-12-30",
    "program": "ihg",
-   "note": "Points you earn as a hotel loyalty member are not included. Car rentals also earn 5x."
+   "note": "Points you earn as a hotel loyalty member are not included. Car rentals also earn 5x.",
+   "creditSource": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/premier",
+   "credits": [
+    {
+     "id": "ihg-premier.food",
+     "name": "Food and drinks at IHG",
+     "dollars": 25,
+     "period": "quarter",
+     "where": "A voucher for food and drinks at IHG hotels"
+    },
+    {
+     "id": "ihg-premier.airline",
+     "name": "Flights",
+     "dollars": 100,
+     "period": "year",
+     "where": "After you spend $250 on flights booked with an airline this year",
+     "validThrough": "2027-12-31",
+     "categories": [
+      "airline"
+     ]
+    },
+    {
+     "id": "ihg-premier.united",
+     "name": "United TravelBank",
+     "dollars": 25,
+     "period": "half",
+     "where": "United flights, after registering your card",
+     "enroll": true
+    },
+    {
+     "id": "ihg-premier.doordash-shops",
+     "name": "DoorDash shops",
+     "dollars": 10,
+     "period": "month",
+     "where": "One DoorDash order that isn’t from a restaurant, after activating DashPass",
+     "validThrough": "2027-12-31",
+     "merchants": [
+      "doordash"
+     ],
+     "enroll": true
+    },
+    {
+     "id": "ihg-premier.instacart",
+     "name": "Instacart",
+     "dollars": 10,
+     "period": "month",
+     "where": "Instacart orders",
+     "merchants": [
+      "instacart"
+     ],
+     "enroll": true
+    }
+   ]
   },
   {
    "id": "ihg-premier-select",
@@ -2441,7 +2799,29 @@
    "source": "https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred",
    "reviewed": "2026-12-28",
    "program": "chase-ur",
-   "note": "Online grocery orders also earn 3x but are not included yet. Higher rates for trips booked through the issuer's travel site are not included."
+   "note": "Online grocery orders also earn 3x but are not included yet. Higher rates for trips booked through the issuer's travel site are not included.",
+   "creditSource": "https://creditcards.chase.com/rewards-credit-cards/sapphire/preferred",
+   "credits": [
+    {
+     "id": "chase-sapphire-preferred.hotel",
+     "name": "Chase Travel hotels",
+     "dollars": 100,
+     "period": "year",
+     "where": "Hotels booked on Chase Travel",
+     "anniversary": true
+    },
+    {
+     "id": "chase-sapphire-preferred.doordash-shops",
+     "name": "DoorDash shops",
+     "dollars": 10,
+     "period": "month",
+     "where": "One DoorDash order that isn’t from a restaurant, after activating DashPass",
+     "merchants": [
+      "doordash"
+     ],
+     "enroll": true
+    }
+   ]
   },
   {
    "id": "chase-sapphire-reserve",
@@ -2469,7 +2849,98 @@
    "source": "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve",
    "reviewed": "2026-12-28",
    "program": "chase-ur",
-   "note": "Higher rates for trips booked through the issuer's travel site are not included."
+   "note": "Higher rates for trips booked through the issuer's travel site are not included.",
+   "creditSource": "https://creditcards.chase.com/rewards-credit-cards/sapphire/reserve",
+   "credits": [
+    {
+     "id": "chase-sapphire-reserve.travel",
+     "name": "Travel",
+     "dollars": 300,
+     "period": "year",
+     "where": "Any travel purchase",
+     "categories": [
+      "airline",
+      "hotel",
+      "otherTravel",
+      "transit"
+     ],
+     "anniversary": true
+    },
+    {
+     "id": "chase-sapphire-reserve.edit",
+     "name": "The Edit hotels",
+     "dollars": 500,
+     "period": "year",
+     "where": "Prepaid stays of 2 nights or more with The Edit on Chase Travel, up to $250 each"
+    },
+    {
+     "id": "chase-sapphire-reserve.dining",
+     "name": "Dining",
+     "dollars": 150,
+     "period": "half",
+     "where": "Sapphire Reserve Exclusive Tables restaurants on OpenTable"
+    },
+    {
+     "id": "chase-sapphire-reserve.stubhub",
+     "name": "StubHub",
+     "dollars": 150,
+     "period": "half",
+     "where": "StubHub and viagogo",
+     "validThrough": "2027-12-31",
+     "shops": [
+      "StubHub",
+      "viagogo"
+     ],
+     "enroll": true
+    },
+    {
+     "id": "chase-sapphire-reserve.lyft",
+     "name": "Lyft",
+     "dollars": 10,
+     "period": "month",
+     "where": "Rides in the Lyft app",
+     "validThrough": "2027-09-30",
+     "merchants": [
+      "lyft"
+     ]
+    },
+    {
+     "id": "chase-sapphire-reserve.peloton",
+     "name": "Peloton",
+     "dollars": 10,
+     "period": "month",
+     "where": "Peloton memberships",
+     "validThrough": "2027-12-31",
+     "shops": [
+      "Peloton"
+     ],
+     "enroll": true
+    },
+    {
+     "id": "chase-sapphire-reserve.doordash",
+     "name": "DoorDash",
+     "dollars": 15,
+     "period": "month",
+     "where": "One DoorDash order, after activating DashPass",
+     "validThrough": "2029-12-31",
+     "merchants": [
+      "doordash"
+     ],
+     "enroll": true
+    },
+    {
+     "id": "chase-sapphire-reserve.doordash-shops",
+     "name": "DoorDash shops",
+     "dollars": 20,
+     "period": "month",
+     "where": "Two DoorDash orders that aren’t from restaurants, $10 off each, after activating DashPass",
+     "validThrough": "2029-12-31",
+     "merchants": [
+      "doordash"
+     ],
+     "enroll": true
+    }
+   ]
   },
   {
    "id": "southwest-plus",
@@ -2558,7 +3029,22 @@
    ],
    "source": "https://creditcards.chase.com/travel-credit-cards/southwest/priority",
    "reviewed": "2026-12-28",
-   "program": "southwest"
+   "program": "southwest",
+   "creditSource": "https://creditcards.chase.com/travel-credit-cards/southwest/priority",
+   "credits": [
+    {
+     "id": "southwest-priority.instacart",
+     "name": "Instacart",
+     "dollars": 10,
+     "period": "month",
+     "where": "One Instacart order, with Instacart+",
+     "validThrough": "2027-12-31",
+     "merchants": [
+      "instacart"
+     ],
+     "enroll": true
+    }
+   ]
   },
   {
    "id": "united-club",
@@ -2589,7 +3075,64 @@
    "source": "https://creditcards.chase.com/travel-credit-cards/united/club-infinite",
    "reviewed": "2026-12-28",
    "program": "united",
-   "note": "United also gives members fare miles on flights. Those are not included."
+   "note": "United also gives members fare miles on flights. Those are not included.",
+   "creditSource": "https://creditcards.chase.com/travel-credit-cards/united/club-infinite",
+   "credits": [
+    {
+     "id": "united-club.hotels",
+     "name": "Renowned Hotels",
+     "dollars": 200,
+     "period": "year",
+     "where": "Prepaid stays on Renowned Hotels and Resorts for United",
+     "anniversary": true
+    },
+    {
+     "id": "united-club.rideshare",
+     "name": "Rideshare",
+     "dollars": 12,
+     "period": "month",
+     "where": "Rideshare, after enrolling",
+     "months": {
+      "12": 18
+     },
+     "merchants": [
+      "uber",
+      "lyft"
+     ],
+     "enroll": true
+    },
+    {
+     "id": "united-club.car",
+     "name": "Avis and Budget",
+     "dollars": 100,
+     "period": "year",
+     "where": "Your first two rentals booked on MileagePlus Travel, $50 each",
+     "anniversary": true
+    },
+    {
+     "id": "united-club.instacart",
+     "name": "Instacart",
+     "dollars": 20,
+     "period": "month",
+     "where": "Two Instacart orders, $10 off each, with Instacart+",
+     "validThrough": "2027-12-31",
+     "merchants": [
+      "instacart"
+     ],
+     "enroll": true
+    },
+    {
+     "id": "united-club.jsx",
+     "name": "JSX flights",
+     "dollars": 200,
+     "period": "year",
+     "where": "Flights booked with JSX",
+     "shops": [
+      "JSX"
+     ],
+     "anniversary": true
+    }
+   ]
   },
   {
    "id": "united-explorer",
@@ -2617,7 +3160,61 @@
    "source": "https://creditcards.chase.com/travel-credit-cards/united/united-explorer",
    "reviewed": "2026-12-28",
    "program": "united",
-   "note": "United also gives members fare miles on flights. Those are not included."
+   "note": "United also gives members fare miles on flights. Those are not included.",
+   "creditSource": "https://creditcards.chase.com/travel-credit-cards/united/united-explorer",
+   "credits": [
+    {
+     "id": "united-explorer.hotels",
+     "name": "United Hotels",
+     "dollars": 100,
+     "period": "year",
+     "where": "Your first two prepaid stays on United Hotels, $50 each",
+     "anniversary": true
+    },
+    {
+     "id": "united-explorer.rideshare",
+     "name": "Rideshare",
+     "dollars": 5,
+     "period": "month",
+     "where": "Rideshare, after opting in each year",
+     "merchants": [
+      "uber",
+      "lyft"
+     ],
+     "enroll": true
+    },
+    {
+     "id": "united-explorer.car",
+     "name": "Avis and Budget",
+     "dollars": 50,
+     "period": "year",
+     "where": "Your first two rentals booked on MileagePlus Travel, $25 each",
+     "anniversary": true
+    },
+    {
+     "id": "united-explorer.instacart",
+     "name": "Instacart",
+     "dollars": 10,
+     "period": "month",
+     "where": "Instacart orders",
+     "validThrough": "2027-12-31",
+     "merchants": [
+      "instacart"
+     ],
+     "enroll": true
+    },
+    {
+     "id": "united-explorer.jsx",
+     "name": "JSX flights",
+     "dollars": 100,
+     "period": "year",
+     "where": "Flights booked with JSX",
+     "shops": [
+      "JSX"
+     ],
+     "anniversary": true
+    }
+   ]
   },
   {
    "id": "united-gateway",
@@ -2673,7 +3270,72 @@
    "source": "https://creditcards.chase.com/travel-credit-cards/united/united-quest",
    "reviewed": "2026-12-28",
    "program": "united",
-   "note": "United also gives members fare miles on flights. Those are not included."
+   "note": "United also gives members fare miles on flights. Those are not included.",
+   "creditSource": "https://creditcards.chase.com/travel-credit-cards/united/united-quest",
+   "credits": [
+    {
+     "id": "united-quest.travel",
+     "name": "United travel",
+     "dollars": 200,
+     "period": "year",
+     "where": "United flights, paid from your TravelBank",
+     "anniversary": true
+    },
+    {
+     "id": "united-quest.hotels",
+     "name": "Renowned Hotels",
+     "dollars": 150,
+     "period": "year",
+     "where": "Prepaid stays on Renowned Hotels and Resorts for United",
+     "anniversary": true
+    },
+    {
+     "id": "united-quest.rideshare",
+     "name": "Rideshare",
+     "dollars": 8,
+     "period": "month",
+     "where": "Rideshare, after enrolling",
+     "months": {
+      "12": 12
+     },
+     "merchants": [
+      "uber",
+      "lyft"
+     ],
+     "enroll": true
+    },
+    {
+     "id": "united-quest.car",
+     "name": "Avis and Budget",
+     "dollars": 80,
+     "period": "year",
+     "where": "Your first two rentals booked on MileagePlus Travel, $40 each",
+     "anniversary": true
+    },
+    {
+     "id": "united-quest.instacart",
+     "name": "Instacart",
+     "dollars": 15,
+     "period": "month",
+     "where": "Two Instacart orders, $10 and $5 off, with Instacart+",
+     "validThrough": "2027-12-31",
+     "merchants": [
+      "instacart"
+     ],
+     "enroll": true
+    },
+    {
+     "id": "united-quest.jsx",
+     "name": "JSX flights",
+     "dollars": 150,
+     "period": "year",
+     "where": "Flights booked with JSX",
+     "shops": [
+      "JSX"
+     ],
+     "anniversary": true
+    }
+   ]
   },
   {
    "id": "world-of-hyatt",
@@ -2722,7 +3384,49 @@
    ],
    "source": "https://www.citi.com/credit-cards/citi-aadvantage-executive-world-legend-mastercard",
    "reviewed": "2026-12-28",
-   "program": "aadvantage"
+   "program": "aadvantage",
+   "creditSource": "https://www.citi.com/credit-cards/citi-aadvantage-executive-world-legend-mastercard",
+   "credits": [
+    {
+     "id": "aa-executive.vacations",
+     "name": "American Airlines Vacations",
+     "dollars": 250,
+     "period": "half",
+     "where": "American Airlines Vacations packages"
+    },
+    {
+     "id": "aa-executive.dining",
+     "name": "inKind dining",
+     "dollars": 100,
+     "period": "half",
+     "where": "inKind restaurants, paid in the inKind app",
+     "enroll": true
+    },
+    {
+     "id": "aa-executive.lyft",
+     "name": "Lyft",
+     "dollars": 15,
+     "period": "month",
+     "where": "After 3 Lyft rides in the month",
+     "merchants": [
+      "lyft"
+     ]
+    },
+    {
+     "id": "aa-executive.car",
+     "name": "Avis and Budget",
+     "dollars": 120,
+     "period": "year",
+     "where": "Prepaid rentals on avis.com or budget.com"
+    },
+    {
+     "id": "aa-executive.inflight",
+     "name": "Inflight",
+     "dollars": 100,
+     "period": "year",
+     "where": "Food and drinks on American flights or in Admirals Clubs"
+    }
+   ]
   },
   {
    "id": "aa-globe",
@@ -2749,7 +3453,36 @@
    ],
    "source": "https://www.citi.com/credit-cards/citi-aadvantage-globe-mastercard",
    "reviewed": "2026-12-28",
-   "program": "aadvantage"
+   "program": "aadvantage",
+   "creditSource": "https://www.citi.com/credit-cards/citi-aadvantage-globe-mastercard",
+   "credits": [
+    {
+     "id": "aa-globe.turo",
+     "name": "Turo",
+     "dollars": 240,
+     "period": "year",
+     "where": "Turo trips, $30 each",
+     "shops": [
+      "Turo"
+     ],
+     "enroll": true
+    },
+    {
+     "id": "aa-globe.inflight",
+     "name": "Inflight",
+     "dollars": 100,
+     "period": "year",
+     "where": "Purchases on American Airlines flights"
+    },
+    {
+     "id": "aa-globe.splurge",
+     "name": "Splurge",
+     "dollars": 100,
+     "period": "year",
+     "where": "Up to 2 brands you choose, such as AAdvantage Hotels and Live Nation",
+     "enroll": true
+    }
+   ]
   },
   {
    "id": "aa-mileup",
@@ -3092,7 +3825,36 @@
    "source": "https://www.citi.com/credit-cards/citi-strata-elite-credit-card",
    "reviewed": "2026-12-28",
    "program": "citi-typ",
-   "note": "Restaurants earn 6x on Friday and Saturday from 6 PM to 6 AM ET. That is not counted yet. Higher rates for trips booked through the issuer's travel site are not included."
+   "note": "Restaurants earn 6x on Friday and Saturday from 6 PM to 6 AM ET. That is not counted yet. Higher rates for trips booked through the issuer's travel site are not included.",
+   "creditSource": "https://www.citi.com/credit-cards/citi-strata-elite-credit-card",
+   "credits": [
+    {
+     "id": "citi-strata-elite.hotel",
+     "name": "Citi Travel hotel",
+     "dollars": 300,
+     "period": "year",
+     "where": "One stay of 2 nights or more booked on Citi Travel"
+    },
+    {
+     "id": "citi-strata-elite.splurge",
+     "name": "Splurge",
+     "dollars": 200,
+     "period": "year",
+     "where": "Up to 2 brands you choose, such as American Airlines, Best Buy and Live Nation",
+     "merchants": [
+      "best-buy",
+      "american-airlines"
+     ],
+     "enroll": true
+    },
+    {
+     "id": "citi-strata-elite.blacklane",
+     "name": "Blacklane",
+     "dollars": 100,
+     "period": "half",
+     "where": "Blacklane car service"
+    }
+   ]
   },
   {
    "id": "citi-strata-premier",
@@ -3117,7 +3879,17 @@
    "source": "https://www.citi.com/credit-cards/citi-strata-premier-credit-card",
    "reviewed": "2026-12-28",
    "program": "citi-typ",
-   "note": "Higher rates for trips booked through the issuer's travel site are not included."
+   "note": "Higher rates for trips booked through the issuer's travel site are not included.",
+   "creditSource": "https://www.citi.com/credit-cards/citi-strata-premier-credit-card",
+   "credits": [
+    {
+     "id": "citi-strata-premier.hotel",
+     "name": "Citi Travel hotel",
+     "dollars": 100,
+     "period": "year",
+     "where": "One stay of $500 or more booked on Citi Travel"
+    }
+   ]
   },
   {
    "id": "discover-it-cash-back",
@@ -3712,7 +4484,70 @@
    ],
    "source": "https://api.robinhood.com/creditcard/legal/platinum-reward-terms",
    "reviewed": "2026-12-28",
-   "note": "Cash back is paid into a Robinhood brokerage account. Higher rates for trips booked through the issuer's travel site are not included."
+   "note": "Cash back is paid into a Robinhood brokerage account. Higher rates for trips booked through the issuer's travel site are not included.",
+   "creditSource": "https://api.robinhood.com/creditcard/legal/platinum-benefits-overview",
+   "credits": [
+    {
+     "id": "robinhood-platinum.dining",
+     "name": "Dining",
+     "dollars": 20,
+     "period": "month",
+     "where": "Restaurants on the list in the Robinhood app",
+     "months": {
+      "1": 30
+     }
+    },
+    {
+     "id": "robinhood-platinum.doordash",
+     "name": "DoorDash",
+     "dollars": 10,
+     "period": "month",
+     "where": "One DoorDash order, after activating DashPass",
+     "merchants": [
+      "doordash"
+     ],
+     "enroll": true
+    },
+    {
+     "id": "robinhood-platinum.whoop",
+     "name": "WHOOP",
+     "dollars": 239,
+     "period": "year",
+     "where": "Purchases on whoop.com",
+     "validThrough": "2027-12-31",
+     "enroll": true
+    },
+    {
+     "id": "robinhood-platinum.waymo",
+     "name": "Waymo",
+     "dollars": 20,
+     "period": "month",
+     "where": "Rides booked in the Waymo app",
+     "months": {
+      "12": 30
+     },
+     "shops": [
+      "Waymo"
+     ]
+    },
+    {
+     "id": "robinhood-platinum.flights",
+     "name": "Flights",
+     "dollars": 150,
+     "period": "half",
+     "where": "Flights booked with an airline or on Robinhood Travel",
+     "categories": [
+      "airline"
+     ]
+    },
+    {
+     "id": "robinhood-platinum.hotels",
+     "name": "Premium hotels",
+     "dollars": 250,
+     "period": "half",
+     "where": "Premium hotels on Robinhood Travel, 2 nights or more"
+    }
+   ]
   },
   {
    "id": "sofi-everyday",

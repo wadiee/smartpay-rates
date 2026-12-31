@@ -17,3 +17,7 @@ Edit `catalog.json`, open a pull request and merge it. Never remove or rename an
 python3 -m unittest
 python3 check.py
 ```
+
+## Credits
+
+Cards can have `credits`, such as $10 a month at a certain shop, and a `creditSource` page. The weekly check doesn't read them, so recheck them by hand each January. Older versions of the app ignore them.

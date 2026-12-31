@@ -21,6 +21,9 @@ ALL_CATEGORIES = {*CATEGORIES, "other"}
 NETWORKS = {"visa", "mastercard", "amex", "discover"}
 VERSION = r"\d{4}-\d{2}-\d{2}\.\d{1,4}"
 BASE = "everything else"
+# Newer versions of the app may know more periods. Older ones skip a credit they can't read.
+CREDIT_PERIODS = {"month", "quarter", "half", "year"}
+CREDIT_KEYS = {"id", "name", "dollars", "period", "where", "months", "anniversary", "enroll", "merchants", "shops", "categories", "validThrough"}
 
 
 def load(path=PATH):
@@ -93,7 +96,31 @@ def problems(catalog):
             cap = rule.get("cap")
             if cap and (type(cap["dollars"]) is not int or cap["period"] not in ("month", "quarter", "year")):
                 found.append(f'{rule["id"]}: bad cap')
+        found += credit_problems(card, set(ids["merchant"]))
+    credit_ids = [c["id"] for card in catalog["cards"] for c in card.get("credits", [])]
+    found += [f"duplicate credit {i}" for i in {i for i in credit_ids if credit_ids.count(i) > 1}]
     return sorted(found)
+
+
+def credit_problems(card, merchants):
+    credits = card.get("credits", [])
+    found = [] if not credits or str(card.get("creditSource")).startswith("https://") else [f'{card["id"]}: missing credit source']
+    for credit in credits:
+        name = credit["id"]
+        amounts = [credit.get("dollars"), *credit.get("months", {}).values()]
+        if not name.startswith(card["id"] + ".") or set(credit) - CREDIT_KEYS or not (credit.get("name") and credit.get("where")):
+            found.append(f"{name}: bad credit")
+        if any(isinstance(a, bool) or not isinstance(a, (int, float)) or not 0 < a <= 2000 for a in amounts):
+            found.append(f"{name}: bad amount")
+        if credit.get("period") not in CREDIT_PERIODS or (credit.get("anniversary") and credit["period"] != "year"):
+            found.append(f"{name}: bad period")
+        if credit.get("months") and (credit["period"] != "month" or set(credit["months"]) - {str(m) for m in range(1, 13)}):
+            found.append(f"{name}: bad months")
+        if set(credit.get("merchants", [])) - merchants or set(credit.get("categories", [])) - ALL_CATEGORIES:
+            found.append(f"{name}: unknown merchant or category")
+        if "validThrough" in credit and not is_day(credit["validThrough"]):
+            found.append(f"{name}: bad date")
+    return found
 
 
 def dropped(old, new):
